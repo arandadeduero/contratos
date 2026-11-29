@@ -1465,30 +1465,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:m-20173299-fin@contratacion-estado
-DTSTAMP:20260730T071727Z
-LAST-MODIFIED:20260730T071727Z
-SEQUENCE:1785395847
-DTSTART;VALUE=DATE:20260929
-DTEND;VALUE=DATE:20260930
-SUMMARY:AVISO FIN: Obra de adecuación de un aseo de las dependencias de Pr
- otección Civil
-DESCRIPTION:Obra de adecuación de un aseo de las dependencias de Protecci
- ón Civil\nExpediente: MEN/OBR/2026000089\nPublicada: 2026-07-30\nAdjudica
- da el 2026-07-29 a RENOVACION DE INTERIORES CID\, S.L.\nFin previsto del c
- ontrato: 2026-09-29 (estimado: adjudicación + duración)\nhttps://contrat
- aciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=H3PzKqiEwS
- k7%2B9FIQYNjeQ%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=H3PzKqiEwSk7%2B9FIQYNjeQ%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AVISO FIN: Obra de adecuación de un aseo de las dependencias d
- e Protección Civil
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:m-20087900-fin@contratacion-estado
 DTSTAMP:20260714T062300Z
 LAST-MODIFIED:20260714T062300Z
