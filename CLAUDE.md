@@ -20,12 +20,14 @@ Público), los guarda en `dump/` y publica una página de transparencia en GitHu
 - Los commits terminan con el trailer `Co-Authored-By: Claude <noreply@anthropic.com>`.
 - Tras cambiar `transparencia/template.html` o `extract.js`, reconstruir y **commitear siempre `docs/index.html`**
   (`npm run build:site` y copiar `transparencia/index.html` a `docs/index.html`).
-- Nunca imprimir ni escribir credenciales. Las credenciales de AWS son secrets de GitHub (`AWS_ACCESS_KEY_ID`,
-  `AWS_SECRET_ACCESS_KEY`); los destinatarios son la variable de repositorio `NOTIFY_TO` (no es un secreto) y van
-  siempre en CCO.
+- Nunca imprimir ni escribir credenciales ni tokens. El correo sale de Microsoft 365 (`no-reply@arandadeduero.es`) por
+  Graph con un token OIDC de GitHub canjeado en Entra ID (`lib/graph.js`): no hay secretos de correo, pero el job
+  necesita `permissions: id-token: write`. Configuración del inquilino en `README.md`, «Correo». Los destinatarios son
+  la variable de repositorio `NOTIFY_TO` (no es un secreto) y van siempre en CCO.
 - Al transferir el repo a la organización oficial, actualizar `SITE_URL`/`REPO_URL` en `transparencia/site.js` (única fuente
   para el template y el build) y las URLs de `README.md` (Markdown, no puede importarlas; un test comprueba que coinciden).
-  Revisar además `.github/` y la variable `NOTIFY_TO` por si dependen del repo.
+  Revisar además `.github/` y la variable `NOTIFY_TO` por si dependen del repo. La credencial federada de Entra ID
+  lleva los IDs de organización y repositorio en el sujeto: si cambian, hay que actualizarla o el correo falla.
 - Los contratos se asignan a la corporación que los sacó: licitaciones por fecha de publicación del anuncio y
   contratos menores por fecha de adjudicación.
 
@@ -48,12 +50,12 @@ La página `/datos` (datos abiertos) se genera con `transparencia/datos.html` y 
   repo) al enviar el resumen para que un reintento no lo repita. Si fallan los 3, el job falla como siempre.
 - `.github/workflows/pages.yml`: publica `docs/` en cada push a `main` que lo cambie, o cuando lo invoca el nocturno.
 - `.github/workflows/test.yml`: lint y tests en cada push y pull request.
-- `.github/workflows/test-email.yml`: manual. Manda un correo de prueba por SES con los secrets del repositorio
-  (remitente por defecto `no-reply@arandadeduero.dev`). Los logs de Actions son públicos, así que el destinatario
+- `.github/workflows/test-email.yml`: manual. Manda un correo de prueba por Microsoft 365 (remitente por defecto
+  `no-reply@arandadeduero.es`; solo desde `main`, que es lo que acepta la credencial federada). Los logs de Actions son públicos, así que el destinatario
   no se escribe en el repo ni en el log: `gh variable set TEST_TO --body "<dirección>"`,
   `gh workflow run test-email.yml` y después `gh variable delete TEST_TO`. Con `-f muestra=true` envía en su lugar
-  la muestra del aviso real (asunto con `[MUESTRA]`, HTML + texto con los últimos anuncios reales del `dump/`,
-  `lib/muestra.js`) y el log solo muestra el `MessageId`. Las credenciales de AWS solo existen en GitHub, no en local.
+  la muestra del aviso real (asunto con `[MUESTRA]`, HTML con los últimos anuncios reales del `dump/`,
+  `lib/muestra.js`) y el log solo muestra el `request-id` de Graph. El envío solo funciona en Actions, no en local.
 
 ## Qué NO se actualiza solo (recordárselo al usuario)
 

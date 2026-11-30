@@ -40,8 +40,8 @@ test('parseEvents lee las tres aperturas de un XML real (incluido un acto sin ca
 const ENV = {
   SEND_EMAILS: '1',
   NOTIFY_TO: 'uno@example.com, dos@example.org',
-  AWS_ACCESS_KEY_ID: 'AKIAFAKEFAKEFAKE0000',
-  AWS_SECRET_ACCESS_KEY: 'fake/secret+KEY0123456789abcdefghijklmnopqrstuv',
+  ACTIONS_ID_TOKEN_REQUEST_URL: 'https://oidc.test/token?api-version=2.0',
+  ACTIONS_ID_TOKEN_REQUEST_TOKEN: 'fake-oidc-request-TOKEN',
 };
 
 const doc = (id, name) => `<cac:LegalDocumentReference><cbc:ID>${name}</cbc:ID><cac:Attachment><cac:ExternalReference>
@@ -100,17 +100,17 @@ const jobDump = () => {
   return dump;
 };
 
-const sesDouble = () => {
+const mailDouble = () => {
   const sent = [];
-  return { sent, createClient: () => ({ send: async (command) => { sent.push(command.input); } }) };
+  return { sent, createClient: () => ({ send: async (message) => { sent.push(message); } }) };
 };
 
 test('runJob: descarga el anuncio, consulta sus aperturas reales y las incluye en el correo', async (t) => {
   const dump = jobDump();
-  const ses = sesDouble();
+  const mail = mailDouble();
   const logs = [];
   const result = await runJob({
-    env: ENV, dumpDir: dump, feeds, fetchText: fakeWeb(), createClient: ses.createClient, log: (m) => logs.push(m),
+    env: ENV, dumpDir: dump, feeds, fetchText: fakeWeb(), createClient: mail.createClient, log: (m) => logs.push(m),
   });
   t.deepEqual(result, { created: 1, aperturasChecked: 1, sent: 1 });
 
@@ -123,10 +123,10 @@ test('runJob: descarga el anuncio, consulta sus aperturas reales y las incluye e
   t.is(store['999'].status, 'EV');
 
   // correo: solo CCO, con el cambio de estado, los documentos y las aperturas
-  t.is(ses.sent.length, 1);
-  const [message] = ses.sent;
-  t.deepEqual(message.Destination, { BccAddresses: ['uno@example.com', 'dos@example.org'] });
-  const { Data: body } = message.Message.Body.Text;
+  t.is(mail.sent.length, 1);
+  const [message] = mail.sent;
+  t.deepEqual(message.bcc, ['uno@example.com', 'dos@example.org']);
+  const { text: body } = message;
   t.regex(body, /Estado: Publicada -> En evaluación/);
   t.regex(body, /Documentos añadidos \(1\): Acta\.pdf/);
   t.regex(body, /PRIV · Administrativo: 14\/10\/2026 11:30 · Salón de Plenos · acto no público/);
@@ -144,13 +144,13 @@ test('runJob: descarga el anuncio, consulta sus aperturas reales y las incluye e
 
 test('runJob: si la ficha falla, el aviso sale igualmente y la ficha se reintenta en la siguiente ejecución', async (t) => {
   const dump = jobDump();
-  const ses = sesDouble();
+  const mail = mailDouble();
   const logs = [];
   const result = await runJob({
-    env: ENV, dumpDir: dump, feeds, fetchText: fakeWeb({ fichaFails: true }), createClient: ses.createClient, log: (m) => logs.push(m),
+    env: ENV, dumpDir: dump, feeds, fetchText: fakeWeb({ fichaFails: true }), createClient: mail.createClient, log: (m) => logs.push(m),
   });
   t.is(result.sent, 1);
-  const { Data: body } = ses.sent[0].Message.Body.Text;
+  const { text: body } = mail.sent[0];
   t.regex(body, /Estado: Publicada -> En evaluación/);
   t.notRegex(body, /Oferta económica/);
   t.true(logs.some((m) => /no se pudo consultar \(HTTP 500\)/.test(m)));
@@ -158,32 +158,32 @@ test('runJob: si la ficha falla, el aviso sale igualmente y la ficha se reintent
 
   // siguiente ejecución, ya con la web respondiendo: sin anuncios nuevos, pero las aperturas se recuperan
   const second = await runJob({
-    env: ENV, dumpDir: dump, feeds, fetchText: fakeWeb(), createClient: ses.createClient, log: () => {},
+    env: ENV, dumpDir: dump, feeds, fetchText: fakeWeb(), createClient: mail.createClient, log: () => {},
   });
   t.deepEqual(second, { created: 0, aperturasChecked: 1, sent: 0 });
   t.is(JSON.parse(readFileSync(join(dump, 'aperturas.json'), 'utf8'))['999'].events.length, 3);
-  t.is(ses.sent.length, 1); // sin novedades no se manda otro correo
+  t.is(mail.sent.length, 1); // sin novedades no se manda otro correo
 });
 
 test('runJob: el primer intento envía y escribe el marcador; un reintento con marcador no vuelve a enviar', async (t) => {
   const marker = join(tmpDir(), 'digest-sent');
   const env = { ...ENV, DIGEST_SENT_FILE: marker };
-  const ses = sesDouble();
+  const mail = mailDouble();
   const first = await runJob({
-    env, dumpDir: jobDump(), feeds, fetchText: fakeWeb(), createClient: ses.createClient, log: () => {},
+    env, dumpDir: jobDump(), feeds, fetchText: fakeWeb(), createClient: mail.createClient, log: () => {},
   });
   t.is(first.sent, 1);
   t.true(existsSync(marker));
   const content = readFileSync(marker, 'utf8');
-  t.notRegex(content, /@|example|AKIA|secret/i);
+  t.notRegex(content, /@|example|token|secret/i);
 
   // reintento: dump limpio (como hace el workflow), mismos anuncios nuevos
   const logs = [];
   const second = await runJob({
-    env, dumpDir: jobDump(), feeds, fetchText: fakeWeb(), createClient: ses.createClient, log: (m) => logs.push(m),
+    env, dumpDir: jobDump(), feeds, fetchText: fakeWeb(), createClient: mail.createClient, log: (m) => logs.push(m),
   });
   t.deepEqual(second, { created: 1, aperturasChecked: 1, sent: 0 });
-  t.is(ses.sent.length, 1);
+  t.is(mail.sent.length, 1);
   t.true(logs.some((m) => /ya se envió/.test(m)));
   t.false(logs.some((m) => /example\.(com|org)/.test(m)));
 });
@@ -196,13 +196,13 @@ test('runJob: sin marcador envía, y si el envío falla no deja marcador (el rei
     dumpDir: jobDump(),
     feeds,
     fetchText: fakeWeb(),
-    createClient: () => ({ send: async () => { throw new Error('SES caído'); } }),
+    createClient: () => ({ send: async () => { throw new Error('Graph caído'); } }),
     log: () => {},
   }));
   t.false(existsSync(marker));
-  const ses = sesDouble();
+  const mail = mailDouble();
   const retry = await runJob({
-    env, dumpDir: jobDump(), feeds, fetchText: fakeWeb(), createClient: ses.createClient, log: () => {},
+    env, dumpDir: jobDump(), feeds, fetchText: fakeWeb(), createClient: mail.createClient, log: () => {},
   });
   t.is(retry.sent, 1);
   t.true(existsSync(marker));
@@ -225,11 +225,11 @@ test('runJob: con el aviso desactivado descarga y consulta aperturas sin crear c
 test('runJob: un fallo al consultar las aperturas no impide el aviso', async (t) => {
   // sin carpeta de licitaciones en el dump, la sincronización no puede listar versiones
   const dump = tmpDir();
-  const ses = sesDouble();
+  const mail = mailDouble();
   const warnings = [];
   const noNew = '<?xml version="1.0"?><feed xmlns="http://www.w3.org/2005/Atom"></feed>';
   const result = await runJob({
-    env: ENV, dumpDir: dump, feeds, fetchText: fakeWeb({ licitaciones: noNew }), createClient: ses.createClient, log: () => {}, warn: (...a) => warnings.push(a.join(' ')),
+    env: ENV, dumpDir: dump, feeds, fetchText: fakeWeb({ licitaciones: noNew }), createClient: mail.createClient, log: () => {}, warn: (...a) => warnings.push(a.join(' ')),
   });
   t.deepEqual(result, { created: 0, aperturasChecked: 0, sent: 0 });
   t.regex(warnings[0], /No se pudieron actualizar las aperturas/);

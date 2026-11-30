@@ -73,7 +73,7 @@ La página usa Google Analytics 4 (ID compartido con las webs de fiestas y biene
 
 1. `npm run fetch` recorre el feed de la Plataforma y descarga a `dump/` los anuncios nuevos. Guarda un punto de
    control en `dump/.state.json` para recorrer solo lo nuevo, porque el servidor es lento. Si `SEND_EMAILS=1`, avisa
-   por email (Amazon SES) de los anuncios nuevos.
+   por email (Microsoft 365) de los anuncios nuevos.
 2. `npm run build:site` genera en `transparencia/`, a partir de `dump/` y de `transparencia/template.html`, la página
    autocontenida (`index.html`), los cinco calendarios `.ics`, los feeds `feed.xml` y `rss.xml` y la página `/datos`.
 3. El workflow [`nightly.yml`](.github/workflows/nightly.yml) lo hace cada noche y a mediodía, copia lo generado a
@@ -98,8 +98,43 @@ que publica GitHub Pages.
 cp transparencia/index.html docs/ && cp transparencia/*.ics transparencia/*.xml docs/ && cp transparencia/datos/* docs/datos/
 ```
 
-Configuración del envío de correos (opcional): `SEND_EMAILS=1`, `NOTIFY_TO` (destinatarios, van siempre en CCO),
-`MAIL_FROM`, `AWS_REGION` y las credenciales de AWS. Nunca se escriben en el repositorio.
+Configuración del envío de correos (opcional): `SEND_EMAILS=1`, `NOTIFY_TO` (destinatarios, van siempre en CCO) y
+`MAIL_FROM`. Solo funciona dentro de GitHub Actions (ver [Correo](#correo)).
+
+## Correo
+
+El aviso de anuncios nuevos sale de `no-reply@arandadeduero.es`, un buzón compartido de Microsoft 365 del
+Ayuntamiento, por Microsoft Graph (`sendMail`, en `lib/graph.js`). **No hay contraseñas ni secretos**: el job pide a
+GitHub un token OIDC (`permissions: id-token: write`) y Microsoft Entra ID lo canjea por un token de Graph porque la app
+tiene una credencial federada que confía solo en este repositorio y la rama `main`. Un fork o una rama no pueden enviar.
+
+Configuración en Microsoft 365 (una sola vez, la hace un administrador del inquilino):
+
+1. **Buzón**: `no-reply@arandadeduero.es` como buzón compartido (sin licencia; el inicio de sesión queda bloqueado).
+2. **App de Entra ID** `contratos-github` (ID de aplicación `0cfe27c9-86cb-4f43-837e-3fcfff2ae9d8`, el valor por
+   defecto de `MS_CLIENT_ID` en `lib/notify.js`). Sin secreto de cliente y **sin** el permiso `Mail.Send` en «Permisos
+   de API»: ese permiso permitiría enviar como cualquier usuario del Ayuntamiento.
+3. **Limitar la app a ese buzón** con RBAC for Applications de Exchange Online. `-ObjectId` es el de la
+   *aplicación empresarial* (entidad de servicio), no el del registro de la app:
+
+   ```powershell
+   Connect-ExchangeOnline
+   New-ServicePrincipal -AppId 0cfe27c9-86cb-4f43-837e-3fcfff2ae9d8 -ObjectId <id-de-objeto-de-la-aplicación-empresarial> -DisplayName "contratos-github"
+   New-ManagementScope -Name "solo-noreply" -RecipientRestrictionFilter "PrimarySmtpAddress -eq 'no-reply@arandadeduero.es'"
+   New-ManagementRoleAssignment -App 0cfe27c9-86cb-4f43-837e-3fcfff2ae9d8 -Role "Application Mail.Send" -CustomResourceScope "solo-noreply"
+   Test-ServicePrincipalAuthorization -Identity 0cfe27c9-86cb-4f43-837e-3fcfff2ae9d8 -Resource no-reply@arandadeduero.es
+   ```
+
+4. **Credencial federada** (app > Certificados y secretos > Credenciales federadas > GitHub Actions): organización
+   `arandadeduero` (ID `202932940`), repositorio `contratos` (ID `616982054`), tipo rama, rama `main`, audiencia
+   `api://AzureADTokenExchange`. El repositorio usa sujetos inmutables, así que el sujeto debe ser exactamente
+   `repo:arandadeduero@202932940/contratos@616982054:ref:refs/heads/main` (compruébalo con
+   `gh api repos/arandadeduero/contratos/actions/oidc/customization/sub`).
+
+En GitHub solo hay variables (no son secretas): `NOTIFY_TO` y, opcionales, `MAIL_FROM`, `MS_TENANT` (por defecto
+`arandadeduero.es`) y `MS_CLIENT_ID`. Para probar el envío: `gh variable set TEST_TO --body "<dirección>"`,
+`gh workflow run test-email.yml` (con `-f muestra=true`, la muestra del aviso real) y `gh variable delete TEST_TO`.
+Graph manda un solo cuerpo por mensaje: el aviso va en HTML.
 
 ## Datos
 

@@ -29,6 +29,8 @@ jobs:
     timeout-minutes: 110
     permissions:
       contents: write
+      # token OIDC para enviar el correo por Microsoft 365 (lo canjea Entra ID; no hay secretos de correo)
+      id-token: write
     outputs:
       # 'true' si el commit de esta ejecución cambió la página (docs/)
       pages_changed: ${{ steps.commit.outputs.pages_changed }}
@@ -43,10 +45,10 @@ jobs:
       - run: npm ci
 
       # Descarga y, si hay anuncios nuevos, manda UN correo resumen a NOTIFY_TO (en CCO).
-      # La configuración llega solo a este paso. Las credenciales de AWS vienen de secrets del repositorio
-      # (Settings > Secrets and variables > Actions): GitHub oculta sus valores en los logs y el código nunca los
-      # imprime. Los destinatarios (NOTIFY_TO) no son secretos: es una variable del repositorio.
-      # Si NOTIFY_TO está vacía o mal formada, o faltan las credenciales, el job falla antes de descargar nada.
+      # La configuración llega solo a este paso. No hay credenciales guardadas: el correo sale de Microsoft 365 con un
+      # token OIDC de GitHub (permissions: id-token: write) que Entra ID acepta solo para este repositorio y la rama
+      # main. Los destinatarios (NOTIFY_TO) no son secretos: es una variable del repositorio.
+      # Si NOTIFY_TO está vacía o mal formada, o falta el permiso id-token, el job falla antes de descargar nada.
       # Reintentos: cada intento parte del dump/ del último commit (git checkout + clean), porque una descarga a medias
       # deja ficheros nuevos sin punto de control y el reintento los vería como "ya existentes" (no los avisaría ni
       # seguiría más atrás en el feed). El job escribe el marcador DIGEST_SENT_FILE (fuera del repo) justo tras enviar
@@ -75,10 +77,7 @@ jobs:
         env:
           SEND_EMAILS: '1'
           NOTIFY_TO: ${{ vars.NOTIFY_TO }}
-          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
-          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
-          # opcionales (Settings > Secrets and variables > Actions > Variables); sin ellas se usan los valores por defecto
-          AWS_REGION: ${{ vars.AWS_REGION }}
+          # opcional (Settings > Secrets and variables > Actions > Variables); sin ella, no-reply@arandadeduero.es
           MAIL_FROM: ${{ vars.MAIL_FROM }}
 
       # Si el build falla, el job sigue hasta subir dump/ y falla al final: si no, los anuncios ya avisados quedarían

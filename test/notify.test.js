@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from 'fs';
 import { join } from 'path';
 
 import {
-  MAX_ENTRIES_IN_BODY, MAX_RECIPIENTS_PER_MESSAGE, buildDigest, loadMailConfig, parseRecipients, sendDigest,
+  DEFAULT_CLIENT_ID, MAX_ENTRIES_IN_BODY, MAX_RECIPIENTS_PER_MESSAGE, buildDigest, loadMailConfig, parseRecipients, sendDigest,
 } from '../lib/notify.js';
 import { statusOf } from '../lib/changes.js';
 import { sampleDigestInputs } from '../lib/muestra.js';
@@ -14,13 +14,13 @@ import {
 } from './helpers.js';
 
 // Valores falsos reconocibles: sirven para comprobar que nunca aparecen en mensajes ni en la salida.
-const FAKE_KEY_ID = 'AKIAFAKEFAKEFAKE0000';
-const FAKE_SECRET = 'fake/secret+KEY0123456789abcdefghijklmnopqrstuv';
+const FAKE_URL = 'https://oidc.test/token?api-version=2.0';
+const FAKE_SECRET = 'fake-oidc-request-TOKEN0123456789abcdefghijklmnopqrstuv';
 const goodEnv = (extra = {}) => ({
   SEND_EMAILS: '1',
   NOTIFY_TO: 'uno@example.com, dos@example.org',
-  AWS_ACCESS_KEY_ID: FAKE_KEY_ID,
-  AWS_SECRET_ACCESS_KEY: FAKE_SECRET,
+  ACTIONS_ID_TOKEN_REQUEST_URL: FAKE_URL,
+  ACTIONS_ID_TOKEN_REQUEST_TOKEN: FAKE_SECRET,
   ...extra,
 });
 
@@ -63,21 +63,24 @@ test('loadMailConfig: sin SEND_EMAILS=1 el aviso queda desactivado y no valida n
   t.deepEqual(loadMailConfig({ SEND_EMAILS: '0', NOTIFY_TO: 'lo-que-sea' }), { enabled: false });
 });
 
-test('loadMailConfig devuelve destinatarios, remitente y región por defecto', (t) => {
+test('loadMailConfig devuelve destinatarios, remitente, inquilino y app por defecto', (t) => {
   const config = loadMailConfig(goodEnv());
   t.true(config.enabled);
   t.deepEqual(config.recipients, ['uno@example.com', 'dos@example.org']);
-  t.is(config.from, 'no-reply@arandadeduero.dev');
-  t.is(config.region, 'eu-west-1');
+  t.is(config.from, 'no-reply@arandadeduero.es');
+  t.is(config.tenant, 'arandadeduero.es');
+  t.is(config.clientId, DEFAULT_CLIENT_ID);
 });
 
-test('loadMailConfig acepta remitente y región propios (y vacíos cuentan como no definidos)', (t) => {
-  const own = loadMailConfig(goodEnv({ MAIL_FROM: 'avisos@example.com', AWS_REGION: 'eu-south-2' }));
+test('loadMailConfig acepta remitente, inquilino y app propios (y vacíos cuentan como no definidos)', (t) => {
+  const own = loadMailConfig(goodEnv({ MAIL_FROM: 'avisos@example.com', MS_TENANT: 'example.com', MS_CLIENT_ID: 'otra-app' }));
   t.is(own.from, 'avisos@example.com');
-  t.is(own.region, 'eu-south-2');
-  const empty = loadMailConfig(goodEnv({ MAIL_FROM: '', AWS_REGION: '' }));
-  t.is(empty.from, 'no-reply@arandadeduero.dev');
-  t.is(empty.region, 'eu-west-1');
+  t.is(own.tenant, 'example.com');
+  t.is(own.clientId, 'otra-app');
+  const empty = loadMailConfig(goodEnv({ MAIL_FROM: '', MS_TENANT: '', MS_CLIENT_ID: '' }));
+  t.is(empty.from, 'no-reply@arandadeduero.es');
+  t.is(empty.tenant, 'arandadeduero.es');
+  t.is(empty.clientId, DEFAULT_CLIENT_ID);
 });
 
 test('loadMailConfig falla si la lista es incorrecta', (t) => {
@@ -86,10 +89,10 @@ test('loadMailConfig falla si la lista es incorrecta', (t) => {
   t.throws(() => loadMailConfig(goodEnv({ NOTIFY_TO: 'a@x.com;b@y.org' })), { message: /no válidas/ });
 });
 
-test('loadMailConfig falla si faltan credenciales, sin revelar ningún valor', (t) => {
-  const error = t.throws(() => loadMailConfig(goodEnv({ AWS_SECRET_ACCESS_KEY: '' })), { message: /AWS_SECRET_ACCESS_KEY/ });
-  t.notRegex(error.message, new RegExp(FAKE_KEY_ID));
-  t.throws(() => loadMailConfig(goodEnv({ AWS_ACCESS_KEY_ID: undefined })), { message: /AWS_ACCESS_KEY_ID/ });
+test('loadMailConfig falla si falta el token OIDC de GitHub, sin revelar ningún valor', (t) => {
+  const error = t.throws(() => loadMailConfig(goodEnv({ ACTIONS_ID_TOKEN_REQUEST_TOKEN: '' })), { message: /ACTIONS_ID_TOKEN_REQUEST_TOKEN.*id-token: write/ });
+  t.false(error.message.includes(FAKE_URL));
+  t.throws(() => loadMailConfig(goodEnv({ ACTIONS_ID_TOKEN_REQUEST_URL: undefined })), { message: /ACTIONS_ID_TOKEN_REQUEST_URL/ });
 });
 
 test('loadMailConfig falla si el remitente no es una dirección', (t) => {
@@ -396,7 +399,7 @@ test('muestra: asunto con prefijo, línea inicial en el texto y aviso en el HTML
 
 const fakeClient = () => {
   const sent = [];
-  return { sent, send: async (command) => { sent.push(command.input); } };
+  return { sent, send: async (message) => { sent.push(message); } };
 };
 
 test('sendDigest envía los destinatarios solo en CCO', async (t) => {
@@ -406,18 +409,13 @@ test('sendDigest envía los destinatarios solo en CCO', async (t) => {
 
   t.is(messages, 1);
   const [input] = client.sent;
-  t.deepEqual(input.Destination, { BccAddresses: ['uno@example.com', 'dos@example.org'] });
-  t.false('ToAddresses' in input.Destination);
-  t.false('CcAddresses' in input.Destination);
-  t.is(input.Source, 'no-reply@arandadeduero.dev');
-  t.regex(input.Message.Subject.Data, /^Novedades de contratación: 1 anuncio nuevo$/);
-  t.is(input.Message.Subject.Charset, 'UTF-8');
-  t.is(input.Message.Body.Text.Charset, 'UTF-8');
-  t.is(input.Message.Body.Html.Charset, 'UTF-8');
-  t.regex(input.Message.Body.Html.Data, /^<!doctype html>/);
-  t.notRegex(input.Message.Body.Html.Data, /example\.(com|org)/);
+  t.deepEqual(Object.keys(input).sort(), ['bcc', 'html', 'subject', 'text']); // ni to ni cc
+  t.deepEqual(input.bcc, ['uno@example.com', 'dos@example.org']);
+  t.regex(input.subject, /^Novedades de contratación: 1 anuncio nuevo$/);
+  t.regex(input.html, /^<!doctype html>/);
+  t.notRegex(input.html, /example\.(com|org)/);
   // el cuerpo no contiene a los destinatarios
-  t.notRegex(input.Message.Body.Text.Data, /example\.(com|org)/);
+  t.notRegex(input.text, /example\.(com|org)/);
 });
 
 test('sendDigest reparte en varios mensajes si hay más de 50 destinatarios', async (t) => {
@@ -426,13 +424,13 @@ test('sendDigest reparte en varios mensajes si hay más de 50 destinatarios', as
   const recipients = Array.from({ length: total }, (_, i) => `persona${i}@example.com`);
   const messages = await sendDigest({
     config: {
-      enabled: true, recipients, from: 'no-reply@arandadeduero.dev', region: 'eu-west-1',
+      enabled: true, recipients, from: 'no-reply@arandadeduero.es',
     },
     entries: [entryFor('Pleno del Ayuntamiento de Aranda de Duero')],
     client,
   });
   t.is(messages, 3);
-  t.deepEqual(client.sent.map((m) => m.Destination.BccAddresses.length), [50, 50, 5]);
+  t.deepEqual(client.sent.map((m) => m.bcc.length), [50, 50, 5]);
 });
 
 test('sendDigest no envía nada si el aviso está desactivado o no hay anuncios nuevos', async (t) => {
@@ -456,14 +454,13 @@ test('index.js falla antes de descargar si NOTIFY_TO está mal formada y no impr
   t.is(result.status, 1);
   t.regex(result.stderr, /elementos vacíos/);
   t.false(output.includes(FAKE_SECRET));
-  t.false(output.includes(FAKE_KEY_ID));
   t.notRegex(output, /Descargando/); // no llegó a pedir ningún feed
 });
 
-test('index.js falla antes de descargar si faltan las credenciales de AWS', (t) => {
+test('index.js falla antes de descargar si falta el token OIDC de GitHub', (t) => {
   const result = runIndex({ SEND_EMAILS: '1', NOTIFY_TO: 'uno@example.com' });
   t.is(result.status, 1);
-  t.regex(result.stderr, /AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY/);
+  t.regex(result.stderr, /ACTIONS_ID_TOKEN_REQUEST_URL, ACTIONS_ID_TOKEN_REQUEST_TOKEN/);
   t.notRegex(result.stdout, /Descargando/);
 });
 
@@ -497,17 +494,17 @@ test('sampleDigestInputs lee las aperturas reales y tolera un dump vacío', asyn
   t.is(openingsOf({ id: 'https://x/9' }), null);
 });
 
-test('sendDigest con sample marca el asunto, avisa en el texto y devuelve cada MessageId a onSent', async (t) => {
-  const client = { sent: [], send: async (c) => { client.sent.push(c.input); return { MessageId: 'abc' }; } };
+test('sendDigest con sample marca el asunto, avisa en el texto y devuelve cada resultado del envío a onSent', async (t) => {
+  const client = { sent: [], send: async (m) => { client.sent.push(m); return { id: 'abc' }; } };
   const ids = [];
   await sendDigest({
     config: loadMailConfig(goodEnv()),
     entries: [entryFor('Alcaldía del Ayuntamiento de Aranda de Duero')],
     client,
     sample: true,
-    onSent: (r) => ids.push(r.MessageId),
+    onSent: (r) => ids.push(r.id),
   });
   t.deepEqual(ids, ['abc']);
-  t.regex(client.sent[0].Message.Subject.Data, /^\[MUESTRA\] /);
-  t.regex(client.sent[0].Message.Body.Html.Data, /Correo de muestra/);
+  t.regex(client.sent[0].subject, /^\[MUESTRA\] /);
+  t.regex(client.sent[0].html, /Correo de muestra/);
 });

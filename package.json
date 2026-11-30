@@ -37,7 +37,6 @@
   "license": "EUPL-1.2",
   "type": "module",
   "dependencies": {
-    "@aws-sdk/client-ses": "^3.1175.0",
     "fast-xml-parser": "^5.12.1"
   },
   "devDependencies": {
