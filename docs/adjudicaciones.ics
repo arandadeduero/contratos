@@ -688,41 +688,4 @@ DESCRIPTION:Contratación espectáculo La bella durmiente\, el musical de t
 URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
  n&idEvl=2M1ZJtjytph4zIRvjBVCSw%3D%3D
 END:VEVENT
-BEGIN:VEVENT
-UID:l-20317636-adj@contratacion-estado
-DTSTAMP:20261005T055810Z
-LAST-MODIFIED:20261005T055810Z
-SEQUENCE:1791179890
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-SUMMARY:ADJ: Contrato de mantenimiento y certificación de los medidores de
-  cloro en continuo del Ayuntamiento de Aranda de Duero.
-DESCRIPTION:Contrato de mantenimiento y certificación de los medidores de 
- cloro en continuo del Ayuntamiento de Aranda de Duero.\nExpediente: ABR_SM
- PL/SERV/2026000030\nPublicada: 2026-08-19\nFin del plazo de ofertas: 2026-
- 09-03 23:59\nAdjudicada el 2026-09-30 a HANNA instruments\,S.L.\nFin previ
- sto del contrato: 2028-09-30 (estimado: adjudicación + duración)\nhttps:
- //contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=i
- PNNbTdg5vFJ8Trn0ZPzLw%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=iPNNbTdg5vFJ8Trn0ZPzLw%3D%3D
-END:VEVENT
-BEGIN:VEVENT
-UID:m-20617062-adj@contratacion-estado
-DTSTAMP:20261002T082739Z
-LAST-MODIFIED:20261002T082739Z
-SEQUENCE:1790929659
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-SUMMARY:ADJ. MENOR: Contrato para el control de la población de palomas de
- l municipio de Aranda de Duero
-DESCRIPTION:Contrato para el control de la población de palomas del munici
- pio de Aranda de Duero\nExpediente: MEN/SERV/2026000109\nPublicada: 2026-1
- 0-02\nAdjudicada el 2026-09-30 a DIAZ*SANCHEZ\,EDUARDO\nFin previsto del c
- ontrato: 2027-04-30 (estimado: adjudicación + duración)\nhttps://contrat
- aciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OpJlmTUb2H
- eIzo3LHNPGcQ%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=OpJlmTUb2HeIzo3LHNPGcQ%3D%3D
-END:VEVENT
 END:VCALENDAR
