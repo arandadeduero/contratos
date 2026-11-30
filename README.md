@@ -111,7 +111,7 @@ tiene una credencial federada que confía solo en este repositorio y la rama `ma
 Configuración en Microsoft 365 (una sola vez, la hace un administrador del inquilino):
 
 1. **Buzón**: `no-reply@arandadeduero.es` como buzón compartido (sin licencia; el inicio de sesión queda bloqueado).
-2. **App de Entra ID** `contratos-github` (ID de aplicación `0cfe27c9-86cb-4f43-837e-3fcfff2ae9d8`, el valor por
+2. **App de Entra ID** `contratos-github` (ID de aplicación `02cd89e4-ba86-4ca7-bf33-61846ef058b3`, el valor por
    defecto de `MS_CLIENT_ID` en `lib/notify.js`). Sin secreto de cliente y **sin** el permiso `Mail.Send` en «Permisos
    de API»: ese permiso permitiría enviar como cualquier usuario del Ayuntamiento.
 3. **Limitar la app a ese buzón** con RBAC for Applications de Exchange Online. `-ObjectId` es el de la
@@ -119,10 +119,10 @@ Configuración en Microsoft 365 (una sola vez, la hace un administrador del inqu
 
    ```powershell
    Connect-ExchangeOnline
-   New-ServicePrincipal -AppId 0cfe27c9-86cb-4f43-837e-3fcfff2ae9d8 -ObjectId <id-de-objeto-de-la-aplicación-empresarial> -DisplayName "contratos-github"
+   New-ServicePrincipal -AppId 02cd89e4-ba86-4ca7-bf33-61846ef058b3 -ObjectId <id-de-objeto-de-la-aplicación-empresarial> -DisplayName "contratos-github"
    New-ManagementScope -Name "solo-noreply" -RecipientRestrictionFilter "PrimarySmtpAddress -eq 'no-reply@arandadeduero.es'"
-   New-ManagementRoleAssignment -App 0cfe27c9-86cb-4f43-837e-3fcfff2ae9d8 -Role "Application Mail.Send" -CustomResourceScope "solo-noreply"
-   Test-ServicePrincipalAuthorization -Identity 0cfe27c9-86cb-4f43-837e-3fcfff2ae9d8 -Resource no-reply@arandadeduero.es
+   New-ManagementRoleAssignment -App 02cd89e4-ba86-4ca7-bf33-61846ef058b3 -Role "Application Mail.Send" -CustomResourceScope "solo-noreply"
+   Test-ServicePrincipalAuthorization -Identity 02cd89e4-ba86-4ca7-bf33-61846ef058b3 -Resource no-reply@arandadeduero.es
    ```
 
 4. **Credencial federada** (app > Certificados y secretos > Credenciales federadas > GitHub Actions): organización
