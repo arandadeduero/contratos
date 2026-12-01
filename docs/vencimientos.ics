@@ -1965,29 +1965,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:m-19255366-fin@contratacion-estado
-DTSTAMP:20260316T075623Z
-LAST-MODIFIED:20260316T075623Z
-SEQUENCE:1773647783
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:AVISO FIN: Contrato de educación ambiental "Conocer para Cuidar II
- I"
-DESCRIPTION:Contrato de educación ambiental "Conocer para Cuidar III"\nExp
- ediente: MEN/SERV/2026000002\nPublicada: 2026-03-16\nAdjudicada el 2026-03
- -12 a PEDRHEBE S.L.\nFin previsto del contrato: 2026-10-01\nhttps://contra
- taciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0h5fgXF3S
- JV6nTs9LZ9RhQ%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=0h5fgXF3SJV6nTs9LZ9RhQ%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AVISO FIN: Contrato de educación ambiental "Conocer para Cuida
- r III"
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:l-18690471-fin@contratacion-estado
 DTSTAMP:20260225T121416Z
 LAST-MODIFIED:20260225T121416Z
