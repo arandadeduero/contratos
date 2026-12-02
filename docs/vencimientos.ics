@@ -6,6 +6,30 @@ METHOD:PUBLISH
 X-WR-CALNAME:Contratación Aranda de Duero · Vencimientos de contratos
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
+UID:m-21040933-fin@contratacion-estado
+DTSTAMP:20261201T114825Z
+LAST-MODIFIED:20261201T114825Z
+SEQUENCE:1796125705
+DTSTART;VALUE=DATE:20280216
+DTEND;VALUE=DATE:20280217
+SUMMARY:AVISO FIN: Sustitución parcial de la red de saneamiento en la call
+ e Santo Domingo
+DESCRIPTION:Sustitución parcial de la red de saneamiento en la calle Santo
+  Domingo\nExpediente: MEN/OBR/2026000129\nPublicada: 2026-12-01\nAdjudicad
+ a el 2026-12-01 a CONSTRUCTORA CASTILLA URBANIZA SL\nFin previsto del cont
+ rato: 2028-02-16 (estimado: adjudicación + duración)\nhttps://contrataci
+ ondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iD3I3e%2Flyx9
+ %2BF6L2uCfUWg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=iD3I3e%2Flyx9%2BF6L2uCfUWg%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AVISO FIN: Sustitución parcial de la red de saneamiento en la 
+ calle Santo Domingo
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:l-20416971-fin@contratacion-estado
 DTSTAMP:20261125T124853Z
 LAST-MODIFIED:20261125T124853Z
