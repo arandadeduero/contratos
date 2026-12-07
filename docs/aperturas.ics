@@ -2476,26 +2476,6 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
  n&idEvl=jyHv%2B0LxGpN9Zh%2FyRJgM8w%3D%3D
 END:VEVENT
 BEGIN:VEVENT
-UID:l-20698366-adj@contratacion-estado
-DTSTAMP:20261015T065119Z
-LAST-MODIFIED:20261015T065119Z
-SEQUENCE:1792047079
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-SUMMARY:ADJ: Contrato basado en Acuerdo Marco de la Central de Compras de l
- a FEMP para la contratación del Seguro para la flota de vehículos del Ay
- untamiento de Aranda de Duero (Lote 11)
-DESCRIPTION:Contrato basado en Acuerdo Marco de la Central de Compras de la
-  FEMP para la contratación del Seguro para la flota de vehículos del Ayu
- ntamiento de Aranda de Duero (Lote 11)\nExpediente: 2026/00019536R\nPublic
- ada: 2026-10-15\nAdjudicada el 2026-10-07 a OCCIDENT GCO SOCIEDAD ANONIMA 
- DE SEGUROS Y REASEGUROS\nFin previsto del contrato: 2027-10-10\nhttps://co
- ntrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jyHv%
- 2B0LxGpN9Zh%2FyRJgM8w%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=jyHv%2B0LxGpN9Zh%2FyRJgM8w%3D%3D
-END:VEVENT
-BEGIN:VEVENT
 UID:l-20698366-fin@contratacion-estado
 DTSTAMP:20261015T065119Z
 LAST-MODIFIED:20261015T065119Z
@@ -2523,23 +2503,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:m-20686803-adj@contratacion-estado
-DTSTAMP:20261013T071527Z
-LAST-MODIFIED:20261013T071527Z
-SEQUENCE:1791875727
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-SUMMARY:ADJ. MENOR: Contratación de la obra de teatro El hijo de la cómic
- a
-DESCRIPTION:Contratación de la obra de teatro El hijo de la cómica\nExped
- iente: MEN/SERV/2026000081\nPublicada: 2026-10-13\nAdjudicada el 2026-10-0
- 7 a PENTACION ESPECTACULOS SA\nFin previsto del contrato: 2026-11-26\nhttp
- s://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl
- =x7KldCHxQRp%2BF6L2uCfUWg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=x7KldCHxQRp%2BF6L2uCfUWg%3D%3D
-END:VEVENT
-BEGIN:VEVENT
 UID:m-20686803-fin@contratacion-estado
 DTSTAMP:20261013T071527Z
 LAST-MODIFIED:20261013T071527Z
@@ -2560,23 +2523,6 @@ DESCRIPTION:AVISO FIN: Contratación de la obra de teatro El hijo de la có
  mica
 TRIGGER:-PT15H
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:m-20703056-adj@contratacion-estado
-DTSTAMP:20261015T054631Z
-LAST-MODIFIED:20261015T054631Z
-SEQUENCE:1792043191
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-SUMMARY:ADJ. MENOR: Contratación espectáculo La bella durmiente\, el musi
- cal de tus recuerdos
-DESCRIPTION:Contratación espectáculo La bella durmiente\, el musical de t
- us recuerdos\nExpediente: MEN/SERV/2026000083\nPublicada: 2026-10-15\nAdju
- dicada el 2026-10-07 a TRENCADIS PRODUCCIONS SL\nFin previsto del contrato
- : 2026-12-11\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detall
- e_licitacion&idEvl=2M1ZJtjytph4zIRvjBVCSw%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=2M1ZJtjytph4zIRvjBVCSw%3D%3D
 END:VEVENT
 BEGIN:VEVENT
 UID:m-20703056-fin@contratacion-estado
