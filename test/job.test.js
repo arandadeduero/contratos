@@ -116,7 +116,9 @@ test('runJob: descarga el anuncio, consulta sus aperturas reales y las incluye e
 
   // ficheros: versión nueva, punto de control y aperturas
   t.is(readdirSync(join(dump, 'licitaciones')).length, 2);
-  t.true('licitaciones' in JSON.parse(readFileSync(join(dump, '.state.json'), 'utf8')));
+  const state = JSON.parse(readFileSync(join(dump, '.state.json'), 'utf8'));
+  t.true('licitaciones' in state);
+  t.regex(state.heads.licitaciones, /^[0-9a-f]{64}$/); // huella de la primera página, para no recorrer un feed sin cambios
   const store = JSON.parse(readFileSync(join(dump, 'aperturas.json'), 'utf8'));
   t.is(store['999'].events.length, 3);
   t.is(store['999'].source.name, 'Pliego');
