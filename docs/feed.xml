@@ -5,9 +5,59 @@
   <subtitle>Nuevas licitaciones, adjudicaciones y contratos menores adjudicados del Ayuntamiento de Aranda de Duero, según la Plataforma de Contratación del Sector Público.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://contratos.arandadeduero.es/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://contratos.arandadeduero.es/"/>
-  <updated>2026-12-01T00:00:00Z</updated>
+  <updated>2026-12-02T00:00:00Z</updated>
   <author><name>Ayuntamiento de Aranda de Duero</name></author>
   <generator>contratacion-estado (lib/feed.js)</generator>
+  <entry>
+    <id>tag:contratos.arandadeduero.es,2026:l-20670799-adjudicacion</id>
+    <title>Adjudicación: Contrato de servicios para la Dirección de Obra, la Dirección de Ejecución de Obra y la Coordinación de Seguridad y Salud de las obras de reurbanización de las calles del entorno de &quot;Los Bloques&quot;, situados en la UR-5 del ERRP de Santa Catalina. — EIC, ESTUDIO DE INGENIERÍA CIVIL, S.L.</title>
+    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=gwvjtJozm7peKgd8LfVV9g%3D%3D"/>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="adjudicacion" label="Adjudicación"/>
+    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
+Presupuesto base de licitación sin IVA: 21.627,73 €.
+Adjudicatario: EIC, ESTUDIO DE INGENIERÍA CIVIL, S.L..
+Importe de adjudicación sin IVA: 19.750,00 €.
+Expediente: ABR/SERV/2026000044.</summary>
+    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
+Presupuesto base de licitación sin IVA: 21.627,73 €.
+Adjudicatario: EIC, ESTUDIO DE INGENIERÍA CIVIL, S.L..
+Importe de adjudicación sin IVA: 19.750,00 €.
+Expediente: ABR/SERV/2026000044.</content>
+  </entry>
+  <entry>
+    <id>tag:contratos.arandadeduero.es,2026:l-21044924-licitacion</id>
+    <title>Nueva licitación: Servicio de Dirección de Obra y Coordinación de Seguridad y Salud en las Obras de reparación de aceras en Polígonos Industriales de Aranda de Duero.</title>
+    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=9naJZy%2B5ba69Hd5zqvq9cg%3D%3D"/>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="licitacion" label="Nueva licitación"/>
+    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
+Presupuesto base de licitación sin IVA: 5.256,55 €.
+Plazo de presentación de ofertas: hasta el 17/12/2026 a las 23:59.
+Expediente: ABR_SMPL/SERV/2026000055.</summary>
+    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
+Presupuesto base de licitación sin IVA: 5.256,55 €.
+Plazo de presentación de ofertas: hasta el 17/12/2026 a las 23:59.
+Expediente: ABR_SMPL/SERV/2026000055.</content>
+  </entry>
+  <entry>
+    <id>tag:contratos.arandadeduero.es,2026:l-21044934-licitacion</id>
+    <title>Nueva licitación: Contratación del servicio de impartición de un Taller de confección de Trajes Regionales para la Escuela Municipal de Folclore de Aranda de Duero.</title>
+    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=CmQA%2Bm9W10fzAq95uGTrDQ%3D%3D"/>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <category term="licitacion" label="Nueva licitación"/>
+    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
+Presupuesto base de licitación sin IVA: 34.428,00 €.
+Plazo de presentación de ofertas: hasta el 17/12/2026 a las 23:59.
+Expediente: ABR_SMPL/SERV/2026000053.</summary>
+    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
+Presupuesto base de licitación sin IVA: 34.428,00 €.
+Plazo de presentación de ofertas: hasta el 17/12/2026 a las 23:59.
+Expediente: ABR_SMPL/SERV/2026000053.</content>
+  </entry>
   <entry>
     <id>tag:contratos.arandadeduero.es,2026:m-21040933-menor</id>
     <title>Contrato menor adjudicado: Sustitución parcial de la red de saneamiento en la calle Santo Domingo — CONSTRUCTORA CASTILLA URBANIZA SL</title>
@@ -1208,42 +1258,6 @@ Expediente: NEG_SINP/SERV/2026000031.</summary>
     <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
 Presupuesto base de licitación sin IVA: 25.000,00 €.
 Plazo de presentación de ofertas: hasta el 25/08/2026 a las 23:59.
-Expediente: NEG_SINP/SERV/2026000031.</content>
-  </entry>
-  <entry>
-    <id>tag:contratos.arandadeduero.es,2026:l-19806745-adjudicacion</id>
-    <title>Adjudicación: Constitución de un derecho de superficies sobre parcela destinada a puerto seco — ASERCOMEX LOGISTICS SL</title>
-    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=P0XcA8xTHJjXOjazN1Dw9Q%3D%3D"/>
-    <published>2026-09-03T00:00:00Z</published>
-    <updated>2026-09-03T00:00:00Z</updated>
-    <category term="adjudicacion" label="Adjudicación"/>
-    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 0,00 €.
-Adjudicatario: ASERCOMEX LOGISTICS SL.
-Importe de adjudicación sin IVA: 1.900.000,00 €.
-Expediente: 2025/0025377G-2.</summary>
-    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 0,00 €.
-Adjudicatario: ASERCOMEX LOGISTICS SL.
-Importe de adjudicación sin IVA: 1.900.000,00 €.
-Expediente: 2025/0025377G-2.</content>
-  </entry>
-  <entry>
-    <id>tag:contratos.arandadeduero.es,2026:l-20377047-adjudicacion</id>
-    <title>Adjudicación: Contratación de la actuación musical de &quot;Kiko Veneno&quot; el sábado 5 de septiembre de 2026, para la IX Fiesta de la Vendimia de Aranda de Duero. — EL PLANETA SONORO, S.L.</title>
-    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=b%2BuyqCyJvYh%2FR5QFTlaM4A%3D%3D"/>
-    <published>2026-09-03T00:00:00Z</published>
-    <updated>2026-09-03T00:00:00Z</updated>
-    <category term="adjudicacion" label="Adjudicación"/>
-    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 25.000,00 €.
-Adjudicatario: EL PLANETA SONORO, S.L..
-Importe de adjudicación sin IVA: 25.000,00 €.
-Expediente: NEG_SINP/SERV/2026000031.</summary>
-    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 25.000,00 €.
-Adjudicatario: EL PLANETA SONORO, S.L..
-Importe de adjudicación sin IVA: 25.000,00 €.
 Expediente: NEG_SINP/SERV/2026000031.</content>
   </entry>
 </feed>

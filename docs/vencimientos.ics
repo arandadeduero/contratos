@@ -6,6 +6,37 @@ METHOD:PUBLISH
 X-WR-CALNAME:Contratación Aranda de Duero · Vencimientos de contratos
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
+UID:l-20670799-fin@contratacion-estado
+DTSTAMP:20261203T142927Z
+LAST-MODIFIED:20261203T142927Z
+SEQUENCE:1796308167
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:AVISO FIN: Contrato de servicios para la Dirección de Obra\, la Di
+ rección de Ejecución de Obra y la Coordinación de Seguridad y Salud de 
+ las obras de reurbanización de las calles del entorno de "Los Bloques"\, 
+ situados en la UR-5 del ERRP de Santa Catalina.
+DESCRIPTION:Contrato de servicios para la Dirección de Obra\, la Direcció
+ n de Ejecución de Obra y la Coordinación de Seguridad y Salud de las obr
+ as de reurbanización de las calles del entorno de "Los Bloques"\, situado
+ s en la UR-5 del ERRP de Santa Catalina.\nExpediente: ABR/SERV/2026000044\
+ nPublicada: 2026-10-09\nFin del plazo de ofertas: 2026-10-26 23:59\nAdjudi
+ cada el 2026-12-02 a EIC\, ESTUDIO DE INGENIERÍA CIVIL\, S.L.\nFin previs
+ to del contrato: 2027-12-02 (estimado: adjudicación + duración)\nhttps:/
+ /contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gw
+ vjtJozm7peKgd8LfVV9g%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=gwvjtJozm7peKgd8LfVV9g%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AVISO FIN: Contrato de servicios para la Dirección de Obra\, l
+ a Dirección de Ejecución de Obra y la Coordinación de Seguridad y Salud
+  de las obras de reurbanización de las calles del entorno de "Los Bloques
+ "\, situados en la UR-5 del ERRP de Santa Catalina.
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:m-21040933-fin@contratacion-estado
 DTSTAMP:20261201T114825Z
 LAST-MODIFIED:20261201T114825Z
@@ -273,9 +304,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:l-20585907-fin@contratacion-estado
-DTSTAMP:20261117T080427Z
-LAST-MODIFIED:20261117T080427Z
-SEQUENCE:1794902667
+DTSTAMP:20261203T123236Z
+LAST-MODIFIED:20261203T123236Z
+SEQUENCE:1796301156
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:AVISO FIN: Suministro de material de informática para la Escuela M

@@ -12177,8 +12177,8 @@
     "ref": "ABR_SMPL/SUMIN/2026000040",
     "title": "Suministro de material de informática para la Escuela Municipal de Música y Danza del Ayuntamiento de Aranda de Duero",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NaEKU6sc64oIYE3ZiZ%2BxmQ%3D%3D",
-    "status": "ADJ",
-    "version": 1794902667962,
+    "status": "RES",
+    "version": 1796301156133,
     "source": {
       "name": "Pliego",
       "published": "2026-09-29T12:14:09.000Z"
@@ -12289,8 +12289,8 @@
     "ref": "ABR/SERV/2026000044",
     "title": "Contrato de servicios para la Dirección de Obra, la Dirección de Ejecución de Obra y la Coordinación de Seguridad y Salud de las obras de reurbanización de las calles del entorno de \"Los Bloques\", situados en la UR-5 del ERRP de Santa Catalina.",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gwvjtJozm7peKgd8LfVV9g%3D%3D",
-    "status": "EV",
-    "version": 1794577658252,
+    "status": "RES",
+    "version": 1796308167322,
     "source": {
       "name": "Pliego",
       "published": "2026-10-09T11:10:57.000Z"
@@ -12423,8 +12423,8 @@
     "ref": "ABR/SERV/2026000050",
     "title": "Servicio de vigilancia de seguridad para las Concejalías de Festejos, Juventud y Administración General",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D",
-    "status": "PUB",
-    "version": 1794487113526,
+    "status": "EV",
+    "version": 1796116228908,
     "source": {
       "name": "Pliego",
       "published": "2026-11-12T12:38:33.000Z"
@@ -12525,6 +12525,52 @@
         "sobre": "Sobre ÚNICO -Documentación administrativa y documentación relativa a criterios de adjudicación automáticos",
         "date": "2026-12-18",
         "time": "09:00",
+        "place": "Salón de Plenos",
+        "address": "PZ MAYOR, 1, ARANDA DE DUERO",
+        "public": true
+      }
+    ]
+  },
+  "21044924": {
+    "ref": "ABR_SMPL/SERV/2026000055",
+    "title": "Servicio de Dirección de Obra y Coordinación de Seguridad y Salud en las Obras de reparación de aceras en Polígonos Industriales de Aranda de Duero.",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9naJZy%2B5ba69Hd5zqvq9cg%3D%3D",
+    "status": "PUB",
+    "version": 1796208308185,
+    "source": {
+      "name": "Rectificación de Pliego",
+      "published": "2026-12-02T10:45:08.000Z"
+    },
+    "events": [
+      {
+        "kind": 4,
+        "type": "Apertura sobre oferta económica",
+        "sobre": "Sobre Único - Documentación administrativa y Documentación relativa a criterios de adjudicación automáticos",
+        "date": "2026-12-18",
+        "time": "09:30",
+        "place": "Salón de Plenos",
+        "address": "PZ MAYOR, 1, ARANDA DE DUERO",
+        "public": true
+      }
+    ]
+  },
+  "21044934": {
+    "ref": "ABR_SMPL/SERV/2026000053",
+    "title": "Contratación del servicio de impartición de un Taller de confección de Trajes Regionales para la Escuela Municipal de Folclore de Aranda de Duero.",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CmQA%2Bm9W10fzAq95uGTrDQ%3D%3D",
+    "status": "PUB",
+    "version": 1796207900113,
+    "source": {
+      "name": "Pliego",
+      "published": "2026-12-02T10:38:20.000Z"
+    },
+    "events": [
+      {
+        "kind": 4,
+        "type": "Apertura sobre oferta económica",
+        "sobre": "Sobre ÚNICO -Documentación administrativa y documentación relativa a criterios de adjudicación automáticos",
+        "date": "2026-12-18",
+        "time": "10:00",
         "place": "Salón de Plenos",
         "address": "PZ MAYOR, 1, ARANDA DE DUERO",
         "public": true

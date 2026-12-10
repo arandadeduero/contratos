@@ -6,6 +6,167 @@ METHOD:PUBLISH
 X-WR-CALNAME:Contratación Aranda de Duero · Plazos de licitaciones
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
+UID:l-21044924-pub@contratacion-estado
+DTSTAMP:20261202T104508Z
+LAST-MODIFIED:20261202T104508Z
+SEQUENCE:1796208308
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:PUB: Servicio de Dirección de Obra y Coordinación de Seguridad y 
+ Salud en las Obras de reparación de aceras en Polígonos Industriales de 
+ Aranda de Duero.
+DESCRIPTION:Servicio de Dirección de Obra y Coordinación de Seguridad y S
+ alud en las Obras de reparación de aceras en Polígonos Industriales de A
+ randa de Duero.\nExpediente: ABR_SMPL/SERV/2026000055\nPublicada: 2026-12-
+ 02\nFin del plazo de ofertas: 2026-12-17 23:59\nhttps://contrataciondelest
+ ado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9naJZy%2B5ba69Hd5zqvq
+ 9cg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=9naJZy%2B5ba69Hd5zqvq9cg%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:l-21044924-ult@contratacion-estado
+DTSTAMP:20261202T104508Z
+LAST-MODIFIED:20261202T104508Z
+SEQUENCE:1796208308
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:ULT. DÍA: Servicio de Dirección de Obra y Coordinación de Seguri
+ dad y Salud en las Obras de reparación de aceras en Polígonos Industrial
+ es de Aranda de Duero.
+DESCRIPTION:Servicio de Dirección de Obra y Coordinación de Seguridad y S
+ alud en las Obras de reparación de aceras en Polígonos Industriales de A
+ randa de Duero.\nExpediente: ABR_SMPL/SERV/2026000055\nPublicada: 2026-12-
+ 02\nFin del plazo de ofertas: 2026-12-17 23:59\nhttps://contrataciondelest
+ ado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9naJZy%2B5ba69Hd5zqvq
+ 9cg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=9naJZy%2B5ba69Hd5zqvq9cg%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ULT. DÍA: Servicio de Dirección de Obra y Coordinación de Se
+ guridad y Salud en las Obras de reparación de aceras en Polígonos Indust
+ riales de Aranda de Duero.
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:l-21044934-pub@contratacion-estado
+DTSTAMP:20261202T103820Z
+LAST-MODIFIED:20261202T103820Z
+SEQUENCE:1796207900
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:PUB: Contratación del servicio de impartición de un Taller de con
+ fección de Trajes Regionales para la Escuela Municipal de Folclore de Ara
+ nda de Duero.
+DESCRIPTION:Contratación del servicio de impartición de un Taller de conf
+ ección de Trajes Regionales para la Escuela Municipal de Folclore de Aran
+ da de Duero.\nExpediente: ABR_SMPL/SERV/2026000053\nPublicada: 2026-12-02\
+ nFin del plazo de ofertas: 2026-12-17 23:59\nhttps://contrataciondelestado
+ .es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CmQA%2Bm9W10fzAq95uGTrDQ
+ %3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=CmQA%2Bm9W10fzAq95uGTrDQ%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:l-21044934-ult@contratacion-estado
+DTSTAMP:20261202T103820Z
+LAST-MODIFIED:20261202T103820Z
+SEQUENCE:1796207900
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:ULT. DÍA: Contratación del servicio de impartición de un Taller 
+ de confección de Trajes Regionales para la Escuela Municipal de Folclore 
+ de Aranda de Duero.
+DESCRIPTION:Contratación del servicio de impartición de un Taller de conf
+ ección de Trajes Regionales para la Escuela Municipal de Folclore de Aran
+ da de Duero.\nExpediente: ABR_SMPL/SERV/2026000053\nPublicada: 2026-12-02\
+ nFin del plazo de ofertas: 2026-12-17 23:59\nhttps://contrataciondelestado
+ .es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CmQA%2Bm9W10fzAq95uGTrDQ
+ %3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=CmQA%2Bm9W10fzAq95uGTrDQ%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ULT. DÍA: Contratación del servicio de impartición de un Tal
+ ler de confección de Trajes Regionales para la Escuela Municipal de Folcl
+ ore de Aranda de Duero.
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:l-20670799-ult@contratacion-estado
+DTSTAMP:20261203T142927Z
+LAST-MODIFIED:20261203T142927Z
+SEQUENCE:1796308167
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:ULT. DÍA: Contrato de servicios para la Dirección de Obra\, la Di
+ rección de Ejecución de Obra y la Coordinación de Seguridad y Salud de 
+ las obras de reurbanización de las calles del entorno de "Los Bloques"\, 
+ situados en la UR-5 del ERRP de Santa Catalina.
+DESCRIPTION:Contrato de servicios para la Dirección de Obra\, la Direcció
+ n de Ejecución de Obra y la Coordinación de Seguridad y Salud de las obr
+ as de reurbanización de las calles del entorno de "Los Bloques"\, situado
+ s en la UR-5 del ERRP de Santa Catalina.\nExpediente: ABR/SERV/2026000044\
+ nPublicada: 2026-10-09\nFin del plazo de ofertas: 2026-10-26 23:59\nAdjudi
+ cada el 2026-12-02 a EIC\, ESTUDIO DE INGENIERÍA CIVIL\, S.L.\nFin previs
+ to del contrato: 2027-12-02 (estimado: adjudicación + duración)\nhttps:/
+ /contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gw
+ vjtJozm7peKgd8LfVV9g%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=gwvjtJozm7peKgd8LfVV9g%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ULT. DÍA: Contrato de servicios para la Dirección de Obra\, l
+ a Dirección de Ejecución de Obra y la Coordinación de Seguridad y Salud
+  de las obras de reurbanización de las calles del entorno de "Los Bloques
+ "\, situados en la UR-5 del ERRP de Santa Catalina.
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:l-20896827-pub@contratacion-estado
+DTSTAMP:20261201T091028Z
+LAST-MODIFIED:20261201T091028Z
+SEQUENCE:1796116228
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:PUB: Servicio de vigilancia de seguridad para las Concejalías de F
+ estejos\, Juventud y Administración General
+DESCRIPTION:Servicio de vigilancia de seguridad para las Concejalías de Fe
+ stejos\, Juventud y Administración General\nExpediente: ABR/SERV/20260000
+ 50\nPublicada: 2026-11-12\nFin del plazo de ofertas: 2026-11-27 23:59\nhtt
+ ps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEv
+ l=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:l-20896827-ult@contratacion-estado
+DTSTAMP:20261201T091028Z
+LAST-MODIFIED:20261201T091028Z
+SEQUENCE:1796116228
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:ULT. DÍA: Servicio de vigilancia de seguridad para las Concejalía
+ s de Festejos\, Juventud y Administración General
+DESCRIPTION:Servicio de vigilancia de seguridad para las Concejalías de Fe
+ stejos\, Juventud y Administración General\nExpediente: ABR/SERV/20260000
+ 50\nPublicada: 2026-11-12\nFin del plazo de ofertas: 2026-11-27 23:59\nhtt
+ ps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEv
+ l=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ULT. DÍA: Servicio de vigilancia de seguridad para las Conceja
+ lías de Festejos\, Juventud y Administración General
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:l-20827723-pub@contratacion-estado
 DTSTAMP:20261130T100514Z
 LAST-MODIFIED:20261130T100514Z
@@ -291,39 +452,10 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-20670799-ult@contratacion-estado
-DTSTAMP:20261113T134738Z
-LAST-MODIFIED:20261113T134738Z
-SEQUENCE:1794577658
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-SUMMARY:ULT. DÍA: Contrato de servicios para la Dirección de Obra\, la Di
- rección de Ejecución de Obra y la Coordinación de Seguridad y Salud de 
- las obras de reurbanización de las calles del entorno de "Los Bloques"\, 
- situados en la UR-5 del ERRP de Santa Catalina.
-DESCRIPTION:Contrato de servicios para la Dirección de Obra\, la Direcció
- n de Ejecución de Obra y la Coordinación de Seguridad y Salud de las obr
- as de reurbanización de las calles del entorno de "Los Bloques"\, situado
- s en la UR-5 del ERRP de Santa Catalina.\nExpediente: ABR/SERV/2026000044\
- nPublicada: 2026-10-09\nFin del plazo de ofertas: 2026-10-26 23:59\nhttps:
- //contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=g
- wvjtJozm7peKgd8LfVV9g%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=gwvjtJozm7peKgd8LfVV9g%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Contrato de servicios para la Dirección de Obra\, l
- a Dirección de Ejecución de Obra y la Coordinación de Seguridad y Salud
-  de las obras de reurbanización de las calles del entorno de "Los Bloques
- "\, situados en la UR-5 del ERRP de Santa Catalina.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:l-20585907-ult@contratacion-estado
-DTSTAMP:20261117T080427Z
-LAST-MODIFIED:20261117T080427Z
-SEQUENCE:1794902667
+DTSTAMP:20261203T123236Z
+LAST-MODIFIED:20261203T123236Z
+SEQUENCE:1796301156
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:ULT. DÍA: Suministro de material de informática para la Escuela M
@@ -368,46 +500,6 @@ ACTION:DISPLAY
 DESCRIPTION:ULT. DÍA: PRTR - Contratación de las Obras de Reurbanización
   de las calles del entorno de Los Bloques\, situados en la UR-5 del ERRP d
  e Santa Catalina.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:l-20896827-pub@contratacion-estado
-DTSTAMP:20261112T123833Z
-LAST-MODIFIED:20261112T123833Z
-SEQUENCE:1794487113
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:PUB: Servicio de vigilancia de seguridad para las Concejalías de F
- estejos\, Juventud y Administración General
-DESCRIPTION:Servicio de vigilancia de seguridad para las Concejalías de Fe
- stejos\, Juventud y Administración General\nExpediente: ABR/SERV/20260000
- 50\nPublicada: 2026-11-12\nFin del plazo de ofertas: 2026-11-27 23:59\nhtt
- ps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEv
- l=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
-END:VEVENT
-BEGIN:VEVENT
-UID:l-20896827-ult@contratacion-estado
-DTSTAMP:20261112T123833Z
-LAST-MODIFIED:20261112T123833Z
-SEQUENCE:1794487113
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:ULT. DÍA: Servicio de vigilancia de seguridad para las Concejalía
- s de Festejos\, Juventud y Administración General
-DESCRIPTION:Servicio de vigilancia de seguridad para las Concejalías de Fe
- stejos\, Juventud y Administración General\nExpediente: ABR/SERV/20260000
- 50\nPublicada: 2026-11-12\nFin del plazo de ofertas: 2026-11-27 23:59\nhtt
- ps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEv
- l=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Servicio de vigilancia de seguridad para las Conceja
- lías de Festejos\, Juventud y Administración General
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
