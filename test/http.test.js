@@ -1,6 +1,6 @@
 import test from 'ava';
 
-import { fetchText } from '../lib/http.js';
+import { fetchText, nextPageGuesses, withPrefetch } from '../lib/http.js';
 
 const ok = (body) => ({ ok: true, status: 200, text: async () => body });
 const fail = (status, statusText = '') => ({ ok: false, status, statusText, text: async () => '' });
@@ -86,4 +86,76 @@ test('envía encabezados de navegador: sin User-Agent el cortafuegos de la Plata
   await fetchText('https://example.test/f', { fetchImpl });
   t.regex(init.headers['User-Agent'], /^Mozilla\/5\.0 .*Chrome\//);
   t.truthy(init.headers.Accept);
+});
+
+test('fetchText se puede cancelar con una señal externa', async (t) => {
+  const controller = new AbortController();
+  const fetchImpl = (url, { signal }) => new Promise((resolve, reject) => {
+    signal.addEventListener('abort', () => reject(new Error('cancelada')));
+  });
+  const pending = fetchText('https://example.test/x', { fetchImpl, attempts: 1, signal: controller.signal });
+  controller.abort();
+  await t.throwsAsync(pending, { message: /cancelada/ });
+});
+
+const BATCH = 'https://example.test/feed_20261209_211303';
+
+test('nextPageGuesses adivina las páginas siguientes de una tanda y nada fuera de ella', (t) => {
+  t.deepEqual(nextPageGuesses(`${BATCH}.atom`, 2), [`${BATCH}_1.atom`, `${BATCH}_2.atom`]);
+  t.deepEqual(nextPageGuesses(`${BATCH}_3.atom`, 2), [`${BATCH}_4.atom`, `${BATCH}_5.atom`]);
+  t.deepEqual(nextPageGuesses('https://example.test/feed.atom', 2), []);
+  t.deepEqual(nextPageGuesses('https://example.test/detalle?idEvl=abc', 2), []);
+});
+
+// servidor falso: `pages` son las que existen; las demás responden HTML, como la Plataforma (HTTP 200)
+const prefetchServer = (pages) => {
+  const normal = [];
+  const speculative = [];
+  const signals = [];
+  const body = (url) => pages[url] ?? '<html>no existe</html>';
+  const fetchPage = withPrefetch(async (url) => { normal.push(url); return body(url); }, {
+    speculate: async (url, signal) => {
+      speculative.push(url);
+      signals.push(signal);
+      if (pages[url] instanceof Error) throw pages[url];
+      return body(url);
+    },
+  });
+  return {
+    fetchPage, normal, speculative, signals,
+  };
+};
+
+test('withPrefetch adelanta las páginas siguientes y las sirve sin volver a pedirlas', async (t) => {
+  const {
+    fetchPage, normal, speculative,
+  } = prefetchServer({
+    [`${BATCH}.atom`]: '<feed>0</feed>', [`${BATCH}_1.atom`]: '<feed>1</feed>', [`${BATCH}_2.atom`]: '<feed>2</feed>',
+  });
+  t.is(await fetchPage('https://example.test/feed.atom'), '<html>no existe</html>'); // la primera no se adivina
+  t.deepEqual(speculative, []);
+  t.is(await fetchPage(`${BATCH}.atom`), '<feed>0</feed>');
+  t.is(await fetchPage(`${BATCH}_1.atom`), '<feed>1</feed>');
+  t.is(await fetchPage(`${BATCH}_2.atom`), '<feed>2</feed>');
+  t.deepEqual(normal, ['https://example.test/feed.atom', `${BATCH}.atom`]);
+  // cada página se adelanta una sola vez
+  t.deepEqual(speculative, [`${BATCH}_1.atom`, `${BATCH}_2.atom`, `${BATCH}_3.atom`, `${BATCH}_4.atom`]);
+});
+
+test('withPrefetch descarga con normalidad si lo adelantado falló o no es un feed', async (t) => {
+  const { fetchPage, normal } = prefetchServer({ [`${BATCH}_1.atom`]: new Error('cortada') });
+  await fetchPage(`${BATCH}.atom`);
+  await fetchPage(`${BATCH}_1.atom`); // lo adelantado lanzó un error
+  await fetchPage(`${BATCH}_2.atom`); // lo adelantado era HTML
+  t.deepEqual(normal, [`${BATCH}.atom`, `${BATCH}_1.atom`, `${BATCH}_2.atom`]);
+});
+
+test('withPrefetch: stop cancela lo adelantado y deja de adelantar', async (t) => {
+  const { fetchPage, speculative, signals } = prefetchServer({});
+  await fetchPage(`${BATCH}.atom`);
+  t.false(signals[0].aborted);
+  fetchPage.stop();
+  t.true(signals.every((signal) => signal.aborted));
+  await fetchPage(`${BATCH}_5.atom`);
+  t.is(speculative.length, 2);
 });

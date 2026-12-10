@@ -45,6 +45,9 @@ La página `/datos` (datos abiertos) se genera con `transparencia/datos.html` y 
   descarga, build, commit de `dump/` y `docs/`, y despliegue de Pages. La descarga guarda un punto de control en
   `dump/.state.json` (hasta dónde llegó en el feed de toda España) para recorrer solo lo nuevo; el servidor de la
   Plataforma es lento (minutos por página) y no hay que quitar el límite de tiempo por petición ni el punto de control.
+  El servidor limita a ~45 KB/s por conexión y no comprime ni admite rangos: `withPrefetch` (`lib/http.js`) baja por
+  adelantado las 2 páginas siguientes probables (`..._AAAAMMDD_HHMMSS_N.atom`, patrón no documentado) y solo las usa
+  si el enlace `next` real las pide. Cada intento de descarga del nocturno tiene 2 h (`timeout 2h`).
   El nocturno reintenta hasta 3 veces (descarga y `git push`, con espera creciente) sin enviar correos duplicados ni de
   fallo: cada intento parte del `dump/` del último commit y el job escribe un marcador (`DIGEST_SENT_FILE`, fuera del
   repo) al enviar el resumen para que un reintento no lo repita. Si fallan los 3, el job falla como siempre.
