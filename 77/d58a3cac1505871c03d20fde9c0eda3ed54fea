@@ -1,0 +1,29 @@
+lib/job.js
+  s_39b4b6884b9f7b::t_57d72744559a57 27,60,76-77,85
+CLAUDE.md
+  s_39b4b6884b9f7b::t_57d72744559a57 48-49
+test/crawler.test.js
+  s_39b4b6884b9f7b::t_57d72744559a57 199-231
+  s_39b4b6884b9f7b::t_95e4c86b9fbf93 77,111,125,138
+lib/crawler.js
+  s_39b4b6884b9f7b::t_57d72744559a57 1,30-35,44-45,59,64,92-98
+  s_39b4b6884b9f7b::t_1bbd8992ad4ea1 99-101
+test/job.test.js
+  s_39b4b6884b9f7b::t_57d72744559a57 119-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "77d58a3cac1505871c03d20fde9c0eda3ed54fea",
+  "prompts": {},
+  "sessions": {
+    "s_39b4b6884b9f7b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3e5cfc60-d69d-4747-89f4-0e49bee31e4e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Guillermo López <willyaranda@gmail.com>"
+    }
+  }
+}
