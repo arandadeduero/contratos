@@ -457,4 +457,43 @@ DESCRIPTION:Contratación del servicio de impartición de un Taller de conf
 URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
  n&idEvl=CmQA%2Bm9W10fzAq95uGTrDQ%3D%3D
 END:VEVENT
+BEGIN:VEVENT
+UID:21087632-4-sobre-u-nico-documentacio-n-administrati@contratacion-estado
+DTSTAMP:20261210T143528Z
+LAST-MODIFIED:20261210T143528Z
+SEQUENCE:1796913328
+DTSTART:20261229T073000Z
+DTEND:20261229T080000Z
+SUMMARY:PRIV · Oferta económica: Suministro de un camión carrozado con g
+ rúa para la Brigada de Obras y Servicios del Ayuntamiento de Aranda de Du
+ ero
+LOCATION:Sala de Juntas · PZ MAYOR\, 1\, ARANDA DE DUERO
+DESCRIPTION:Suministro de un camión carrozado con grúa para la Brigada de
+  Obras y Servicios del Ayuntamiento de Aranda de Duero\nExpediente: ABR_SP
+ _SMPL/SUMIN/2026000057\nSobre: Sobre Único - Documentación administrativ
+ a y ocumentación relativa a criterios de adjudicación automáticos\nActo
+  no público\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detall
+ e_licitacion&idEvl=AX7suE%2FCc5z%2B3JAijKO%2Bkg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=AX7suE%2FCc5z%2B3JAijKO%2Bkg%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:21087651-4-sobre-u-nico-documentacio-n-administrati@contratacion-estado
+DTSTAMP:20261210T140544Z
+LAST-MODIFIED:20261210T140544Z
+SEQUENCE:1796911544
+DTSTART:20261229T083000Z
+DTEND:20261229T090000Z
+SUMMARY:Oferta económica: Contrato de suministro de material de apoyo log
+ ístico para actividades y eventos de la Concejalía de Festejos
+LOCATION:Salón de Plenos · PZ MAYOR\, 1\, ARANDA DE DUERO
+DESCRIPTION:Contrato de suministro de material de apoyo logístico para act
+ ividades y eventos de la Concejalía de Festejos\nExpediente: ABR_SMPL/SUM
+ IN/2026000058\nSobre: Sobre Único - Documentación administrativa y Docum
+ entación relativa a criterios de adjudicación automáticos\nActo públic
+ o\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
+END:VEVENT
 END:VCALENDAR

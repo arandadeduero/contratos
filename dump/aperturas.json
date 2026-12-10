@@ -12290,7 +12290,7 @@
     "title": "Contrato de servicios para la Dirección de Obra, la Dirección de Ejecución de Obra y la Coordinación de Seguridad y Salud de las obras de reurbanización de las calles del entorno de \"Los Bloques\", situados en la UR-5 del ERRP de Santa Catalina.",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gwvjtJozm7peKgd8LfVV9g%3D%3D",
     "status": "RES",
-    "version": 1796308167322,
+    "version": 1796723620117,
     "source": {
       "name": "Pliego",
       "published": "2026-10-09T11:10:57.000Z"
@@ -12424,7 +12424,7 @@
     "title": "Servicio de vigilancia de seguridad para las Concejalías de Festejos, Juventud y Administración General",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D",
     "status": "EV",
-    "version": 1796116228908,
+    "version": 1796822177580,
     "source": {
       "name": "Pliego",
       "published": "2026-11-12T12:38:33.000Z"
@@ -12466,8 +12466,8 @@
     "ref": "ABR_SMPL/SERV/2026000051",
     "title": "Servicio extraordinario de limpieza de pintadas en fachadas del municipio de Aranda de Duero",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=II03Hp9xFVM4NavIWzMcHA%3D%3D",
-    "status": "PUB",
-    "version": 1795776961449,
+    "status": "EV",
+    "version": 1796726251254,
     "source": {
       "name": "Pliego",
       "published": "2026-11-18T09:43:59.000Z"
@@ -12571,6 +12571,52 @@
         "sobre": "Sobre ÚNICO -Documentación administrativa y documentación relativa a criterios de adjudicación automáticos",
         "date": "2026-12-18",
         "time": "10:00",
+        "place": "Salón de Plenos",
+        "address": "PZ MAYOR, 1, ARANDA DE DUERO",
+        "public": true
+      }
+    ]
+  },
+  "21087632": {
+    "ref": "ABR_SP_SMPL/SUMIN/2026000057",
+    "title": "Suministro de un camión carrozado con grúa para la Brigada de Obras y Servicios del Ayuntamiento de Aranda de Duero",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AX7suE%2FCc5z%2B3JAijKO%2Bkg%3D%3D",
+    "status": "PUB",
+    "version": 1796913328648,
+    "source": {
+      "name": "Pliego",
+      "published": "2026-12-10T14:35:28.000Z"
+    },
+    "events": [
+      {
+        "kind": 4,
+        "type": "Apertura sobre oferta económica",
+        "sobre": "Sobre Único - Documentación administrativa y ocumentación relativa a criterios de adjudicación automáticos",
+        "date": "2026-12-29",
+        "time": "08:30",
+        "place": "Sala de Juntas",
+        "address": "PZ MAYOR, 1, ARANDA DE DUERO",
+        "public": false
+      }
+    ]
+  },
+  "21087651": {
+    "ref": "ABR_SMPL/SUMIN/2026000058",
+    "title": "Contrato de suministro de material de apoyo logístico para actividades y eventos de la Concejalía de Festejos",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D",
+    "status": "PUB",
+    "version": 1796911544695,
+    "source": {
+      "name": "Pliego",
+      "published": "2026-12-10T14:05:44.000Z"
+    },
+    "events": [
+      {
+        "kind": 4,
+        "type": "Apertura sobre oferta económica",
+        "sobre": "Sobre Único - Documentación administrativa y Documentación relativa a criterios de adjudicación automáticos",
+        "date": "2026-12-29",
+        "time": "09:30",
         "place": "Salón de Plenos",
         "address": "PZ MAYOR, 1, ARANDA DE DUERO",
         "public": true

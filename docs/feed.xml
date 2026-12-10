@@ -5,9 +5,41 @@
   <subtitle>Nuevas licitaciones, adjudicaciones y contratos menores adjudicados del Ayuntamiento de Aranda de Duero, según la Plataforma de Contratación del Sector Público.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://contratos.arandadeduero.es/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://contratos.arandadeduero.es/"/>
-  <updated>2026-12-02T00:00:00Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <author><name>Ayuntamiento de Aranda de Duero</name></author>
   <generator>contratacion-estado (lib/feed.js)</generator>
+  <entry>
+    <id>tag:contratos.arandadeduero.es,2026:l-21087632-licitacion</id>
+    <title>Nueva licitación: Suministro de un camión carrozado con grúa para la Brigada de Obras y Servicios del Ayuntamiento de Aranda de Duero</title>
+    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=AX7suE%2FCc5z%2B3JAijKO%2Bkg%3D%3D"/>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="licitacion" label="Nueva licitación"/>
+    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
+Presupuesto base de licitación sin IVA: 55.273,55 €.
+Plazo de presentación de ofertas: hasta el 28/12/2026 a las 23:59.
+Expediente: ABR_SP_SMPL/SUMIN/2026000057.</summary>
+    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
+Presupuesto base de licitación sin IVA: 55.273,55 €.
+Plazo de presentación de ofertas: hasta el 28/12/2026 a las 23:59.
+Expediente: ABR_SP_SMPL/SUMIN/2026000057.</content>
+  </entry>
+  <entry>
+    <id>tag:contratos.arandadeduero.es,2026:l-21087651-licitacion</id>
+    <title>Nueva licitación: Contrato de suministro de material de apoyo logístico para actividades y eventos de la Concejalía de Festejos</title>
+    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D"/>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <category term="licitacion" label="Nueva licitación"/>
+    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
+Presupuesto base de licitación sin IVA: 35.454,05 €.
+Plazo de presentación de ofertas: hasta el 28/12/2026 a las 23:59.
+Expediente: ABR_SMPL/SUMIN/2026000058.</summary>
+    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
+Presupuesto base de licitación sin IVA: 35.454,05 €.
+Plazo de presentación de ofertas: hasta el 28/12/2026 a las 23:59.
+Expediente: ABR_SMPL/SUMIN/2026000058.</content>
+  </entry>
   <entry>
     <id>tag:contratos.arandadeduero.es,2026:l-20670799-adjudicacion</id>
     <title>Adjudicación: Contrato de servicios para la Dirección de Obra, la Dirección de Ejecución de Obra y la Coordinación de Seguridad y Salud de las obras de reurbanización de las calles del entorno de &quot;Los Bloques&quot;, situados en la UR-5 del ERRP de Santa Catalina. — EIC, ESTUDIO DE INGENIERÍA CIVIL, S.L.</title>
@@ -1139,125 +1171,5 @@ Expediente: ABR/SERV/2026000038.</summary>
 Presupuesto base de licitación sin IVA: 1.627.714,95 €.
 Plazo de presentación de ofertas: hasta el 13/10/2026 a las 23:59.
 Expediente: ABR/SERV/2026000038.</content>
-  </entry>
-  <entry>
-    <id>tag:contratos.arandadeduero.es,2026:l-20417018-licitacion</id>
-    <title>Nueva licitación: Servicio de jornadas de soporte para los programas de T-Systems del Ayuntamiento de Aranda de Duero.</title>
-    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=l9SrtHQprt16nTs9LZ9RhQ%3D%3D"/>
-    <published>2026-09-10T00:00:00Z</published>
-    <updated>2026-09-10T00:00:00Z</updated>
-    <category term="licitacion" label="Nueva licitación"/>
-    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 41.280,00 €.
-Plazo de presentación de ofertas: hasta el 17/08/2026 a las 23:59.
-Expediente: NEG_SINP/CON_SERV/2026000027.</summary>
-    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 41.280,00 €.
-Plazo de presentación de ofertas: hasta el 17/08/2026 a las 23:59.
-Expediente: NEG_SINP/CON_SERV/2026000027.</content>
-  </entry>
-  <entry>
-    <id>tag:contratos.arandadeduero.es,2026:l-20417756-licitacion</id>
-    <title>Nueva licitación: Servicio de actualización permanente del sistema de protección de datos de carácter personal y del registro de actividades de tratamiento del Ayuntamiento de Aranda de Duero</title>
-    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=XDGXxjjTkISopEMYCmrbmw%3D%3D"/>
-    <published>2026-09-10T00:00:00Z</published>
-    <updated>2026-09-10T00:00:00Z</updated>
-    <category term="licitacion" label="Nueva licitación"/>
-    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 38.400,00 €.
-Plazo de presentación de ofertas: hasta el 25/09/2026 a las 23:59.
-Expediente: ABR_SMPL/SERV/2026000037.</summary>
-    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 38.400,00 €.
-Plazo de presentación de ofertas: hasta el 25/09/2026 a las 23:59.
-Expediente: ABR_SMPL/SERV/2026000037.</content>
-  </entry>
-  <entry>
-    <id>tag:contratos.arandadeduero.es,2026:m-20402180-menor</id>
-    <title>Contrato menor adjudicado: Contratación servicio de emisión, producción y realización de streaming y retransmisión televisiva cross de la constitución 24 octubre 2026 — TRECE GRADOS SL</title>
-    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=UBNIZio%2BpQ970UvEyYJSGw%3D%3D"/>
-    <published>2026-09-10T00:00:00Z</published>
-    <updated>2026-09-10T00:00:00Z</updated>
-    <category term="menor" label="Contrato menor adjudicado"/>
-    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 7.204,16 €.
-Adjudicatario: TRECE GRADOS SL.
-Importe de adjudicación sin IVA: 6.350,00 €.
-Expediente: MEN/SERV/2026000106.</summary>
-    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 7.204,16 €.
-Adjudicatario: TRECE GRADOS SL.
-Importe de adjudicación sin IVA: 6.350,00 €.
-Expediente: MEN/SERV/2026000106.</content>
-  </entry>
-  <entry>
-    <id>tag:contratos.arandadeduero.es,2026:l-20417018-adjudicacion</id>
-    <title>Adjudicación: Servicio de jornadas de soporte para los programas de T-Systems del Ayuntamiento de Aranda de Duero. — T-Systems ITC IBERIA S.A.U.</title>
-    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=l9SrtHQprt16nTs9LZ9RhQ%3D%3D"/>
-    <published>2026-09-09T00:00:00Z</published>
-    <updated>2026-09-09T00:00:00Z</updated>
-    <category term="adjudicacion" label="Adjudicación"/>
-    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 41.280,00 €.
-Adjudicatario: T-Systems ITC IBERIA S.A.U..
-Importe de adjudicación sin IVA: 41.280,00 €.
-Expediente: NEG_SINP/CON_SERV/2026000027.</summary>
-    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 41.280,00 €.
-Adjudicatario: T-Systems ITC IBERIA S.A.U..
-Importe de adjudicación sin IVA: 41.280,00 €.
-Expediente: NEG_SINP/CON_SERV/2026000027.</content>
-  </entry>
-  <entry>
-    <id>tag:contratos.arandadeduero.es,2026:m-20391133-menor</id>
-    <title>Contrato menor adjudicado: Contratación de la obra de teatro La desconquista — RON LALA TEATRO SL</title>
-    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=b9ob3IGWD%2FDzAq95uGTrDQ%3D%3D"/>
-    <published>2026-09-09T00:00:00Z</published>
-    <updated>2026-09-09T00:00:00Z</updated>
-    <category term="menor" label="Contrato menor adjudicado"/>
-    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 9.500,00 €.
-Adjudicatario: RON LALA TEATRO SL.
-Importe de adjudicación sin IVA: 9.500,00 €.
-Expediente: MEN/SERV/2026000074.</summary>
-    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 9.500,00 €.
-Adjudicatario: RON LALA TEATRO SL.
-Importe de adjudicación sin IVA: 9.500,00 €.
-Expediente: MEN/SERV/2026000074.</content>
-  </entry>
-  <entry>
-    <id>tag:contratos.arandadeduero.es,2026:m-20391175-menor</id>
-    <title>Contrato menor adjudicado: Contratación de la obra de teatro Camuñas — BORREGO*MALMIERCA,PILAR</title>
-    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=WbEuKUL90fpVq4S9zvaQpQ%3D%3D"/>
-    <published>2026-09-09T00:00:00Z</published>
-    <updated>2026-09-09T00:00:00Z</updated>
-    <category term="menor" label="Contrato menor adjudicado"/>
-    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 3.727,27 €.
-Adjudicatario: BORREGO*MALMIERCA,PILAR.
-Importe de adjudicación sin IVA: 3.727,27 €.
-Expediente: MEN/SERV/2026000087.</summary>
-    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 3.727,27 €.
-Adjudicatario: BORREGO*MALMIERCA,PILAR.
-Importe de adjudicación sin IVA: 3.727,27 €.
-Expediente: MEN/SERV/2026000087.</content>
-  </entry>
-  <entry>
-    <id>tag:contratos.arandadeduero.es,2026:l-20377047-licitacion</id>
-    <title>Nueva licitación: Contratación de la actuación musical de &quot;Kiko Veneno&quot; el sábado 5 de septiembre de 2026, para la IX Fiesta de la Vendimia de Aranda de Duero.</title>
-    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=b%2BuyqCyJvYh%2FR5QFTlaM4A%3D%3D"/>
-    <published>2026-09-07T00:00:00Z</published>
-    <updated>2026-09-07T00:00:00Z</updated>
-    <category term="licitacion" label="Nueva licitación"/>
-    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 25.000,00 €.
-Plazo de presentación de ofertas: hasta el 25/08/2026 a las 23:59.
-Expediente: NEG_SINP/SERV/2026000031.</summary>
-    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 25.000,00 €.
-Plazo de presentación de ofertas: hasta el 25/08/2026 a las 23:59.
-Expediente: NEG_SINP/SERV/2026000031.</content>
   </entry>
 </feed>
