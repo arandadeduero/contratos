@@ -1,0 +1,28 @@
+lib/http.js
+  s_39b4b6884b9f7b::t_d0f50a64475bc7 24,28-33,47-87
+lib/job.js
+  s_39b4b6884b9f7b::t_a3c6d654393d3a 11
+  s_39b4b6884b9f7b::t_d0f50a64475bc7 46-47,61,75,82
+test/http.test.js
+  s_39b4b6884b9f7b::t_a3c6d654393d3a 3,90-161
+.github/workflows/nightly.yml
+  s_39b4b6884b9f7b::t_d0f50a64475bc7 28-30,69,75
+CLAUDE.md
+  s_39b4b6884b9f7b::t_12e32e16410e53 48-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "68dde8d6150a4fbb0083d60a4214b63c236b55d7",
+  "prompts": {},
+  "sessions": {
+    "s_39b4b6884b9f7b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3e5cfc60-d69d-4747-89f4-0e49bee31e4e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Guillermo López <willyaranda@gmail.com>"
+    }
+  }
+}
