@@ -1,4 +1,8 @@
 {
   "licitaciones": 1796669826908,
-  "menores": 1796867074420
+  "menores": 1796867074420,
+  "heads": {
+    "licitaciones": "2f113bf450f267e272e9e9d23cb6d7bf8dc945b3b31303a17057c72aaa91722d",
+    "menores": "ce7e29644b39877597cac81fea8ce50d261bdb1dd4decf56f50352bcd17cc2bd"
+  }
 }
