@@ -60,19 +60,27 @@ jobs:
           max=3
           for attempt in $(seq 1 "$max"); do
             if [ "$attempt" -gt 1 ]; then
-              echo "Intento ${attempt} de ${max} tras un fallo; no se enviará correo si ya se envió."
+              echo "$(date -u +%FT%TZ) Intento ${attempt} de ${max} tras un fallo; no se enviará correo si ya se envió."
               git checkout -- dump
               git clean -fdq -- dump
             fi
-            if timeout 30m npm run fetch; then
+            code=0
+            timeout 30m npm run fetch || code=$?
+            if [ "$code" -eq 0 ]; then
               exit 0
             fi
-            echo "Intento ${attempt} de ${max} fallido."
+            # timeout mata el proceso sin que este imprima nada: sin este aviso el fallo no deja rastro en el log.
+            if [ "$code" -eq 124 ]; then
+              reason="superó el límite de 30 minutos y se cortó (timeout)"
+            else
+              reason="npm run fetch salió con código ${code}; el error está en las líneas anteriores"
+            fi
+            echo "$(date -u +%FT%TZ) Intento ${attempt} de ${max} fallido: ${reason}."
             if [ "$attempt" -lt "$max" ]; then
               sleep $((attempt * ${RETRY_BASE_SECONDS:-60}))
             fi
           done
-          echo "La descarga falló en los ${max} intentos."
+          echo "$(date -u +%FT%TZ) La descarga falló en los ${max} intentos."
           exit 1
         env:
           SEND_EMAILS: '1'
