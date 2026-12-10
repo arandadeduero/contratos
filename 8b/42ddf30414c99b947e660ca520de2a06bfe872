@@ -1,0 +1,21 @@
+index.js
+  s_39b4b6884b9f7b::t_f268e505b9a3c9 7-12
+.github/workflows/nightly.yml
+  s_39b4b6884b9f7b::t_f268e505b9a3c9 63,67-69,72-78,83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8b42ddf30414c99b947e660ca520de2a06bfe872",
+  "prompts": {},
+  "sessions": {
+    "s_39b4b6884b9f7b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3e5cfc60-d69d-4747-89f4-0e49bee31e4e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Guillermo López <willyaranda@gmail.com>"
+    }
+  }
+}
