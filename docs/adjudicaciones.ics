@@ -100,6 +100,25 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
  n&idEvl=wLE3XMyQLSf9pbnDwlaUlg%3D%3D
 END:VEVENT
 BEGIN:VEVENT
+UID:l-20356747-adj@contratacion-estado
+DTSTAMP:20261211T090728Z
+LAST-MODIFIED:20261211T090728Z
+SEQUENCE:1796980048
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:ADJ: Dirección de Obra y Coordinación de Seguridad y Salud para l
+ a Campaña asfáltica 2026\, de Aranda de Duero
+DESCRIPTION:Dirección de Obra y Coordinación de Seguridad y Salud para la
+  Campaña asfáltica 2026\, de Aranda de Duero\nExpediente: ABR_SP_SMPL/SE
+ RV/2026000035\nPublicada: 2026-08-27\nFin del plazo de ofertas: 2026-09-11
+  23:59\nAdjudicada el 2026-11-23 a M.E.G.A. INGENIERIA\, ARQUITECTURA Y SE
+ GURIDAD\, S.L.P.\nFin previsto del contrato: 2027-07-23 (estimado: adjudic
+ ación + duración)\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink
+ :detalle_licitacion&idEvl=VC5RLOloRlo3vLk2DU2Ddg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=VC5RLOloRlo3vLk2DU2Ddg%3D%3D
+END:VEVENT
+BEGIN:VEVENT
 UID:l-20417756-adj@contratacion-estado
 DTSTAMP:20261127T124142Z
 LAST-MODIFIED:20261127T124142Z

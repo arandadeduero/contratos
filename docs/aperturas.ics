@@ -497,6 +497,46 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
  n&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
 END:VEVENT
 BEGIN:VEVENT
+UID:l-20896827-pub@contratacion-estado
+DTSTAMP:20261211T143207Z
+LAST-MODIFIED:20261211T143207Z
+SEQUENCE:1796999527
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:PUB: Servicio de vigilancia de seguridad para las Concejalías de F
+ estejos\, Juventud y Administración General
+DESCRIPTION:Servicio de vigilancia de seguridad para las Concejalías de Fe
+ stejos\, Juventud y Administración General\nExpediente: ABR/SERV/20260000
+ 50\nPublicada: 2026-11-12\nFin del plazo de ofertas: 2026-11-27 23:59\nhtt
+ ps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEv
+ l=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:l-20896827-ult@contratacion-estado
+DTSTAMP:20261211T143207Z
+LAST-MODIFIED:20261211T143207Z
+SEQUENCE:1796999527
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:ULT. DÍA: Servicio de vigilancia de seguridad para las Concejalía
+ s de Festejos\, Juventud y Administración General
+DESCRIPTION:Servicio de vigilancia de seguridad para las Concejalías de Fe
+ stejos\, Juventud y Administración General\nExpediente: ABR/SERV/20260000
+ 50\nPublicada: 2026-11-12\nFin del plazo de ofertas: 2026-11-27 23:59\nhtt
+ ps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEv
+ l=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ULT. DÍA: Servicio de vigilancia de seguridad para las Conceja
+ lías de Festejos\, Juventud y Administración General
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:l-21087632-pub@contratacion-estado
 DTSTAMP:20261210T143528Z
 LAST-MODIFIED:20261210T143528Z
@@ -573,46 +613,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:ULT. DÍA: Contrato de suministro de material de apoyo logísti
  co para actividades y eventos de la Concejalía de Festejos
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:l-20896827-pub@contratacion-estado
-DTSTAMP:20261209T131617Z
-LAST-MODIFIED:20261209T131617Z
-SEQUENCE:1796822177
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:PUB: Servicio de vigilancia de seguridad para las Concejalías de F
- estejos\, Juventud y Administración General
-DESCRIPTION:Servicio de vigilancia de seguridad para las Concejalías de Fe
- stejos\, Juventud y Administración General\nExpediente: ABR/SERV/20260000
- 50\nPublicada: 2026-11-12\nFin del plazo de ofertas: 2026-11-27 23:59\nhtt
- ps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEv
- l=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
-END:VEVENT
-BEGIN:VEVENT
-UID:l-20896827-ult@contratacion-estado
-DTSTAMP:20261209T131617Z
-LAST-MODIFIED:20261209T131617Z
-SEQUENCE:1796822177
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:ULT. DÍA: Servicio de vigilancia de seguridad para las Concejalía
- s de Festejos\, Juventud y Administración General
-DESCRIPTION:Servicio de vigilancia de seguridad para las Concejalías de Fe
- stejos\, Juventud y Administración General\nExpediente: ABR/SERV/20260000
- 50\nPublicada: 2026-11-12\nFin del plazo de ofertas: 2026-11-27 23:59\nhtt
- ps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEv
- l=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Servicio de vigilancia de seguridad para las Conceja
- lías de Festejos\, Juventud y Administración General
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1238,6 +1238,50 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:AVISO FIN: Ejecución de 20 columbarios II.
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:l-20356747-adj@contratacion-estado
+DTSTAMP:20261211T090728Z
+LAST-MODIFIED:20261211T090728Z
+SEQUENCE:1796980048
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:ADJ: Dirección de Obra y Coordinación de Seguridad y Salud para l
+ a Campaña asfáltica 2026\, de Aranda de Duero
+DESCRIPTION:Dirección de Obra y Coordinación de Seguridad y Salud para la
+  Campaña asfáltica 2026\, de Aranda de Duero\nExpediente: ABR_SP_SMPL/SE
+ RV/2026000035\nPublicada: 2026-08-27\nFin del plazo de ofertas: 2026-09-11
+  23:59\nAdjudicada el 2026-11-23 a M.E.G.A. INGENIERIA\, ARQUITECTURA Y SE
+ GURIDAD\, S.L.P.\nFin previsto del contrato: 2027-07-23 (estimado: adjudic
+ ación + duración)\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink
+ :detalle_licitacion&idEvl=VC5RLOloRlo3vLk2DU2Ddg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=VC5RLOloRlo3vLk2DU2Ddg%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:l-20356747-fin@contratacion-estado
+DTSTAMP:20261211T090728Z
+LAST-MODIFIED:20261211T090728Z
+SEQUENCE:1796980048
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:AVISO FIN: Dirección de Obra y Coordinación de Seguridad y Salud 
+ para la Campaña asfáltica 2026\, de Aranda de Duero
+DESCRIPTION:Dirección de Obra y Coordinación de Seguridad y Salud para la
+  Campaña asfáltica 2026\, de Aranda de Duero\nExpediente: ABR_SP_SMPL/SE
+ RV/2026000035\nPublicada: 2026-08-27\nFin del plazo de ofertas: 2026-09-11
+  23:59\nAdjudicada el 2026-11-23 a M.E.G.A. INGENIERIA\, ARQUITECTURA Y SE
+ GURIDAD\, S.L.P.\nFin previsto del contrato: 2027-07-23 (estimado: adjudic
+ ación + duración)\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink
+ :detalle_licitacion&idEvl=VC5RLOloRlo3vLk2DU2Ddg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=VC5RLOloRlo3vLk2DU2Ddg%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AVISO FIN: Dirección de Obra y Coordinación de Seguridad y Sa
+ lud para la Campaña asfáltica 2026\, de Aranda de Duero
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
