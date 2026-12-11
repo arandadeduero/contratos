@@ -1359,32 +1359,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-19938552-fin@contratacion-estado
-DTSTAMP:20260820T121054Z
-LAST-MODIFIED:20260820T121054Z
-SEQUENCE:1787227854
-DTSTART;VALUE=DATE:20261011
-DTEND;VALUE=DATE:20261012
-SUMMARY:AVISO FIN: Contrato de obras para la reparación de los caminos de 
- los parques Virgen de las Viñas\, La Isla y El Barriles (2 LOTES)
-DESCRIPTION:Contrato de obras para la reparación de los caminos de los par
- ques Virgen de las Viñas\, La Isla y El Barriles (2 LOTES)\nExpediente: A
- BR_SMPL/OBR/2026000022\nPublicada: 2026-06-26\nFin del plazo de ofertas: 2
- 026-07-16 23:59\nAdjudicada el 2026-08-11 a HORMIGONES Y EXCAVACIONES GERA
- RDO DE LA CALLE SLU\, HORMIGONES Y EXCAVACIONES GERARDO DE LA CALLE SLU\nF
- in previsto del contrato: 2026-10-11 (estimado: adjudicación + duración)
- \nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion
- &idEvl=N6oojKthy2qFlFRHfEzEaw%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=N6oojKthy2qFlFRHfEzEaw%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AVISO FIN: Contrato de obras para la reparación de los caminos
-  de los parques Virgen de las Viñas\, La Isla y El Barriles (2 LOTES)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:l-19910735-fin@contratacion-estado
 DTSTAMP:20260907T070000Z
 LAST-MODIFIED:20260907T070000Z
