@@ -6,41 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Contratación Ayuntamiento Aranda de Duero
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:20416971-1-sobre-a-documentacio-n-administrativa@contratacion-estado
-DTSTAMP:20260911T075432Z
-LAST-MODIFIED:20260911T075432Z
-SEQUENCE:1789113272
-DTSTART:20261014T093000Z
-DTEND:20261014T100000Z
-SUMMARY:PRIV · Administrativo: Servicio de Ayuda a Domicilio del Ayuntamie
- nto de Aranda de Duero
-LOCATION:Salón de Plenos · PZ MAYOR\, 1\, ARANDA DE DUERO
-DESCRIPTION:Servicio de Ayuda a Domicilio del Ayuntamiento de Aranda de Due
- ro\nExpediente: ABR/SERV/2026000038\nSobre: Sobre A - Documentación admin
- istrativa\nActo no público\nhttps://contrataciondelestado.es/wps/poc?uri=
- deeplink:detalle_licitacion&idEvl=3U9TsquDg3msNfRW6APEDw%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=3U9TsquDg3msNfRW6APEDw%3D%3D
-END:VEVENT
-BEGIN:VEVENT
-UID:20416971-2-sobre-b-documentacio-n-relativa-a-criter@contratacion-estado
-DTSTAMP:20260911T075432Z
-LAST-MODIFIED:20260911T075432Z
-SEQUENCE:1789113272
-DTSTART:20261014T094500Z
-DTEND:20261014T101500Z
-SUMMARY:Oferta técnica: Servicio de Ayuda a Domicilio del Ayuntamiento de 
- Aranda de Duero
-LOCATION:Salón de Plenos · PZ MAYOR\, 1\, ARANDA DE DUERO
-DESCRIPTION:Servicio de Ayuda a Domicilio del Ayuntamiento de Aranda de Due
- ro\nExpediente: ABR/SERV/2026000038\nSobre: Sobre B - Documentación relat
- iva a criterios de adjudicación en función de un juicio de valor\nhttps:
- //contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3
- U9TsquDg3msNfRW6APEDw%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=3U9TsquDg3msNfRW6APEDw%3D%3D
-END:VEVENT
-BEGIN:VEVENT
 UID:20416971-4-sobre-c-documentacio-n-relativa-a-criter@contratacion-estado
 DTSTAMP:20260911T075432Z
 LAST-MODIFIED:20260911T075432Z
