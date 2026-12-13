@@ -462,31 +462,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-20416971-ult@contratacion-estado
-DTSTAMP:20261125T124853Z
-LAST-MODIFIED:20261125T124853Z
-SEQUENCE:1795610933
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-SUMMARY:ULT. DÍA: Servicio de Ayuda a Domicilio del Ayuntamiento de Aranda
-  de Duero
-DESCRIPTION:Servicio de Ayuda a Domicilio del Ayuntamiento de Aranda de Due
- ro\nExpediente: ABR/SERV/2026000038\nPublicada: 2026-09-11\nFin del plazo 
- de ofertas: 2026-10-13 23:59\nAdjudicada el 2026-11-25 a FUNDACIÓN PARA E
- L ESTUDIO Y LA PROMOCIÓN DE LA ACCIÓN SOCIAL\, FEPAS\nFin previsto del c
- ontrato: 2027-11-25 (estimado: adjudicación + duración)\nhttps://contrat
- aciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3U9TsquDg3
- msNfRW6APEDw%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=3U9TsquDg3msNfRW6APEDw%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Servicio de Ayuda a Domicilio del Ayuntamiento de Ar
- anda de Duero
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:l-20788096-pub@contratacion-estado
 DTSTAMP:20261124T133907Z
 LAST-MODIFIED:20261124T133907Z
@@ -628,29 +603,6 @@ DESCRIPTION:ULT. DÍA: Suministro de energía a varias dependencias municip
  ales a través de la red de calor de Aranda de Duero
 TRIGGER:-PT15H
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:l-20682106-pub@contratacion-estado
-DTSTAMP:20261030T073031Z
-LAST-MODIFIED:20261030T073031Z
-SEQUENCE:1793345431
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-SUMMARY:PUB: Servicio de transporte-desplazamiento en autobús\, alojamient
- o y manutención para el intercambio escolar con la ciudad hermanada de Ro
- morantin-Lanthenay (Francia) de los alumnos de los Institutos de Educació
- n Secundaria de Aranda de Duero. Año 2026.
-DESCRIPTION:Servicio de transporte-desplazamiento en autobús\, alojamiento
-  y manutención para el intercambio escolar con la ciudad hermanada de Rom
- orantin-Lanthenay (Francia) de los alumnos de los Institutos de Educación
-  Secundaria de Aranda de Duero. Año 2026.\nExpediente: ABR_SP_SMPL/SERV/2
- 026000045\nPublicada: 2026-10-13\nFin del plazo de ofertas: 2026-10-27 23:
- 59\nAdjudicada el 2026-10-29 a AUTOCARES VICTOR BAYO\, SL\nFin previsto de
- l contrato: 2026-11-06 (estimado: adjudicación + duración)\nhttps://cont
- rataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ss1Cr0u
- ek%2B59Zh%2FyRJgM8w%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=Ss1Cr0uek%2B59Zh%2FyRJgM8w%3D%3D
 END:VEVENT
 BEGIN:VEVENT
 UID:l-20682106-ult@contratacion-estado
