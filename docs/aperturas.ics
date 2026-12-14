@@ -1527,31 +1527,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-20585907-ult@contratacion-estado
-DTSTAMP:20261203T123236Z
-LAST-MODIFIED:20261203T123236Z
-SEQUENCE:1796301156
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-SUMMARY:ULT. DÍA: Suministro de material de informática para la Escuela M
- unicipal de Música y Danza del Ayuntamiento de Aranda de Duero
-DESCRIPTION:Suministro de material de informática para la Escuela Municipa
- l de Música y Danza del Ayuntamiento de Aranda de Duero\nExpediente: ABR_
- SMPL/SUMIN/2026000040\nPublicada: 2026-09-29\nFin del plazo de ofertas: 20
- 26-10-14 23:59\nAdjudicada el 2026-11-13 a HERBECON SYSTEMS SL\nFin previs
- to del contrato: 2027-02-13 (estimado: adjudicación + duración)\nhttps:/
- /contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Na
- EKU6sc64oIYE3ZiZ%2BxmQ%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=NaEKU6sc64oIYE3ZiZ%2BxmQ%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Suministro de material de informática para la Escue
- la Municipal de Música y Danza del Ayuntamiento de Aranda de Duero
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:l-20585907-adj@contratacion-estado
 DTSTAMP:20261203T123236Z
 LAST-MODIFIED:20261203T123236Z
@@ -2900,27 +2875,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:m-20562358-fin@contratacion-estado
-DTSTAMP:20260924T080352Z
-LAST-MODIFIED:20260924T080352Z
-SEQUENCE:1790237032
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-SUMMARY:AVISO FIN: Contratación de la obra de teatro ICONOS-EL BRUJO
-DESCRIPTION:Contratación de la obra de teatro ICONOS-EL BRUJO\nExpediente:
-  MEN/SERV/2026000064\nPublicada: 2026-09-24\nAdjudicada el 2026-09-16 a GE
- STION Y PRODUCCION BAKTY SL\nFin previsto del contrato: 2026-10-14\nhttps:
- //contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=b
- 2Ombr8rfu5PpzdqOdhuWg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=b2Ombr8rfu5PpzdqOdhuWg%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AVISO FIN: Contratación de la obra de teatro ICONOS-EL BRUJO
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:m-20562474-fin@contratacion-estado
 DTSTAMP:20260924T073406Z
 LAST-MODIFIED:20260924T073406Z
@@ -3271,30 +3225,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:AVISO FIN: Prestación de un servicio de asistencia técnica in
  tegral "Plan Municipal de la Vivienda" dentro del Plan Estatal 2026/2030
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:m-20087900-fin@contratacion-estado
-DTSTAMP:20260714T062300Z
-LAST-MODIFIED:20260714T062300Z
-SEQUENCE:1784010180
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-SUMMARY:AVISO FIN: Tapizado de las sillas de la Sala Infantil de la Bibliot
- eca Municipal
-DESCRIPTION:Tapizado de las sillas de la Sala Infantil de la Biblioteca Mun
- icipal\nExpediente: MEN/SERV/2026000038\nPublicada: 2026-07-14\nAdjudicada
-  el 2026-07-14 a HERGUEDAS*MOLTECERES\,MARIA CRUZ\nFin previsto del contra
- to: 2026-10-14 (estimado: adjudicación + duración)\nhttps://contratacion
- delestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9i1249tjJlxJ8Tr
- n0ZPzLw%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=9i1249tjJlxJ8Trn0ZPzLw%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AVISO FIN: Tapizado de las sillas de la Sala Infantil de la Bib
- lioteca Municipal
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -4691,33 +4621,6 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:AVISO FIN: Concesión  administrativa Bar "La Huerta".
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:l-15381066-fin@contratacion-estado
-DTSTAMP:20241023T092730Z
-LAST-MODIFIED:20241023T092730Z
-SEQUENCE:1729675650
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-SUMMARY:AVISO FIN: Acuerdo Marco para la compra de material bibliográfico 
- y audiovisual para la biblioteca.
-DESCRIPTION:Acuerdo Marco para la compra de material bibliográfico y audio
- visual para la biblioteca.\nExpediente: ABR/SUMIN/2024000029\nPublicada: 2
- 024-07-24\nFin del plazo de ofertas: 2024-08-13 23:59\nAdjudicada el 2024-
- 10-14 a DISTRIASVY\, S.L.\, Tatarana\, S.L.\, EDUCA 2002 MULTIMEDIA S.L\, 
- BIZKAIKO ELKAR\, S.L.\, INFOBIBLIOTECAS S.L.\, ESPASA CALPE\, S.A.\, Marco
-  Ballesteros Checa\, Tatarana\, S.L.\, S.A. DE DISTRIBUCIÓN\, EDICIÓN Y 
- LIBRERÍAS (DELSA)\nFin previsto del contrato: 2026-10-14 (estimado: adjud
- icación + duración)\nhttps://contrataciondelestado.es/wps/poc?uri=deepli
- nk:detalle_licitacion&idEvl=KrcRvCYvUe4kJPJS%2BPS9vg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=KrcRvCYvUe4kJPJS%2BPS9vg%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AVISO FIN: Acuerdo Marco para la compra de material bibliográf
- ico y audiovisual para la biblioteca.
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
