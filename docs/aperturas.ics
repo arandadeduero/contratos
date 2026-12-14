@@ -425,9 +425,9 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
 END:VEVENT
 BEGIN:VEVENT
 UID:21087651-4-sobre-u-nico-documentacio-n-administrati@contratacion-estado
-DTSTAMP:20261210T140544Z
-LAST-MODIFIED:20261210T140544Z
-SEQUENCE:1796911544
+DTSTAMP:20261214T102247Z
+LAST-MODIFIED:20261214T102247Z
+SEQUENCE:1797243767
 DTSTART:20261229T083000Z
 DTEND:20261229T090000Z
 SUMMARY:Oferta económica: Contrato de suministro de material de apoyo log
@@ -441,6 +441,46 @@ DESCRIPTION:Contrato de suministro de material de apoyo logístico para act
  n&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
 URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
  n&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:l-21087651-pub@contratacion-estado
+DTSTAMP:20261214T102247Z
+LAST-MODIFIED:20261214T102247Z
+SEQUENCE:1797243767
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:PUB: Contrato de suministro de material de apoyo logístico para ac
+ tividades y eventos de la Concejalía de Festejos
+DESCRIPTION:Contrato de suministro de material de apoyo logístico para act
+ ividades y eventos de la Concejalía de Festejos\nExpediente: ABR_SMPL/SUM
+ IN/2026000058\nPublicada: 2026-12-10\nFin del plazo de ofertas: 2026-12-28
+  23:59\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_lici
+ tacion&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:l-21087651-ult@contratacion-estado
+DTSTAMP:20261214T102247Z
+LAST-MODIFIED:20261214T102247Z
+SEQUENCE:1797243767
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:ULT. DÍA: Contrato de suministro de material de apoyo logístico p
+ ara actividades y eventos de la Concejalía de Festejos
+DESCRIPTION:Contrato de suministro de material de apoyo logístico para act
+ ividades y eventos de la Concejalía de Festejos\nExpediente: ABR_SMPL/SUM
+ IN/2026000058\nPublicada: 2026-12-10\nFin del plazo de ofertas: 2026-12-28
+  23:59\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_lici
+ tacion&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ULT. DÍA: Contrato de suministro de material de apoyo logísti
+ co para actividades y eventos de la Concejalía de Festejos
+TRIGGER:-PT15H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:l-20896827-pub@contratacion-estado
@@ -519,46 +559,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:ULT. DÍA: Suministro de un camión carrozado con grúa para la
   Brigada de Obras y Servicios del Ayuntamiento de Aranda de Duero
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:l-21087651-pub@contratacion-estado
-DTSTAMP:20261210T140544Z
-LAST-MODIFIED:20261210T140544Z
-SEQUENCE:1796911544
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:PUB: Contrato de suministro de material de apoyo logístico para ac
- tividades y eventos de la Concejalía de Festejos
-DESCRIPTION:Contrato de suministro de material de apoyo logístico para act
- ividades y eventos de la Concejalía de Festejos\nExpediente: ABR_SMPL/SUM
- IN/2026000058\nPublicada: 2026-12-10\nFin del plazo de ofertas: 2026-12-28
-  23:59\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_lici
- tacion&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
-END:VEVENT
-BEGIN:VEVENT
-UID:l-21087651-ult@contratacion-estado
-DTSTAMP:20261210T140544Z
-LAST-MODIFIED:20261210T140544Z
-SEQUENCE:1796911544
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:ULT. DÍA: Contrato de suministro de material de apoyo logístico p
- ara actividades y eventos de la Concejalía de Festejos
-DESCRIPTION:Contrato de suministro de material de apoyo logístico para act
- ividades y eventos de la Concejalía de Festejos\nExpediente: ABR_SMPL/SUM
- IN/2026000058\nPublicada: 2026-12-10\nFin del plazo de ofertas: 2026-12-28
-  23:59\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_lici
- tacion&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Contrato de suministro de material de apoyo logísti
- co para actividades y eventos de la Concejalía de Festejos
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
