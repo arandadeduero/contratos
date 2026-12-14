@@ -1266,10 +1266,12 @@ function renderBusqueda() {
   renderTop($("s-top"));
 }
 function renderTop(el) {
-  const topC = filtered.filter((r) => r.hasAward).sort((a, b) => b.amount - a.amount).slice(0, 8);
+  // si ninguno tiene importe adjudicado (p. ej. la Plataforma publicó 0 €), se muestran con su presupuesto
+  const aw = filtered.filter((r) => r.hasAward);
+  const topC = [...(aw.length ? aw : filtered)].sort((a, b) => b.amount - a.amount).slice(0, 8);
   el.innerHTML = topC.length ? `<table><tbody>` + topC.map((r) =>
     `<tr><td>${esc(r.title.length > 90 ? r.title.slice(0, 90) + "…" : r.title)}<div class="sub">${esc(r.winners.map((w) => winnerLabel(w.key)).join(", ") || "—")} · ${esc(fmtDate(r.date))} · <button type="button" class="linkbtn" data-d="${esc(r.id)}">Ficha</button></div></td>
-     <td class="num"><strong>${esc(eur.format(r.amount))}</strong></td></tr>`).join("") + `</tbody></table>` : '<div class="empty">Sin datos</div>';
+     <td class="num">${r.hasAward ? `<strong>${esc(eur.format(r.amount))}</strong>` : amountCell(r)}</td></tr>`).join("") + `</tbody></table>` : '<div class="empty">Sin datos</div>';
 }
 // igual que passes() pero sin el filtro de importe (para los tramos)
 function passesNoAmount(r) {
