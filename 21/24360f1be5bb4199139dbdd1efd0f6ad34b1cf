@@ -1,0 +1,21 @@
+transparencia/template.html
+  s_888d70747ef64b::t_76166a9428591c 1269-1271,1274
+docs/index.html
+  s_888d70747ef64b::t_f90d60dfee80e7 1281-1283,1286
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2124360f1be5bb4199139dbdd1efd0f6ad34b1cf",
+  "prompts": {},
+  "sessions": {
+    "s_888d70747ef64b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2204a7cf-7f2a-4c74-877d-bf863539724f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Guillermo López <willyaranda@gmail.com>"
+    }
+  }
+}
