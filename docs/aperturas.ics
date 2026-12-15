@@ -60,25 +60,6 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
  n&idEvl=BEtE8Mxlvfxq1DdmE7eaXg%3D%3D
 END:VEVENT
 BEGIN:VEVENT
-UID:20593604-4-sobre-unico-documentacio-n-administrativ@contratacion-estado
-DTSTAMP:20260930T112918Z
-LAST-MODIFIED:20260930T112918Z
-SEQUENCE:1790767758
-DTSTART:20261016T093000Z
-DTEND:20261016T100000Z
-SUMMARY:Oferta económica: Suministro de furgón de atestados para la Polic
- ía Local de Aranda de Duero
-LOCATION:Salón de Plenos · PZ MAYOR\, 1\, ARANDA DE DUERO
-DESCRIPTION:Suministro de furgón de atestados para la Policía Local de Ar
- anda de Duero\nExpediente: ABR_SMPL/SUMIN/2026000041\nSobre: Sobre Unico -
-  Documentación administrativa y documentación relativa a criterios de ad
- judicación automáticos\nActo público\nhttps://contrataciondelestado.es/
- wps/poc?uri=deeplink:detalle_licitacion&idEvl=1YIBJEct%2BG4IYE3ZiZ%2BxmQ%3
- D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=1YIBJEct%2BG4IYE3ZiZ%2BxmQ%3D%3D
-END:VEVENT
-BEGIN:VEVENT
 UID:20658180-1-sobre-a-documentacio-n-administrativa@contratacion-estado
 DTSTAMP:20261006T125441Z
 LAST-MODIFIED:20261006T125441Z
@@ -1807,29 +1788,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-20593604-ult@contratacion-estado
-DTSTAMP:20261106T123942Z
-LAST-MODIFIED:20261106T123942Z
-SEQUENCE:1793968782
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-SUMMARY:ULT. DÍA: Suministro de furgón de atestados para la Policía Loca
- l de Aranda de Duero
-DESCRIPTION:Suministro de furgón de atestados para la Policía Local de Ar
- anda de Duero\nExpediente: ABR_SMPL/SUMIN/2026000041\nPublicada: 2026-09-3
- 0\nFin del plazo de ofertas: 2026-10-15 23:59\nhttps://contrataciondelesta
- do.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1YIBJEct%2BG4IYE3ZiZ%2
- BxmQ%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=1YIBJEct%2BG4IYE3ZiZ%2BxmQ%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Suministro de furgón de atestados para la Policía 
- Local de Aranda de Duero
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:m-20859108-adj@contratacion-estado
 DTSTAMP:20261106T131336Z
 LAST-MODIFIED:20261106T131336Z
@@ -2522,25 +2480,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-20416552-adj@contratacion-estado
-DTSTAMP:20261027T075002Z
-LAST-MODIFIED:20261027T075002Z
-SEQUENCE:1793087402
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-SUMMARY:ADJ: Contratación de trabajos de diseño\, ejecución y decoració
- n de dos carrozas para la Cabalgata de Reyes
-DESCRIPTION:Contratación de trabajos de diseño\, ejecución y decoración
-  de dos carrozas para la Cabalgata de Reyes\nExpediente: ABR_SMPL/SERV/202
- 6000039\nPublicada: 2026-09-11\nFin del plazo de ofertas: 2026-09-28 23:59
- \nAdjudicada el 2026-10-15 a ARTE EFIMERO SL\, ARTE EFIMERO SL\nFin previs
- to del contrato: 2026-12-15 (estimado: adjudicación + duración)\nhttps:/
- /contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LG
- k%2FJ%2BUg%2BpAS7pcxhTeWOg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=LGk%2FJ%2BUg%2BpAS7pcxhTeWOg%3D%3D
-END:VEVENT
-BEGIN:VEVENT
 UID:l-20416552-fin@contratacion-estado
 DTSTAMP:20261027T075002Z
 LAST-MODIFIED:20261027T075002Z
@@ -2617,26 +2556,6 @@ DESCRIPTION:AVISO FIN: Servicio de Recogida\, Transporte y Gestión de Resi
  n 2026
 TRIGGER:-PT15H
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:l-20698366-pub@contratacion-estado
-DTSTAMP:20261015T065119Z
-LAST-MODIFIED:20261015T065119Z
-SEQUENCE:1792047079
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-SUMMARY:PUB: Contrato basado en Acuerdo Marco de la Central de Compras de l
- a FEMP para la contratación del Seguro para la flota de vehículos del Ay
- untamiento de Aranda de Duero (Lote 11)
-DESCRIPTION:Contrato basado en Acuerdo Marco de la Central de Compras de la
-  FEMP para la contratación del Seguro para la flota de vehículos del Ayu
- ntamiento de Aranda de Duero (Lote 11)\nExpediente: 2026/00019536R\nPublic
- ada: 2026-10-15\nAdjudicada el 2026-10-07 a OCCIDENT GCO SOCIEDAD ANONIMA 
- DE SEGUROS Y REASEGUROS\nFin previsto del contrato: 2027-10-10\nhttps://co
- ntrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jyHv%
- 2B0LxGpN9Zh%2FyRJgM8w%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=jyHv%2B0LxGpN9Zh%2FyRJgM8w%3D%3D
 END:VEVENT
 BEGIN:VEVENT
 UID:l-20698366-fin@contratacion-estado
