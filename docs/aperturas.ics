@@ -2401,22 +2401,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-20497029-adj@contratacion-estado
-DTSTAMP:20261022T064231Z
-LAST-MODIFIED:20261022T064231Z
-SEQUENCE:1792651351
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-SUMMARY:ADJ: Campaña asfáltica 2026.
-DESCRIPTION:Campaña asfáltica 2026.\nExpediente: ABR_SMPL/OBR/2026000034\
- nPublicada: 2026-08-31\nFin del plazo de ofertas: 2026-09-21 23:59\nAdjudi
- cada el 2026-10-16 a ASFALTIA S.L.\nFin previsto del contrato: 2027-06-16 
- (estimado: adjudicación + duración)\nhttps://contrataciondelestado.es/wp
- s/poc?uri=deeplink:detalle_licitacion&idEvl=3romEb2jLkfzAq95uGTrDQ%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=3romEb2jLkfzAq95uGTrDQ%3D%3D
-END:VEVENT
-BEGIN:VEVENT
 UID:l-20497029-fin@contratacion-estado
 DTSTAMP:20261022T064231Z
 LAST-MODIFIED:20261022T064231Z
@@ -2436,24 +2420,6 @@ ACTION:DISPLAY
 DESCRIPTION:AVISO FIN: Campaña asfáltica 2026.
 TRIGGER:-PT15H
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:m-20722178-adj@contratacion-estado
-DTSTAMP:20261019T061307Z
-LAST-MODIFIED:20261019T061307Z
-SEQUENCE:1792390387
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-SUMMARY:ADJ. MENOR: Reparacion y acondicionamiento de la ribera del rio Ba
- ñuelos.
-DESCRIPTION:Reparacion y acondicionamiento de la ribera del rio Bañuelos.\
- nExpediente: MEN/OBR/2026000111\nPublicada: 2026-10-19\nAdjudicada el 2026
- -10-16 a TRANSPORTES Y CONSTRUCCIONES BLASGON SA\nFin previsto del contrat
- o: 2027-04-16 (estimado: adjudicación + duración)\nhttps://contrataciond
- elestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Y7dKscpvlaXE6P%2
- FuLemXRw%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=Y7dKscpvlaXE6P%2FuLemXRw%3D%3D
 END:VEVENT
 BEGIN:VEVENT
 UID:m-20722178-fin@contratacion-estado
@@ -2748,29 +2714,6 @@ DESCRIPTION:AVISO FIN: Contrato de Asistencia Técnica Jurídica Especializ
  ada para el estudio\, análisis y valoración de la relevancia penal de de
  terminadas actuaciones relacionadas con la Plaza de Toros de Aranda de Due
  ro.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:m-20562188-fin@contratacion-estado
-DTSTAMP:20260924T084331Z
-LAST-MODIFIED:20260924T084331Z
-SEQUENCE:1790239411
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-SUMMARY:AVISO FIN: Contratación del espectáculo de Somión. La ciudad de 
- los oficios olvidados
-DESCRIPTION:Contratación del espectáculo de Somión. La ciudad de los ofi
- cios olvidados\nExpediente: MEN/SERV/2026000070\nPublicada: 2026-09-24\nAd
- judicada el 2026-09-16 a EQM SERVEIS CULTURALS SCCL\nFin previsto del cont
- rato: 2026-10-16\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:de
- talle_licitacion&idEvl=FiSLRymF3ieFlFRHfEzEaw%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=FiSLRymF3ieFlFRHfEzEaw%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AVISO FIN: Contratación del espectáculo de Somión. La ciudad
-  de los oficios olvidados
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

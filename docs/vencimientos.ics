@@ -1121,29 +1121,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:m-20562188-fin@contratacion-estado
-DTSTAMP:20260924T084331Z
-LAST-MODIFIED:20260924T084331Z
-SEQUENCE:1790239411
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-SUMMARY:AVISO FIN: Contratación del espectáculo de Somión. La ciudad de 
- los oficios olvidados
-DESCRIPTION:Contratación del espectáculo de Somión. La ciudad de los ofi
- cios olvidados\nExpediente: MEN/SERV/2026000070\nPublicada: 2026-09-24\nAd
- judicada el 2026-09-16 a EQM SERVEIS CULTURALS SCCL\nFin previsto del cont
- rato: 2026-10-16\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:de
- talle_licitacion&idEvl=FiSLRymF3ieFlFRHfEzEaw%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=FiSLRymF3ieFlFRHfEzEaw%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AVISO FIN: Contratación del espectáculo de Somión. La ciudad
-  de los oficios olvidados
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:m-20562474-fin@contratacion-estado
 DTSTAMP:20260924T073406Z
 LAST-MODIFIED:20260924T073406Z
