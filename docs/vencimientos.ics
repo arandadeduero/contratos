@@ -6,6 +6,27 @@ METHOD:PUBLISH
 X-WR-CALNAME:Contratación Aranda de Duero · Vencimientos de contratos
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
+UID:m-21127350-fin@contratacion-estado
+DTSTAMP:20261215T103034Z
+LAST-MODIFIED:20261215T103034Z
+SEQUENCE:1797330634
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:AVISO FIN: Suministro de etilómetro evidencial
+DESCRIPTION:Suministro de etilómetro evidencial\nExpediente: MEN/SUMIN/202
+ 6000143\nPublicada: 2026-12-15\nAdjudicada el 2026-12-14 a TRADESEGUR SA\n
+ Fin previsto del contrato: 2027-01-28 (estimado: adjudicación + duración
+ )\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=mW88d1SBIWe9Hd5zqvq9cg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=mW88d1SBIWe9Hd5zqvq9cg%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AVISO FIN: Suministro de etilómetro evidencial
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:l-20670799-fin@contratacion-estado
 DTSTAMP:20261208T095340Z
 LAST-MODIFIED:20261208T095340Z
