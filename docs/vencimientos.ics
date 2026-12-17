@@ -1307,30 +1307,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-20305305-fin@contratacion-estado
-DTSTAMP:20260911T065312Z
-LAST-MODIFIED:20260911T065312Z
-SEQUENCE:1789109592
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20261018
-SUMMARY:AVISO FIN: Conciertos estelares de las Fiestas Patronales 2026 de A
- randa de Duero
-DESCRIPTION:Conciertos estelares de las Fiestas Patronales 2026 de Aranda d
- e Duero\nExpediente: NEG_SINP/SERV/2026000025\nPublicada: 2026-08-17\nFin 
- del plazo de ofertas: 2026-07-27 23:59\nAdjudicada el 2026-08-17 a EL PLAN
- ETA SONORO\, S.L.\nFin previsto del contrato: 2026-10-17 (estimado: adjudi
- cación + duración)\nhttps://contrataciondelestado.es/wps/poc?uri=deeplin
- k:detalle_licitacion&idEvl=oCNcH3LJDSnCfVQHDepjGQ%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=oCNcH3LJDSnCfVQHDepjGQ%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AVISO FIN: Conciertos estelares de las Fiestas Patronales 2026 
- de Aranda de Duero
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:l-19900401-fin@contratacion-estado
 DTSTAMP:20260821T065319Z
 LAST-MODIFIED:20260821T065319Z
@@ -2331,32 +2307,6 @@ DESCRIPTION:AVISO FIN: Contrato basado en el Acuerdo Marco para la prestaci
  ratación de la FEMP. Lote nº 2 Seguro de daños materiales para Entidade
  s Locales y Entes dependientes y otros riesgos vinculados a daños materia
  les.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:l-17802361-fin@contratacion-estado
-DTSTAMP:20251202T082801Z
-LAST-MODIFIED:20251202T082801Z
-SEQUENCE:1764664081
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20261018
-SUMMARY:AVISO FIN: Contrato de servicios para la gestión del Servicio de A
- tención Preventiva a Personas mayores del Ayuntamiento de Aranda de Duero
-DESCRIPTION:Contrato de servicios para la gestión del Servicio de Atenció
- n Preventiva a Personas mayores del Ayuntamiento de Aranda de Duero\nExped
- iente: ABR/SERV/2025000036\nPublicada: 2025-08-06\nFin del plazo de oferta
- s: 2025-09-04 23:59\nAdjudicada el 2025-10-17 a FEPAS\nFin previsto del co
- ntrato: 2026-10-17 (estimado: adjudicación + duración)\nhttps://contrata
- ciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QpPehdV%2B4
- AXXOjazN1Dw9Q%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=QpPehdV%2B4AXXOjazN1Dw9Q%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AVISO FIN: Contrato de servicios para la gestión del Servicio 
- de Atención Preventiva a Personas mayores del Ayuntamiento de Aranda de D
- uero
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
