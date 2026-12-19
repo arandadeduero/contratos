@@ -600,22 +600,4 @@ DESCRIPTION:Contratación de la participación de la feria INTUR 2026\nExpe
 URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
  n&idEvl=sLgtmdZ6j9WcTfjQf3USOg%3D%3D
 END:VEVENT
-BEGIN:VEVENT
-UID:l-20329134-adj@contratacion-estado
-DTSTAMP:20261026T080001Z
-LAST-MODIFIED:20261026T080001Z
-SEQUENCE:1793001601
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-SUMMARY:ADJ: Contratación de un Programa de Ocio Alternativo para fines de
-  semana
-DESCRIPTION:Contratación de un Programa de Ocio Alternativo para fines de 
- semana\nExpediente: ABR/SERV/2026000032\nPublicada: 2026-08-21\nFin del pl
- azo de ofertas: 2026-09-07 23:59\nAdjudicada el 2026-10-19 a PROACTIVA FOR
- MACIÓN S.L.\nFin previsto del contrato: 2027-10-19 (estimado: adjudicaci
- ón + duración)\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:de
- talle_licitacion&idEvl=5tAdr968iIY7u6%2B%2FR7DUoA%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=5tAdr968iIY7u6%2B%2FR7DUoA%3D%3D
-END:VEVENT
 END:VCALENDAR
