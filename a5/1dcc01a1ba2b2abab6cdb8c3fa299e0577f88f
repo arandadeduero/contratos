@@ -1,0 +1,25 @@
+test/build.test.js
+  s_27965891160d76::t_346ed8ff82eaf0 584-617
+transparencia/template.html
+  s_27965891160d76::t_346ed8ff82eaf0 557
+  s_27965891160d76::t_4ae9e40b9c6701 1145
+  s_27965891160d76::t_7102b50106fcf1 188-189,939-962,1141-1142,1146-1152,1619-1623
+docs/index.html
+  s_27965891160d76::t_96f773b9d21d84 189-190,569,951-974,1153-1154,1157-1164,1631-1635
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a51dcc01a1ba2b2abab6cdb8c3fa299e0577f88f",
+  "prompts": {},
+  "sessions": {
+    "s_27965891160d76": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d1480490-225e-4bdc-9848-7b8fd1f252b2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Guillermo López <willyaranda@gmail.com>"
+    }
+  }
+}
