@@ -185,6 +185,8 @@ dialog#detail::backdrop{background:rgba(10,12,16,.55)}
 .dlg-head{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding:16px 18px 10px;border-bottom:1px solid var(--line)}
 .dlg-head h2{margin:0;font-size:1.1rem;line-height:1.3}
 .dlg-x{flex:none;font-size:1.3rem;line-height:1;padding:4px 10px}
+.dlg-actions{flex:none;display:flex;gap:8px;align-items:center}
+.dlg-copy{white-space:nowrap;font-size:.85rem;padding:5px 10px}
 .dlg-body{overflow:auto;padding:14px 18px 20px}
 .dsec{margin:0 0 18px}
 .dsec h3{margin:0 0 8px;font-size:.92rem;text-transform:none;border-bottom:1px solid var(--line);padding-bottom:4px}
@@ -552,7 +554,7 @@ details.mesacal summary:focus-visible,details.mesacal .menu a:focus-visible,.mes
 
 <dialog id="detail" aria-labelledby="d-title">
   <div class="dlg">
-    <div class="dlg-head"><h2 id="d-title"></h2><button type="button" id="d-close" class="dlg-x" aria-label="Cerrar la ficha">×</button></div>
+    <div class="dlg-head"><h2 id="d-title"></h2><div class="dlg-actions"><button type="button" id="d-copy" class="dlg-copy" aria-live="polite">Copiar enlace</button><button type="button" id="d-close" class="dlg-x" aria-label="Cerrar la ficha">×</button></div></div>
     <div class="dlg-body" id="d-body"></div>
   </div>
 </dialog>
@@ -934,6 +936,30 @@ const linkCell = (r) => `<button type="button" class="linkbtn" data-d="${esc(r.i
 
 // ---------- ficha del contrato (ventana de detalle) ----------
 const RECORD_BY_ID = new Map(R.map((r) => [r.id, r]));
+// <enlace>
+// Enlace compartible a una ficha: ?exp=<nº de expediente>, sin distinguir mayúsculas. Si el expediente se repite
+// (pasa: 2067/17), el enlace usa el id interno del anuncio, que es único; el id se acepta siempre.
+const shareLinks = (records) => {
+  const n = new Map();
+  for (const r of records) if (r.folder) { const f = r.folder.toLowerCase(); n.set(f, (n.get(f) || 0) + 1); }
+  const keyOf = new Map(), byKey = new Map();
+  for (const r of records) {
+    const f = r.folder && r.folder.toLowerCase();
+    const key = f && n.get(f) === 1 ? r.folder.toUpperCase() : r.id;
+    keyOf.set(r.id, key);
+    byKey.set(key.toLowerCase(), r.id);
+    byKey.set(r.id.toLowerCase(), r.id);
+  }
+  return { keyOf: (id) => keyOf.get(id), idOf: (k) => byKey.get(String(k ?? "").trim().toLowerCase()) };
+};
+const expSearch = (key) => "?exp=" + encodeURIComponent(key).replace(/%2F/gi, "/");
+// </enlace>
+const LINKS = shareLinks(R);
+const setExpInUrl = (key) => {
+  const u = new URL(location.href);
+  if (key) u.search = expSearch(key); else u.searchParams.delete("exp");
+  history.replaceState(history.state, "", u);
+};
 let DETAILS = null;
 const getDetails = () => { DETAILS ??= JSON.parse($("details").textContent); return DETAILS; };
 const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : null);
@@ -1112,8 +1138,18 @@ function openDetail(id) {
   const dlg = $("detail");
   if (!dlg.open) dlg.showModal();
   $("d-body").scrollTop = 0;
+  $("d-copy").textContent = "Copiar enlace";
+  setExpInUrl(LINKS.keyOf(id));
 }
 $("d-close").addEventListener("click", () => $("detail").close());
+$("detail").addEventListener("close", () => { if (!$("detail").open) setExpInUrl(null); }); // «close» llega asíncrono: no borrar si ya se abrió otra
+$("d-copy").addEventListener("click", async () => {
+  let msg;
+  try { await navigator.clipboard.writeText(location.href); msg = "Enlace copiado ✓"; }
+  catch { msg = "No se pudo copiar: copia la dirección del navegador"; }
+  $("d-copy").textContent = msg;
+  setTimeout(() => { $("d-copy").textContent = "Copiar enlace"; }, 2500);
+});
 $("detail").addEventListener("click", (e) => { if (e.target === $("detail")) $("detail").close(); }); // clic fuera de la ficha
 
 // ---------- render ----------
@@ -1580,6 +1616,11 @@ $("foot").innerHTML = `Fuente: Plataforma de Contratación del Sector Público (
   Las cifras son orientativas y pueden tener retraso respecto a la Plataforma: la fuente oficial es siempre el anuncio original (enlace «Ver»), donde conviene confirmar el estado del contrato.`;
 $("foot-year").textContent = new Date().getFullYear();
 try { setTab(location.hash.slice(1) || "resumen"); } finally { document.body.classList.add("ready"); }
+{ // enlace compartido: abre la ficha de ?exp=
+  const exp = new URLSearchParams(location.search).get("exp");
+  const id = exp && LINKS.idOf(exp);
+  if (id) openDetail(id); else if (exp) setExpInUrl(null);
+}
 </script>
 <!--ANALYTICS-->
 </body>
