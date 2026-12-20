@@ -581,3 +581,37 @@ test('Filtros: el contenedor de chips vacío no ocupa espacio (sin hueco bajo el
   t.regex(TEMPLATE, /\.chips:empty\{display:none\}/);
   t.regex(TEMPLATE, /<div class="chips" id="chips"><\/div>/);
 });
+
+// El enlace compartible a una ficha vive en la plantilla entre marcadores: se evalúa la página ya renderizada
+const linksApi = () => {
+  const code = renderPage(TEMPLATE, { generated: 'x', records: [] }, '').match(/\/\/ <enlace>\n([\s\S]*?)\/\/ <\/enlace>/)[1];
+  return new Function(`${code}; return { shareLinks, expSearch };`)();
+};
+
+test('el enlace de una ficha usa el nº de expediente (sin distinguir mayúsculas) y el id si el expediente se repite', (t) => {
+  const { shareLinks, expSearch } = linksApi();
+  const links = shareLinks([
+    { id: 'l-1', folder: '2022/00002219k' },
+    { id: 'l-2', folder: '2067/17' },
+    { id: 'm-3', folder: '2067/17' },
+    { id: 'm-4', folder: null },
+  ]);
+  t.is(links.keyOf('l-1'), '2022/00002219K');
+  t.is(links.keyOf('l-2'), 'l-2');
+  t.is(links.keyOf('m-3'), 'm-3');
+  t.is(links.keyOf('m-4'), 'm-4');
+  t.is(links.idOf('2022/00002219K'), 'l-1');
+  t.is(links.idOf(' 2022/00002219k '), 'l-1');
+  t.is(links.idOf('L-1'), 'l-1');
+  t.is(links.idOf('m-3'), 'm-3');
+  t.is(links.idOf('2067/17'), undefined);
+  t.is(links.idOf('no-existe'), undefined);
+  t.is(links.idOf(null), undefined);
+  t.is(expSearch('2022/00002219K'), '?exp=2022/00002219K');
+  t.is(expSearch('a b&c'), '?exp=a%20b%26c');
+});
+
+test('la ficha tiene el botón «Copiar enlace» y la página abre la ficha de ?exp= al cargar', (t) => {
+  t.regex(TEMPLATE, /id="d-copy"[^>]*>Copiar enlace</);
+  t.regex(TEMPLATE, /new URLSearchParams\(location\.search\)\.get\("exp"\)/);
+});
