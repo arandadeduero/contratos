@@ -583,21 +583,4 @@ DESCRIPTION:Suministro e instalación de licencias de software técnico ZWC
 URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
  n&idEvl=ccKLq5N3lXWIzo3LHNPGcQ%3D%3D
 END:VEVENT
-BEGIN:VEVENT
-UID:m-20775036-adj@contratacion-estado
-DTSTAMP:20261023T063105Z
-LAST-MODIFIED:20261023T063105Z
-SEQUENCE:1792737065
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-SUMMARY:ADJ. MENOR: Contratación de la participación de la feria INTUR 20
- 26
-DESCRIPTION:Contratación de la participación de la feria INTUR 2026\nExpe
- diente: MEN/SERV/2026000121\nPublicada: 2026-10-23\nAdjudicada el 2026-10-
- 21 a CONSORCIO DE LA INSTITUCION FERIAL DE CASTILLA Y LEON\nFin previsto d
- el contrato: 2026-11-15\nhttps://contrataciondelestado.es/wps/poc?uri=deep
- link:detalle_licitacion&idEvl=sLgtmdZ6j9WcTfjQf3USOg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=sLgtmdZ6j9WcTfjQf3USOg%3D%3D
-END:VEVENT
 END:VCALENDAR

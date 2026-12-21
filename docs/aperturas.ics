@@ -1552,33 +1552,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-20658180-ult@contratacion-estado
-DTSTAMP:20261125T091012Z
-LAST-MODIFIED:20261125T091012Z
-SEQUENCE:1795597812
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-SUMMARY:ULT. DÍA: PRTR - Contratación de las Obras de Reurbanización de 
- las calles del entorno de Los Bloques\, situados en la UR-5 del ERRP de Sa
- nta Catalina.
-DESCRIPTION:PRTR - Contratación de las Obras de Reurbanización de las cal
- les del entorno de Los Bloques\, situados en la UR-5 del ERRP de Santa Cat
- alina.\nExpediente: ABR/OBR/2026000043\nPublicada: 2026-10-06\nFin del pla
- zo de ofertas: 2026-10-21 23:59\nAdjudicada el 2026-11-13 a HERRERO TEMIÑ
- O S.A.\nFin previsto del contrato: 2027-05-13 (estimado: adjudicación + d
- uración)\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_l
- icitacion&idEvl=mjrSmRE7H%2FnIGlsa0Wad%2Bw%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=mjrSmRE7H%2FnIGlsa0Wad%2Bw%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: PRTR - Contratación de las Obras de Reurbanización
-  de las calles del entorno de Los Bloques\, situados en la UR-5 del ERRP d
- e Santa Catalina.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:l-20658180-adj@contratacion-estado
 DTSTAMP:20261125T091012Z
 LAST-MODIFIED:20261125T091012Z
@@ -2336,23 +2309,6 @@ DESCRIPTION:AVISO FIN: Suministro e instalación de licencias de software t
  écnico ZWCAD y PRESTO 2026
 TRIGGER:-PT15H
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:m-20775036-adj@contratacion-estado
-DTSTAMP:20261023T063105Z
-LAST-MODIFIED:20261023T063105Z
-SEQUENCE:1792737065
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-SUMMARY:ADJ. MENOR: Contratación de la participación de la feria INTUR 20
- 26
-DESCRIPTION:Contratación de la participación de la feria INTUR 2026\nExpe
- diente: MEN/SERV/2026000121\nPublicada: 2026-10-23\nAdjudicada el 2026-10-
- 21 a CONSORCIO DE LA INSTITUCION FERIAL DE CASTILLA Y LEON\nFin previsto d
- el contrato: 2026-11-15\nhttps://contrataciondelestado.es/wps/poc?uri=deep
- link:detalle_licitacion&idEvl=sLgtmdZ6j9WcTfjQf3USOg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=sLgtmdZ6j9WcTfjQf3USOg%3D%3D
 END:VEVENT
 BEGIN:VEVENT
 UID:m-20775036-fin@contratacion-estado
@@ -3852,38 +3808,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:AVISO FIN: Dirección de Obra y Coordinación de Seguridad y Sa
  lud Obra Cementerio
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:l-18210937-fin@contratacion-estado
-DTSTAMP:20251107T092555Z
-LAST-MODIFIED:20251107T092555Z
-SEQUENCE:1762507555
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-SUMMARY:AVISO FIN: Contrato basado en el Acuerdo Marco para la prestación 
- del servicio de mediación de riesgos y seguros por la Central de Contrata
- ción de la FEMP. Lote nº 2 Seguro de daños materiales para Entidades Lo
- cales y Entes dependientes y otros riesgos vinculados a daños materiales.
-DESCRIPTION:Contrato basado en el Acuerdo Marco para la prestación del ser
- vicio de mediación de riesgos y seguros por la Central de Contratación d
- e la FEMP. Lote nº 2 Seguro de daños materiales para Entidades Locales y
-  Entes dependientes y otros riesgos vinculados a daños materiales.\nExped
- iente: 2025/00022142N\nPublicada: 2025-10-28\nAdjudicada el 2025-10-21 a W
- ILLIS IBERIA CORREDURIA DE SEGUROS Y REASEGUROS SA\nFin previsto del contr
- ato: 2026-10-21 (estimado: adjudicación + duración)\nhttps://contratacio
- ndelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F75A3FT3owVPpz
- dqOdhuWg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=F75A3FT3owVPpzdqOdhuWg%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AVISO FIN: Contrato basado en el Acuerdo Marco para la prestaci
- ón del servicio de mediación de riesgos y seguros por la Central de Cont
- ratación de la FEMP. Lote nº 2 Seguro de daños materiales para Entidade
- s Locales y Entes dependientes y otros riesgos vinculados a daños materia
- les.
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
