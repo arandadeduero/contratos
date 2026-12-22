@@ -6,6 +6,35 @@ METHOD:PUBLISH
 X-WR-CALNAME:Contratación Aranda de Duero · Vencimientos de contratos
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
+UID:l-20788096-fin@contratacion-estado
+DTSTAMP:20261221T115850Z
+LAST-MODIFIED:20261221T115850Z
+SEQUENCE:1797854330
+DTSTART;VALUE=DATE:20280214
+DTEND;VALUE=DATE:20280215
+SUMMARY:AVISO FIN: Contrato de suministro de adquisición de uniformidad y 
+ dotación de los efectivos del Servicio de Prevención\, Extinción de inc
+ endios y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)
+DESCRIPTION:Contrato de suministro de adquisición de uniformidad y dotaci
+ ón de los efectivos del Servicio de Prevención\, Extinción de incendios
+  y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)\nExpediente: ABR
+ _SMPL/SUMIN/2026000046\nPublicada: 2026-10-27\nFin del plazo de ofertas: 2
+ 026-11-11 23:59\nAdjudicada el 2026-12-14 a PROTEC SOLANA S.L.\, PROTEC SO
+ LANA S.L.\, AXATON S.L.\, ROSENBAUER ESPAÑOLA\, S.A.\, AXATON S.L.\nFin p
+ revisto del contrato: 2028-02-14 (estimado: adjudicación + duración)\nht
+ tps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idE
+ vl=0nD4qYvqsoW9Hd5zqvq9cg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=0nD4qYvqsoW9Hd5zqvq9cg%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AVISO FIN: Contrato de suministro de adquisición de uniformida
+ d y dotación de los efectivos del Servicio de Prevención\, Extinción de
+  incendios y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:m-21127350-fin@contratacion-estado
 DTSTAMP:20261215T103034Z
 LAST-MODIFIED:20261215T103034Z
@@ -635,9 +664,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:l-20287240-fin@contratacion-estado
-DTSTAMP:20261028T124654Z
-LAST-MODIFIED:20261028T124654Z
-SEQUENCE:1793191614
+DTSTAMP:20261218T081355Z
+LAST-MODIFIED:20261218T081355Z
+SEQUENCE:1797581635
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:AVISO FIN: Adquisición de Luminarias de alumbrado público 2026 pa

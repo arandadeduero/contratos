@@ -6,10 +6,140 @@ METHOD:PUBLISH
 X-WR-CALNAME:Contratación Aranda de Duero · Plazos de licitaciones
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
+UID:l-21044934-pub@contratacion-estado
+DTSTAMP:20261221T100803Z
+LAST-MODIFIED:20261221T100803Z
+SEQUENCE:1797847683
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:PUB: Contratación del servicio de impartición de un Taller de con
+ fección de Trajes Regionales para la Escuela Municipal de Folclore de Ara
+ nda de Duero.
+DESCRIPTION:Contratación del servicio de impartición de un Taller de conf
+ ección de Trajes Regionales para la Escuela Municipal de Folclore de Aran
+ da de Duero.\nExpediente: ABR_SMPL/SERV/2026000053\nPublicada: 2026-12-02\
+ nFin del plazo de ofertas: 2026-12-17 23:59\nhttps://contrataciondelestado
+ .es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CmQA%2Bm9W10fzAq95uGTrDQ
+ %3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=CmQA%2Bm9W10fzAq95uGTrDQ%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:l-21044934-ult@contratacion-estado
+DTSTAMP:20261221T100803Z
+LAST-MODIFIED:20261221T100803Z
+SEQUENCE:1797847683
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:ULT. DÍA: Contratación del servicio de impartición de un Taller 
+ de confección de Trajes Regionales para la Escuela Municipal de Folclore 
+ de Aranda de Duero.
+DESCRIPTION:Contratación del servicio de impartición de un Taller de conf
+ ección de Trajes Regionales para la Escuela Municipal de Folclore de Aran
+ da de Duero.\nExpediente: ABR_SMPL/SERV/2026000053\nPublicada: 2026-12-02\
+ nFin del plazo de ofertas: 2026-12-17 23:59\nhttps://contrataciondelestado
+ .es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CmQA%2Bm9W10fzAq95uGTrDQ
+ %3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=CmQA%2Bm9W10fzAq95uGTrDQ%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ULT. DÍA: Contratación del servicio de impartición de un Tal
+ ler de confección de Trajes Regionales para la Escuela Municipal de Folcl
+ ore de Aranda de Duero.
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:l-21044924-pub@contratacion-estado
+DTSTAMP:20261221T084535Z
+LAST-MODIFIED:20261221T084535Z
+SEQUENCE:1797842735
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:PUB: Servicio de Dirección de Obra y Coordinación de Seguridad y 
+ Salud en las Obras de reparación de aceras en Polígonos Industriales de 
+ Aranda de Duero.
+DESCRIPTION:Servicio de Dirección de Obra y Coordinación de Seguridad y S
+ alud en las Obras de reparación de aceras en Polígonos Industriales de A
+ randa de Duero.\nExpediente: ABR_SMPL/SERV/2026000055\nPublicada: 2026-12-
+ 02\nFin del plazo de ofertas: 2026-12-17 23:59\nhttps://contrataciondelest
+ ado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9naJZy%2B5ba69Hd5zqvq
+ 9cg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=9naJZy%2B5ba69Hd5zqvq9cg%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:l-21044924-ult@contratacion-estado
+DTSTAMP:20261221T084535Z
+LAST-MODIFIED:20261221T084535Z
+SEQUENCE:1797842735
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:ULT. DÍA: Servicio de Dirección de Obra y Coordinación de Seguri
+ dad y Salud en las Obras de reparación de aceras en Polígonos Industrial
+ es de Aranda de Duero.
+DESCRIPTION:Servicio de Dirección de Obra y Coordinación de Seguridad y S
+ alud en las Obras de reparación de aceras en Polígonos Industriales de A
+ randa de Duero.\nExpediente: ABR_SMPL/SERV/2026000055\nPublicada: 2026-12-
+ 02\nFin del plazo de ofertas: 2026-12-17 23:59\nhttps://contrataciondelest
+ ado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9naJZy%2B5ba69Hd5zqvq
+ 9cg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=9naJZy%2B5ba69Hd5zqvq9cg%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ULT. DÍA: Servicio de Dirección de Obra y Coordinación de Se
+ guridad y Salud en las Obras de reparación de aceras en Polígonos Indust
+ riales de Aranda de Duero.
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:l-21017573-pub@contratacion-estado
+DTSTAMP:20261218T133357Z
+LAST-MODIFIED:20261218T133357Z
+SEQUENCE:1797600837
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:PUB: Contrato de obras de reparación de aceras en el Polígono Ind
+ ustrial Allendeduero de Aranda de Duero
+DESCRIPTION:Contrato de obras de reparación de aceras en el Polígono Indu
+ strial Allendeduero de Aranda de Duero\nExpediente: ABR_SMPL/OBR/202600005
+ 4\nPublicada: 2026-11-27\nFin del plazo de ofertas: 2026-12-17 23:29\nhttp
+ s://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl
+ =yT%2FuQSjjeWktm4eBPtV6eQ%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=yT%2FuQSjjeWktm4eBPtV6eQ%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:l-21017573-ult@contratacion-estado
+DTSTAMP:20261218T133357Z
+LAST-MODIFIED:20261218T133357Z
+SEQUENCE:1797600837
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:ULT. DÍA (23:29): Contrato de obras de reparación de aceras en el
+  Polígono Industrial Allendeduero de Aranda de Duero
+DESCRIPTION:Contrato de obras de reparación de aceras en el Polígono Indu
+ strial Allendeduero de Aranda de Duero\nExpediente: ABR_SMPL/OBR/202600005
+ 4\nPublicada: 2026-11-27\nFin del plazo de ofertas: 2026-12-17 23:29\nhttp
+ s://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl
+ =yT%2FuQSjjeWktm4eBPtV6eQ%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=yT%2FuQSjjeWktm4eBPtV6eQ%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ULT. DÍA (23:29): Contrato de obras de reparación de aceras e
+ n el Polígono Industrial Allendeduero de Aranda de Duero
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:l-21087651-pub@contratacion-estado
-DTSTAMP:20261214T102247Z
-LAST-MODIFIED:20261214T102247Z
-SEQUENCE:1797243767
+DTSTAMP:20261217T125144Z
+LAST-MODIFIED:20261217T125144Z
+SEQUENCE:1797511904
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:PUB: Contrato de suministro de material de apoyo logístico para ac
@@ -24,9 +154,9 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
 END:VEVENT
 BEGIN:VEVENT
 UID:l-21087651-ult@contratacion-estado
-DTSTAMP:20261214T102247Z
-LAST-MODIFIED:20261214T102247Z
-SEQUENCE:1797243767
+DTSTAMP:20261217T125144Z
+LAST-MODIFIED:20261217T125144Z
+SEQUENCE:1797511904
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:ULT. DÍA: Contrato de suministro de material de apoyo logístico p
@@ -42,6 +172,97 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:ULT. DÍA: Contrato de suministro de material de apoyo logísti
  co para actividades y eventos de la Concejalía de Festejos
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:l-21017458-pub@contratacion-estado
+DTSTAMP:20261217T120237Z
+LAST-MODIFIED:20261217T120237Z
+SEQUENCE:1797508957
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:PUB: Suministro y colocación de mobiliario urbano para zonas ajard
+ inadas. Parques Barriles y La Isla de Aranda de Duero.
+DESCRIPTION:Suministro y colocación de mobiliario urbano para zonas ajardi
+ nadas. Parques Barriles y La Isla de Aranda de Duero.\nExpediente: ABR_SMP
+ L/SUMIN/2026000052\nPublicada: 2026-11-27\nFin del plazo de ofertas: 2026-
+ 12-14 23:59\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle
+ _licitacion&idEvl=VzyBZQndOMqqb7rCcv76BA%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=VzyBZQndOMqqb7rCcv76BA%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:l-21017458-ult@contratacion-estado
+DTSTAMP:20261217T120237Z
+LAST-MODIFIED:20261217T120237Z
+SEQUENCE:1797508957
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:ULT. DÍA: Suministro y colocación de mobiliario urbano para zonas
+  ajardinadas. Parques Barriles y La Isla de Aranda de Duero.
+DESCRIPTION:Suministro y colocación de mobiliario urbano para zonas ajardi
+ nadas. Parques Barriles y La Isla de Aranda de Duero.\nExpediente: ABR_SMP
+ L/SUMIN/2026000052\nPublicada: 2026-11-27\nFin del plazo de ofertas: 2026-
+ 12-14 23:59\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle
+ _licitacion&idEvl=VzyBZQndOMqqb7rCcv76BA%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=VzyBZQndOMqqb7rCcv76BA%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ULT. DÍA: Suministro y colocación de mobiliario urbano para z
+ onas ajardinadas. Parques Barriles y La Isla de Aranda de Duero.
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:l-20788096-pub@contratacion-estado
+DTSTAMP:20261221T115850Z
+LAST-MODIFIED:20261221T115850Z
+SEQUENCE:1797854330
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:PUB: Contrato de suministro de adquisición de uniformidad y dotaci
+ ón de los efectivos del Servicio de Prevención\, Extinción de incendios
+  y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)
+DESCRIPTION:Contrato de suministro de adquisición de uniformidad y dotaci
+ ón de los efectivos del Servicio de Prevención\, Extinción de incendios
+  y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)\nExpediente: ABR
+ _SMPL/SUMIN/2026000046\nPublicada: 2026-10-27\nFin del plazo de ofertas: 2
+ 026-11-11 23:59\nAdjudicada el 2026-12-14 a PROTEC SOLANA S.L.\, PROTEC SO
+ LANA S.L.\, AXATON S.L.\, ROSENBAUER ESPAÑOLA\, S.A.\, AXATON S.L.\nFin p
+ revisto del contrato: 2028-02-14 (estimado: adjudicación + duración)\nht
+ tps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idE
+ vl=0nD4qYvqsoW9Hd5zqvq9cg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=0nD4qYvqsoW9Hd5zqvq9cg%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:l-20788096-ult@contratacion-estado
+DTSTAMP:20261221T115850Z
+LAST-MODIFIED:20261221T115850Z
+SEQUENCE:1797854330
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:ULT. DÍA: Contrato de suministro de adquisición de uniformidad y 
+ dotación de los efectivos del Servicio de Prevención\, Extinción de inc
+ endios y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)
+DESCRIPTION:Contrato de suministro de adquisición de uniformidad y dotaci
+ ón de los efectivos del Servicio de Prevención\, Extinción de incendios
+  y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)\nExpediente: ABR
+ _SMPL/SUMIN/2026000046\nPublicada: 2026-10-27\nFin del plazo de ofertas: 2
+ 026-11-11 23:59\nAdjudicada el 2026-12-14 a PROTEC SOLANA S.L.\, PROTEC SO
+ LANA S.L.\, AXATON S.L.\, ROSENBAUER ESPAÑOLA\, S.A.\, AXATON S.L.\nFin p
+ revisto del contrato: 2028-02-14 (estimado: adjudicación + duración)\nht
+ tps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idE
+ vl=0nD4qYvqsoW9Hd5zqvq9cg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=0nD4qYvqsoW9Hd5zqvq9cg%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ULT. DÍA: Contrato de suministro de adquisición de uniformida
+ d y dotación de los efectivos del Servicio de Prevención\, Extinción de
+  incendios y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -166,96 +387,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-21044924-pub@contratacion-estado
-DTSTAMP:20261202T104508Z
-LAST-MODIFIED:20261202T104508Z
-SEQUENCE:1796208308
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:PUB: Servicio de Dirección de Obra y Coordinación de Seguridad y 
- Salud en las Obras de reparación de aceras en Polígonos Industriales de 
- Aranda de Duero.
-DESCRIPTION:Servicio de Dirección de Obra y Coordinación de Seguridad y S
- alud en las Obras de reparación de aceras en Polígonos Industriales de A
- randa de Duero.\nExpediente: ABR_SMPL/SERV/2026000055\nPublicada: 2026-12-
- 02\nFin del plazo de ofertas: 2026-12-17 23:59\nhttps://contrataciondelest
- ado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9naJZy%2B5ba69Hd5zqvq
- 9cg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=9naJZy%2B5ba69Hd5zqvq9cg%3D%3D
-END:VEVENT
-BEGIN:VEVENT
-UID:l-21044924-ult@contratacion-estado
-DTSTAMP:20261202T104508Z
-LAST-MODIFIED:20261202T104508Z
-SEQUENCE:1796208308
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:ULT. DÍA: Servicio de Dirección de Obra y Coordinación de Seguri
- dad y Salud en las Obras de reparación de aceras en Polígonos Industrial
- es de Aranda de Duero.
-DESCRIPTION:Servicio de Dirección de Obra y Coordinación de Seguridad y S
- alud en las Obras de reparación de aceras en Polígonos Industriales de A
- randa de Duero.\nExpediente: ABR_SMPL/SERV/2026000055\nPublicada: 2026-12-
- 02\nFin del plazo de ofertas: 2026-12-17 23:59\nhttps://contrataciondelest
- ado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9naJZy%2B5ba69Hd5zqvq
- 9cg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=9naJZy%2B5ba69Hd5zqvq9cg%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Servicio de Dirección de Obra y Coordinación de Se
- guridad y Salud en las Obras de reparación de aceras en Polígonos Indust
- riales de Aranda de Duero.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:l-21044934-pub@contratacion-estado
-DTSTAMP:20261202T103820Z
-LAST-MODIFIED:20261202T103820Z
-SEQUENCE:1796207900
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:PUB: Contratación del servicio de impartición de un Taller de con
- fección de Trajes Regionales para la Escuela Municipal de Folclore de Ara
- nda de Duero.
-DESCRIPTION:Contratación del servicio de impartición de un Taller de conf
- ección de Trajes Regionales para la Escuela Municipal de Folclore de Aran
- da de Duero.\nExpediente: ABR_SMPL/SERV/2026000053\nPublicada: 2026-12-02\
- nFin del plazo de ofertas: 2026-12-17 23:59\nhttps://contrataciondelestado
- .es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CmQA%2Bm9W10fzAq95uGTrDQ
- %3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=CmQA%2Bm9W10fzAq95uGTrDQ%3D%3D
-END:VEVENT
-BEGIN:VEVENT
-UID:l-21044934-ult@contratacion-estado
-DTSTAMP:20261202T103820Z
-LAST-MODIFIED:20261202T103820Z
-SEQUENCE:1796207900
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:ULT. DÍA: Contratación del servicio de impartición de un Taller 
- de confección de Trajes Regionales para la Escuela Municipal de Folclore 
- de Aranda de Duero.
-DESCRIPTION:Contratación del servicio de impartición de un Taller de conf
- ección de Trajes Regionales para la Escuela Municipal de Folclore de Aran
- da de Duero.\nExpediente: ABR_SMPL/SERV/2026000053\nPublicada: 2026-12-02\
- nFin del plazo de ofertas: 2026-12-17 23:59\nhttps://contrataciondelestado
- .es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CmQA%2Bm9W10fzAq95uGTrDQ
- %3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=CmQA%2Bm9W10fzAq95uGTrDQ%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Contratación del servicio de impartición de un Tal
- ler de confección de Trajes Regionales para la Escuela Municipal de Folcl
- ore de Aranda de Duero.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:l-20670799-ult@contratacion-estado
 DTSTAMP:20261208T095340Z
 LAST-MODIFIED:20261208T095340Z
@@ -337,86 +468,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-21017458-pub@contratacion-estado
-DTSTAMP:20261127T143621Z
-LAST-MODIFIED:20261127T143621Z
-SEQUENCE:1795790181
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:PUB: Suministro y colocación de mobiliario urbano para zonas ajard
- inadas. Parques Barriles y La Isla de Aranda de Duero.
-DESCRIPTION:Suministro y colocación de mobiliario urbano para zonas ajardi
- nadas. Parques Barriles y La Isla de Aranda de Duero.\nExpediente: ABR_SMP
- L/SUMIN/2026000052\nPublicada: 2026-11-27\nFin del plazo de ofertas: 2026-
- 12-14 23:59\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle
- _licitacion&idEvl=VzyBZQndOMqqb7rCcv76BA%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=VzyBZQndOMqqb7rCcv76BA%3D%3D
-END:VEVENT
-BEGIN:VEVENT
-UID:l-21017458-ult@contratacion-estado
-DTSTAMP:20261127T143621Z
-LAST-MODIFIED:20261127T143621Z
-SEQUENCE:1795790181
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:ULT. DÍA: Suministro y colocación de mobiliario urbano para zonas
-  ajardinadas. Parques Barriles y La Isla de Aranda de Duero.
-DESCRIPTION:Suministro y colocación de mobiliario urbano para zonas ajardi
- nadas. Parques Barriles y La Isla de Aranda de Duero.\nExpediente: ABR_SMP
- L/SUMIN/2026000052\nPublicada: 2026-11-27\nFin del plazo de ofertas: 2026-
- 12-14 23:59\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle
- _licitacion&idEvl=VzyBZQndOMqqb7rCcv76BA%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=VzyBZQndOMqqb7rCcv76BA%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Suministro y colocación de mobiliario urbano para z
- onas ajardinadas. Parques Barriles y La Isla de Aranda de Duero.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:l-21017573-pub@contratacion-estado
-DTSTAMP:20261127T125940Z
-LAST-MODIFIED:20261127T125940Z
-SEQUENCE:1795784380
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:PUB: Contrato de obras de reparación de aceras en el Polígono Ind
- ustrial Allendeduero de Aranda de Duero
-DESCRIPTION:Contrato de obras de reparación de aceras en el Polígono Indu
- strial Allendeduero de Aranda de Duero\nExpediente: ABR_SMPL/OBR/202600005
- 4\nPublicada: 2026-11-27\nFin del plazo de ofertas: 2026-12-17 23:29\nhttp
- s://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl
- =yT%2FuQSjjeWktm4eBPtV6eQ%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=yT%2FuQSjjeWktm4eBPtV6eQ%3D%3D
-END:VEVENT
-BEGIN:VEVENT
-UID:l-21017573-ult@contratacion-estado
-DTSTAMP:20261127T125940Z
-LAST-MODIFIED:20261127T125940Z
-SEQUENCE:1795784380
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:ULT. DÍA (23:29): Contrato de obras de reparación de aceras en el
-  Polígono Industrial Allendeduero de Aranda de Duero
-DESCRIPTION:Contrato de obras de reparación de aceras en el Polígono Indu
- strial Allendeduero de Aranda de Duero\nExpediente: ABR_SMPL/OBR/202600005
- 4\nPublicada: 2026-11-27\nFin del plazo de ofertas: 2026-12-17 23:29\nhttp
- s://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl
- =yT%2FuQSjjeWktm4eBPtV6eQ%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=yT%2FuQSjjeWktm4eBPtV6eQ%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA (23:29): Contrato de obras de reparación de aceras e
- n el Polígono Industrial Allendeduero de Aranda de Duero
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:l-20788245-pub@contratacion-estado
 DTSTAMP:20261127T093037Z
 LAST-MODIFIED:20261127T093037Z
@@ -458,51 +509,6 @@ ACTION:DISPLAY
 DESCRIPTION:ULT. DÍA: Suministro y Servicio de licencias de uso de una apl
  icación informática para la gestión académica de la Escuela Municipal 
  de Música y Danza 'Antonio Baciero' de Aranda de Duero
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:l-20788096-pub@contratacion-estado
-DTSTAMP:20261124T133907Z
-LAST-MODIFIED:20261124T133907Z
-SEQUENCE:1795527547
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-SUMMARY:PUB: Contrato de suministro de adquisición de uniformidad y dotaci
- ón de los efectivos del Servicio de Prevención\, Extinción de incendios
-  y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)
-DESCRIPTION:Contrato de suministro de adquisición de uniformidad y dotaci
- ón de los efectivos del Servicio de Prevención\, Extinción de incendios
-  y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)\nExpediente: ABR
- _SMPL/SUMIN/2026000046\nPublicada: 2026-10-27\nFin del plazo de ofertas: 2
- 026-11-11 23:59\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:det
- alle_licitacion&idEvl=0nD4qYvqsoW9Hd5zqvq9cg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=0nD4qYvqsoW9Hd5zqvq9cg%3D%3D
-END:VEVENT
-BEGIN:VEVENT
-UID:l-20788096-ult@contratacion-estado
-DTSTAMP:20261124T133907Z
-LAST-MODIFIED:20261124T133907Z
-SEQUENCE:1795527547
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:ULT. DÍA: Contrato de suministro de adquisición de uniformidad y 
- dotación de los efectivos del Servicio de Prevención\, Extinción de inc
- endios y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)
-DESCRIPTION:Contrato de suministro de adquisición de uniformidad y dotaci
- ón de los efectivos del Servicio de Prevención\, Extinción de incendios
-  y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)\nExpediente: ABR
- _SMPL/SUMIN/2026000046\nPublicada: 2026-10-27\nFin del plazo de ofertas: 2
- 026-11-11 23:59\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:det
- alle_licitacion&idEvl=0nD4qYvqsoW9Hd5zqvq9cg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=0nD4qYvqsoW9Hd5zqvq9cg%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Contrato de suministro de adquisición de uniformida
- d y dotación de los efectivos del Servicio de Prevención\, Extinción de
-  incendios y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

@@ -9,6 +9,18 @@
     <generator>contratacion-estado (lib/feed.js)</generator>
     <atom:link href="https://contratos.arandadeduero.es/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Adjudicación: Contrato de suministro de adquisición de uniformidad y dotación de los efectivos del Servicio de Prevención, Extinción de incendios y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS) — PROTEC SOLANA S.L.; AXATON S.L.; ROSENBAUER ESPAÑOLA, S.A.</title>
+      <link>https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=0nD4qYvqsoW9Hd5zqvq9cg%3D%3D</link>
+      <guid isPermaLink="false">tag:contratos.arandadeduero.es,2026:l-20788096-adjudicacion</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>adjudicacion</category>
+      <description>Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
+Presupuesto base de licitación sin IVA: 93.397,76 €.
+Adjudicatario: PROTEC SOLANA S.L.; AXATON S.L.; ROSENBAUER ESPAÑOLA, S.A..
+Importe de adjudicación sin IVA: 91.206,43 €.
+Expediente: ABR_SMPL/SUMIN/2026000046.</description>
+    </item>
+    <item>
       <title>Contrato menor adjudicado: Suministro de etilómetro evidencial — TRADESEGUR SA</title>
       <link>https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=mW88d1SBIWe9Hd5zqvq9cg%3D%3D</link>
       <guid isPermaLink="false">tag:contratos.arandadeduero.es,2026:m-21127350-menor</guid>
@@ -756,42 +768,6 @@ Presupuesto base de licitación sin IVA: 13.000,00 €.
 Adjudicatario: MZ. DE SALINAS-LOPEZ MARQUES, DERECHO PENAL ECONOMICO, SL.
 Importe de adjudicación sin IVA: 13.000,00 €.
 Expediente: MEN/SERV/2026000103.</description>
-    </item>
-    <item>
-      <title>Contrato menor adjudicado: Contratación del espectáculo de Somión. La ciudad de los oficios olvidados — EQM SERVEIS CULTURALS SCCL</title>
-      <link>https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=FiSLRymF3ieFlFRHfEzEaw%3D%3D</link>
-      <guid isPermaLink="false">tag:contratos.arandadeduero.es,2026:m-20562188-menor</guid>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-      <category>menor</category>
-      <description>Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 2.200,00 €.
-Adjudicatario: EQM SERVEIS CULTURALS SCCL.
-Importe de adjudicación sin IVA: 2.200,00 €.
-Expediente: MEN/SERV/2026000070.</description>
-    </item>
-    <item>
-      <title>Contrato menor adjudicado: Contratación de la obra de teatro ICONOS-EL BRUJO — GESTION Y PRODUCCION BAKTY SL</title>
-      <link>https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=b2Ombr8rfu5PpzdqOdhuWg%3D%3D</link>
-      <guid isPermaLink="false">tag:contratos.arandadeduero.es,2026:m-20562358-menor</guid>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-      <category>menor</category>
-      <description>Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 7.000,00 €.
-Adjudicatario: GESTION Y PRODUCCION BAKTY SL.
-Importe de adjudicación sin IVA: 7.000,00 €.
-Expediente: MEN/SERV/2026000064.</description>
-    </item>
-    <item>
-      <title>Contrato menor adjudicado: Redacción Proyecto Planta Sótano Comisaría de Policía Local — BARRIO Y CAMENO ARQUITECTOS SL</title>
-      <link>https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=F0CvS4ar9YbLIx6q1oPaMg%3D%3D</link>
-      <guid isPermaLink="false">tag:contratos.arandadeduero.es,2026:m-20562474-menor</guid>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-      <category>menor</category>
-      <description>Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 14.900,00 €.
-Adjudicatario: BARRIO Y CAMENO ARQUITECTOS SL.
-Importe de adjudicación sin IVA: 14.500,00 €.
-Expediente: MEN/SERV/2026000110.</description>
     </item>
   </channel>
 </rss>
