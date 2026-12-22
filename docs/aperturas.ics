@@ -2222,26 +2222,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:m-20774957-adj@contratacion-estado
-DTSTAMP:20261023T065735Z
-LAST-MODIFIED:20261023T065735Z
-SEQUENCE:1792738655
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-SUMMARY:ADJ. MENOR: Contratación del Suministro e Instalación de 7 ventan
- as en el Edificio de las Francesas para la Escuela Municipal de Música y 
- Danza Antonio Baciero.
-DESCRIPTION:Contratación del Suministro e Instalación de 7 ventanas en el
-  Edificio de las Francesas para la Escuela Municipal de Música y Danza An
- tonio Baciero.\nExpediente: MEN/OBR/2026000118\nPublicada: 2026-10-23\nAdj
- udicada el 2026-10-22 a ALUARTE ARANDA SL\nFin previsto del contrato: 2027
- -01-22 (estimado: adjudicación + duración)\nhttps://contrataciondelestad
- o.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=C0QQ2R90r9IaF6cS8TCh%2F
- A%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=C0QQ2R90r9IaF6cS8TCh%2FA%3D%3D
-END:VEVENT
-BEGIN:VEVENT
 UID:m-20774957-fin@contratacion-estado
 DTSTAMP:20261023T065735Z
 LAST-MODIFIED:20261023T065735Z
@@ -2267,24 +2247,6 @@ DESCRIPTION:AVISO FIN: Contratación del Suministro e Instalación de 7 ven
   y Danza Antonio Baciero.
 TRIGGER:-PT15H
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:m-20812250-adj@contratacion-estado
-DTSTAMP:20261029T083734Z
-LAST-MODIFIED:20261029T083734Z
-SEQUENCE:1793263054
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-SUMMARY:ADJ. MENOR: Suministro e instalación de licencias de software téc
- nico ZWCAD y PRESTO 2026
-DESCRIPTION:Suministro e instalación de licencias de software técnico ZWC
- AD y PRESTO 2026\nExpediente: MEN/SUMIN/2026000115\nPublicada: 2026-10-29\
- nAdjudicada el 2026-10-22 a MPS SOFTWARE TECNICO\nFin previsto del contrat
- o: 2026-11-22 (estimado: adjudicación + duración)\nhttps://contrataciond
- elestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ccKLq5N3lXWIzo3L
- HNPGcQ%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=ccKLq5N3lXWIzo3LHNPGcQ%3D%3D
 END:VEVENT
 BEGIN:VEVENT
 UID:m-20812250-fin@contratacion-estado
