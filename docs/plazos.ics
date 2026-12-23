@@ -6,6 +6,51 @@ METHOD:PUBLISH
 X-WR-CALNAME:Contratación Aranda de Duero · Plazos de licitaciones
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
+UID:l-21193528-pub@contratacion-estado
+DTSTAMP:20261223T110942Z
+LAST-MODIFIED:20261223T110942Z
+SEQUENCE:1798024182
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:PUB: Suministro de luminarias y columnas para la mejora del alumbra
+ do público de la Plaza de la Ribera y la Plaza de la Constitución de Ara
+ nda de Duero.
+DESCRIPTION:Suministro de luminarias y columnas para la mejora del alumbrad
+ o público de la Plaza de la Ribera y la Plaza de la Constitución de Aran
+ da de Duero.\nExpediente: ABR_SMPL/SUMIN/2026000059\nPublicada: 2026-12-23
+ \nFin del plazo de ofertas: 2027-01-07 23:59\nhttps://contrataciondelestad
+ o.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lVsig39ovtrmnwcj%2BxbdT
+ g%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=lVsig39ovtrmnwcj%2BxbdTg%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:l-21193528-ult@contratacion-estado
+DTSTAMP:20261223T110942Z
+LAST-MODIFIED:20261223T110942Z
+SEQUENCE:1798024182
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:ULT. DÍA: Suministro de luminarias y columnas para la mejora del a
+ lumbrado público de la Plaza de la Ribera y la Plaza de la Constitución 
+ de Aranda de Duero.
+DESCRIPTION:Suministro de luminarias y columnas para la mejora del alumbrad
+ o público de la Plaza de la Ribera y la Plaza de la Constitución de Aran
+ da de Duero.\nExpediente: ABR_SMPL/SUMIN/2026000059\nPublicada: 2026-12-23
+ \nFin del plazo de ofertas: 2027-01-07 23:59\nhttps://contrataciondelestad
+ o.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lVsig39ovtrmnwcj%2BxbdT
+ g%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=lVsig39ovtrmnwcj%2BxbdTg%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ULT. DÍA: Suministro de luminarias y columnas para la mejora d
+ el alumbrado público de la Plaza de la Ribera y la Plaza de la Constituci
+ ón de Aranda de Duero.
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:l-21044934-pub@contratacion-estado
 DTSTAMP:20261221T100803Z
 LAST-MODIFIED:20261221T100803Z

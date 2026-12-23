@@ -12622,5 +12622,28 @@
         "public": true
       }
     ]
+  },
+  "21193528": {
+    "ref": "ABR_SMPL/SUMIN/2026000059",
+    "title": "Suministro de luminarias y columnas para la mejora del alumbrado público de la Plaza de la Ribera y la Plaza de la Constitución de Aranda de Duero.",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lVsig39ovtrmnwcj%2BxbdTg%3D%3D",
+    "status": "PUB",
+    "version": 1798024182499,
+    "source": {
+      "name": "Pliego",
+      "published": "2026-12-23T11:09:42.000Z"
+    },
+    "events": [
+      {
+        "kind": 4,
+        "type": "Apertura sobre oferta económica",
+        "sobre": "Sobre Unico - Documentación administrativa y documentación relativa a criterios de adjudicación automáticos",
+        "date": "2027-01-08",
+        "time": "09:00",
+        "place": "Salón de Plenos",
+        "address": "PZ MAYOR, 1, ARANDA DE DUERO",
+        "public": true
+      }
+    ]
   }
 }

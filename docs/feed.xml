@@ -5,9 +5,25 @@
   <subtitle>Nuevas licitaciones, adjudicaciones y contratos menores adjudicados del Ayuntamiento de Aranda de Duero, según la Plataforma de Contratación del Sector Público.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://contratos.arandadeduero.es/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://contratos.arandadeduero.es/"/>
-  <updated>2026-12-14T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <author><name>Ayuntamiento de Aranda de Duero</name></author>
   <generator>contratacion-estado (lib/feed.js)</generator>
+  <entry>
+    <id>tag:contratos.arandadeduero.es,2026:l-21193528-licitacion</id>
+    <title>Nueva licitación: Suministro de luminarias y columnas para la mejora del alumbrado público de la Plaza de la Ribera y la Plaza de la Constitución de Aranda de Duero.</title>
+    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=lVsig39ovtrmnwcj%2BxbdTg%3D%3D"/>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <category term="licitacion" label="Nueva licitación"/>
+    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
+Presupuesto base de licitación sin IVA: 53.714,35 €.
+Plazo de presentación de ofertas: hasta el 07/01/2027 a las 23:59.
+Expediente: ABR_SMPL/SUMIN/2026000059.</summary>
+    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
+Presupuesto base de licitación sin IVA: 53.714,35 €.
+Plazo de presentación de ofertas: hasta el 07/01/2027 a las 23:59.
+Expediente: ABR_SMPL/SUMIN/2026000059.</content>
+  </entry>
   <entry>
     <id>tag:contratos.arandadeduero.es,2026:l-20788096-adjudicacion</id>
     <title>Adjudicación: Contrato de suministro de adquisición de uniformidad y dotación de los efectivos del Servicio de Prevención, Extinción de incendios y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS) — PROTEC SOLANA S.L.; AXATON S.L.; ROSENBAUER ESPAÑOLA, S.A.</title>
@@ -1121,23 +1137,5 @@ Presupuesto base de licitación sin IVA: 3.000,00 €.
 Adjudicatario: FONCUBIERTA CAMPANO,DANIEL.
 Importe de adjudicación sin IVA: 3.000,00 €.
 Expediente: MEN/SERV/2026000079.</content>
-  </entry>
-  <entry>
-    <id>tag:contratos.arandadeduero.es,2026:m-20562229-menor</id>
-    <title>Contrato menor adjudicado: Contrato de Asistencia Técnica Jurídica Especializada para el estudio, análisis y valoración de la relevancia penal de determinadas actuaciones relacionadas con la Plaza de Toros de Aranda de Duero. — MZ. DE SALINAS-LOPEZ MARQUES, DERECHO PENAL ECONOMICO, SL</title>
-    <link rel="alternate" type="text/html" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=CBTP5aZ%2BdSteKgd8LfVV9g%3D%3D"/>
-    <published>2026-09-22T00:00:00Z</published>
-    <updated>2026-09-22T00:00:00Z</updated>
-    <category term="menor" label="Contrato menor adjudicado"/>
-    <summary type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 13.000,00 €.
-Adjudicatario: MZ. DE SALINAS-LOPEZ MARQUES, DERECHO PENAL ECONOMICO, SL.
-Importe de adjudicación sin IVA: 13.000,00 €.
-Expediente: MEN/SERV/2026000103.</summary>
-    <content type="text">Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 13.000,00 €.
-Adjudicatario: MZ. DE SALINAS-LOPEZ MARQUES, DERECHO PENAL ECONOMICO, SL.
-Importe de adjudicación sin IVA: 13.000,00 €.
-Expediente: MEN/SERV/2026000103.</content>
   </entry>
 </feed>
