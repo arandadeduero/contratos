@@ -6,6 +6,29 @@ METHOD:PUBLISH
 X-WR-CALNAME:Contratación Aranda de Duero · Adjudicaciones
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
+UID:l-20827723-adj@contratacion-estado
+DTSTAMP:20261224T123303Z
+LAST-MODIFIED:20261224T123303Z
+SEQUENCE:1798115583
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:ADJ: Contratación del servicio de mantenimiento e inspección peri
+ ódica de las botellas de aire comprimido\, el centro de carga y la cabina
+  de seguridad de llenado de botellas de aire comprimido y los equipos de r
+ espiración autónoma del SPEIS (Bomberos)
+DESCRIPTION:Contratación del servicio de mantenimiento e inspección peri
+ ódica de las botellas de aire comprimido\, el centro de carga y la cabina
+  de seguridad de llenado de botellas de aire comprimido y los equipos de r
+ espiración autónoma del SPEIS (Bomberos)\nExpediente: ABR_SMPL/SERV/2026
+ 000048\nPublicada: 2026-11-03\nFin del plazo de ofertas: 2026-11-18 23:59\
+ nAdjudicada el 2026-12-22 a A24 SEGURIDAD\, S.L.\, ASCONSA SOLUCIONES DE S
+ EGURIDAD S.L.\, MATPRELAB SL\nFin previsto del contrato: 2030-12-22 (estim
+ ado: adjudicación + duración)\nhttps://contrataciondelestado.es/wps/poc?
+ uri=deeplink:detalle_licitacion&idEvl=boE1%2FiRSjf5rhBlEHQFSKA%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=boE1%2FiRSjf5rhBlEHQFSKA%3D%3D
+END:VEVENT
+BEGIN:VEVENT
 UID:l-20788096-adj@contratacion-estado
 DTSTAMP:20261221T115850Z
 LAST-MODIFIED:20261221T115850Z
