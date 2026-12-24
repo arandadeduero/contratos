@@ -2227,24 +2227,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-19627745-adj@contratacion-estado
-DTSTAMP:20261104T075534Z
-LAST-MODIFIED:20261104T075534Z
-SEQUENCE:1793778934
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261025
-SUMMARY:ADJ: Gestión RRSS y diseño de contenidos WEB para el Ayuntamiento
-  de Aranda de Duero
-DESCRIPTION:Gestión RRSS y diseño de contenidos WEB para el Ayuntamiento 
- de Aranda de Duero\nExpediente: ABR_SMPL/SERV/2026000016\nPublicada: 2026-
- 05-06\nFin del plazo de ofertas: 2026-05-21 23:59\nAdjudicada el 2026-10-2
- 4 a ELENA CEBOLLA MANSO\nFin previsto del contrato: 2027-10-24 (estimado: 
- adjudicación + duración)\nhttps://contrataciondelestado.es/wps/poc?uri=d
- eeplink:detalle_licitacion&idEvl=e05vDBSEOVeIzo3LHNPGcQ%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=e05vDBSEOVeIzo3LHNPGcQ%3D%3D
-END:VEVENT
-BEGIN:VEVENT
 UID:l-19627745-fin@contratacion-estado
 DTSTAMP:20261104T075534Z
 LAST-MODIFIED:20261104T075534Z
