@@ -315,28 +315,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-20788096-pub@contratacion-estado
-DTSTAMP:20261221T115850Z
-LAST-MODIFIED:20261221T115850Z
-SEQUENCE:1797854330
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-SUMMARY:PUB: Contrato de suministro de adquisición de uniformidad y dotaci
- ón de los efectivos del Servicio de Prevención\, Extinción de incendios
-  y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)
-DESCRIPTION:Contrato de suministro de adquisición de uniformidad y dotaci
- ón de los efectivos del Servicio de Prevención\, Extinción de incendios
-  y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)\nExpediente: ABR
- _SMPL/SUMIN/2026000046\nPublicada: 2026-10-27\nFin del plazo de ofertas: 2
- 026-11-11 23:59\nAdjudicada el 2026-12-14 a PROTEC SOLANA S.L.\, PROTEC SO
- LANA S.L.\, AXATON S.L.\, ROSENBAUER ESPAÑOLA\, S.A.\, AXATON S.L.\nFin p
- revisto del contrato: 2028-02-14 (estimado: adjudicación + duración)\nht
- tps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idE
- vl=0nD4qYvqsoW9Hd5zqvq9cg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=0nD4qYvqsoW9Hd5zqvq9cg%3D%3D
-END:VEVENT
-BEGIN:VEVENT
 UID:l-20788096-ult@contratacion-estado
 DTSTAMP:20261221T115850Z
 LAST-MODIFIED:20261221T115850Z
@@ -486,25 +464,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-20788245-pub@contratacion-estado
-DTSTAMP:20261127T093037Z
-LAST-MODIFIED:20261127T093037Z
-SEQUENCE:1795771837
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-SUMMARY:PUB: Suministro y Servicio de licencias de uso de una aplicación i
- nformática para la gestión académica de la Escuela Municipal de Música
-  y Danza 'Antonio Baciero' de Aranda de Duero
-DESCRIPTION:Suministro y Servicio de licencias de uso de una aplicación in
- formática para la gestión académica de la Escuela Municipal de Música 
- y Danza 'Antonio Baciero' de Aranda de Duero\nExpediente: ABR_SMPL/SUMIN/2
- 026000047\nPublicada: 2026-10-27\nFin del plazo de ofertas: 2026-11-11 23:
- 59\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitaci
- on&idEvl=N%2Bt55bIn5pjE6P%2FuLemXRw%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=N%2Bt55bIn5pjE6P%2FuLemXRw%3D%3D
-END:VEVENT
-BEGIN:VEVENT
 UID:l-20788245-ult@contratacion-estado
 DTSTAMP:20261127T093037Z
 LAST-MODIFIED:20261127T093037Z
@@ -550,37 +509,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:ULT. DÍA: Suministro de energía a varias dependencias municip
  ales a través de la red de calor de Aranda de Duero
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:l-20682106-ult@contratacion-estado
-DTSTAMP:20261030T073031Z
-LAST-MODIFIED:20261030T073031Z
-SEQUENCE:1793345431
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-SUMMARY:ULT. DÍA: Servicio de transporte-desplazamiento en autobús\, aloj
- amiento y manutención para el intercambio escolar con la ciudad hermanada
-  de Romorantin-Lanthenay (Francia) de los alumnos de los Institutos de Edu
- cación Secundaria de Aranda de Duero. Año 2026.
-DESCRIPTION:Servicio de transporte-desplazamiento en autobús\, alojamiento
-  y manutención para el intercambio escolar con la ciudad hermanada de Rom
- orantin-Lanthenay (Francia) de los alumnos de los Institutos de Educación
-  Secundaria de Aranda de Duero. Año 2026.\nExpediente: ABR_SP_SMPL/SERV/2
- 026000045\nPublicada: 2026-10-13\nFin del plazo de ofertas: 2026-10-27 23:
- 59\nAdjudicada el 2026-10-29 a AUTOCARES VICTOR BAYO\, SL\nFin previsto de
- l contrato: 2026-11-06 (estimado: adjudicación + duración)\nhttps://cont
- rataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ss1Cr0u
- ek%2B59Zh%2FyRJgM8w%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=Ss1Cr0uek%2B59Zh%2FyRJgM8w%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Servicio de transporte-desplazamiento en autobús\, 
- alojamiento y manutención para el intercambio escolar con la ciudad herma
- nada de Romorantin-Lanthenay (Francia) de los alumnos de los Institutos de
-  Educación Secundaria de Aranda de Duero. Año 2026.
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
