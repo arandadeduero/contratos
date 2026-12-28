@@ -6,42 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Contratación Ayuntamiento Aranda de Duero
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:20586273-1-sobre-a-documentacio-n-administrativa@contratacion-estado
-DTSTAMP:20260929T075411Z
-LAST-MODIFIED:20260929T075411Z
-SEQUENCE:1790668451
-DTSTART:20261029T103000Z
-DTEND:20261029T110000Z
-SUMMARY:PRIV · Administrativo: Suministro de energía a varias dependencia
- s municipales a través de la red de calor de Aranda de Duero
-LOCATION:Salón de Plenos · PZ MAYOR\, 1\, ARANDA DE DUERO
-DESCRIPTION:Suministro de energía a varias dependencias municipales a trav
- és de la red de calor de Aranda de Duero\nExpediente: ABR/SUMIN/202600004
- 2\nSobre: Sobre A - Documentación administrativa\nActo no público\nhttps
- ://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=
- BEtE8Mxlvfxq1DdmE7eaXg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=BEtE8Mxlvfxq1DdmE7eaXg%3D%3D
-END:VEVENT
-BEGIN:VEVENT
-UID:20586273-4-sobre-c-documentacio-n-relativa-a-criter@contratacion-estado
-DTSTAMP:20260929T075411Z
-LAST-MODIFIED:20260929T075411Z
-SEQUENCE:1790668451
-DTSTART:20261029T104500Z
-DTEND:20261029T111500Z
-SUMMARY:Oferta económica: Suministro de energía a varias dependencias mun
- icipales a través de la red de calor de Aranda de Duero
-LOCATION:Salón de Plenos · PZ MAYOR\, 1\, ARANDA DE DUERO
-DESCRIPTION:Suministro de energía a varias dependencias municipales a trav
- és de la red de calor de Aranda de Duero\nExpediente: ABR/SUMIN/202600004
- 2\nSobre: Sobre c - Documentación relativa a criterios de adjudicación a
- utomáticos\nActo público\nhttps://contrataciondelestado.es/wps/poc?uri=d
- eeplink:detalle_licitacion&idEvl=BEtE8Mxlvfxq1DdmE7eaXg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=BEtE8Mxlvfxq1DdmE7eaXg%3D%3D
-END:VEVENT
-BEGIN:VEVENT
 UID:20788096-4-sobre-unico-documentacio-n-administrativ@contratacion-estado
 DTSTAMP:20261103T131309Z
 LAST-MODIFIED:20261103T131309Z
