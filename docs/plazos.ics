@@ -489,27 +489,4 @@ DESCRIPTION:ULT. DÍA: Suministro y Servicio de licencias de uso de una apl
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
-BEGIN:VEVENT
-UID:l-20586273-ult@contratacion-estado
-DTSTAMP:20261103T075528Z
-LAST-MODIFIED:20261103T075528Z
-SEQUENCE:1793692528
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:ULT. DÍA: Suministro de energía a varias dependencias municipales
-  a través de la red de calor de Aranda de Duero
-DESCRIPTION:Suministro de energía a varias dependencias municipales a trav
- és de la red de calor de Aranda de Duero\nExpediente: ABR/SUMIN/202600004
- 2\nPublicada: 2026-09-29\nFin del plazo de ofertas: 2026-10-28 23:59\nhttp
- s://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl
- =BEtE8Mxlvfxq1DdmE7eaXg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=BEtE8Mxlvfxq1DdmE7eaXg%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Suministro de energía a varias dependencias municip
- ales a través de la red de calor de Aranda de Duero
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
 END:VCALENDAR

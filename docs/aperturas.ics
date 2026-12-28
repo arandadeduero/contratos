@@ -1908,29 +1908,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-20586273-ult@contratacion-estado
-DTSTAMP:20261103T075528Z
-LAST-MODIFIED:20261103T075528Z
-SEQUENCE:1793692528
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:ULT. DÍA: Suministro de energía a varias dependencias municipales
-  a través de la red de calor de Aranda de Duero
-DESCRIPTION:Suministro de energía a varias dependencias municipales a trav
- és de la red de calor de Aranda de Duero\nExpediente: ABR/SUMIN/202600004
- 2\nPublicada: 2026-09-29\nFin del plazo de ofertas: 2026-10-28 23:59\nhttp
- s://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl
- =BEtE8Mxlvfxq1DdmE7eaXg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=BEtE8Mxlvfxq1DdmE7eaXg%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Suministro de energía a varias dependencias municip
- ales a través de la red de calor de Aranda de Duero
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:l-20682106-adj@contratacion-estado
 DTSTAMP:20261030T073031Z
 LAST-MODIFIED:20261030T073031Z
@@ -2028,24 +2005,6 @@ DESCRIPTION:AVISO FIN: Contrato menor para el acondicionamiento\, pintado y
  lendeduero
 TRIGGER:-PT15H
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:l-20287240-adj@contratacion-estado
-DTSTAMP:20261218T081355Z
-LAST-MODIFIED:20261218T081355Z
-SEQUENCE:1797581635
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:ADJ: Adquisición de Luminarias de alumbrado público 2026 para el 
- Ayuntamiento de Aranda de Duero
-DESCRIPTION:Adquisición de Luminarias de alumbrado público 2026 para el A
- yuntamiento de Aranda de Duero\nExpediente: ABR/SUMIN/2026000029\nPublicad
- a: 2026-08-12\nFin del plazo de ofertas: 2026-09-10 23:59\nAdjudicada el 2
- 026-10-28 a NOVELEC TECHNICS S.L.\nFin previsto del contrato: 2027-02-28 (
- estimado: adjudicación + duración)\nhttps://contrataciondelestado.es/wps
- /poc?uri=deeplink:detalle_licitacion&idEvl=XTP3RxHidWB9PLkba5eRog%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=XTP3RxHidWB9PLkba5eRog%3D%3D
 END:VEVENT
 BEGIN:VEVENT
 UID:l-20287240-fin@contratacion-estado
