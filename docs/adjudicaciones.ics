@@ -29,6 +29,23 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
  n&idEvl=boE1%2FiRSjf5rhBlEHQFSKA%3D%3D
 END:VEVENT
 BEGIN:VEVENT
+UID:m-21219372-adj@contratacion-estado
+DTSTAMP:20261228T093307Z
+LAST-MODIFIED:20261228T093307Z
+SEQUENCE:1798450387
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:ADJ. MENOR: Contratación de suelo y servicios de Ifema para Fitur 
+ 2027
+DESCRIPTION:Contratación de suelo y servicios de Ifema para Fitur 2027\nEx
+ pediente: MEN/SERV/2026000144\nPublicada: 2026-12-28\nAdjudicada el 2026-1
+ 2-22 a INSTITUCION FERIAL DE MADRID\nFin previsto del contrato: 2027-01-24
+ \nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion
+ &idEvl=%2Boza6OlWb8U36J9Lctlsuw%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=%2Boza6OlWb8U36J9Lctlsuw%3D%3D
+END:VEVENT
+BEGIN:VEVENT
 UID:l-20788096-adj@contratacion-estado
 DTSTAMP:20261221T115850Z
 LAST-MODIFIED:20261221T115850Z
