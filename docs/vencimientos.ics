@@ -1277,27 +1277,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:m-20391133-fin@contratacion-estado
-DTSTAMP:20260910T071411Z
-LAST-MODIFIED:20260910T071411Z
-SEQUENCE:1789024451
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:AVISO FIN: Contratación de la obra de teatro La desconquista
-DESCRIPTION:Contratación de la obra de teatro La desconquista\nExpediente:
-  MEN/SERV/2026000074\nPublicada: 2026-09-10\nAdjudicada el 2026-09-09 a RO
- N LALA TEATRO SL\nFin previsto del contrato: 2026-10-29\nhttps://contratac
- iondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=b9ob3IGWD%2F
- DzAq95uGTrDQ%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=b9ob3IGWD%2FDzAq95uGTrDQ%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AVISO FIN: Contratación de la obra de teatro La desconquista
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:m-20391175-fin@contratacion-estado
 DTSTAMP:20260910T070519Z
 LAST-MODIFIED:20260910T070519Z

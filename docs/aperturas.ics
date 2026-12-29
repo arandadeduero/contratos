@@ -1872,29 +1872,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:l-20682106-adj@contratacion-estado
-DTSTAMP:20261030T073031Z
-LAST-MODIFIED:20261030T073031Z
-SEQUENCE:1793345431
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:ADJ: Servicio de transporte-desplazamiento en autobús\, alojamient
- o y manutención para el intercambio escolar con la ciudad hermanada de Ro
- morantin-Lanthenay (Francia) de los alumnos de los Institutos de Educació
- n Secundaria de Aranda de Duero. Año 2026.
-DESCRIPTION:Servicio de transporte-desplazamiento en autobús\, alojamiento
-  y manutención para el intercambio escolar con la ciudad hermanada de Rom
- orantin-Lanthenay (Francia) de los alumnos de los Institutos de Educación
-  Secundaria de Aranda de Duero. Año 2026.\nExpediente: ABR_SP_SMPL/SERV/2
- 026000045\nPublicada: 2026-10-13\nFin del plazo de ofertas: 2026-10-27 23:
- 59\nAdjudicada el 2026-10-29 a AUTOCARES VICTOR BAYO\, SL\nFin previsto de
- l contrato: 2026-11-06 (estimado: adjudicación + duración)\nhttps://cont
- rataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ss1Cr0u
- ek%2B59Zh%2FyRJgM8w%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=Ss1Cr0uek%2B59Zh%2FyRJgM8w%3D%3D
-END:VEVENT
-BEGIN:VEVENT
 UID:l-20682106-fin@contratacion-estado
 DTSTAMP:20261030T073031Z
 LAST-MODIFIED:20261030T073031Z
@@ -1924,25 +1901,6 @@ DESCRIPTION:AVISO FIN: Servicio de transporte-desplazamiento en autobús\,
   Educación Secundaria de Aranda de Duero. Año 2026.
 TRIGGER:-PT15H
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:m-20820608-adj@contratacion-estado
-DTSTAMP:20261030T122124Z
-LAST-MODIFIED:20261030T122124Z
-SEQUENCE:1793362884
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:ADJ. MENOR: Contrato menor para el acondicionamiento\, pintado y vi
- nilado de los elementos informativos MUPI's del Polígono Industrial Allen
- deduero
-DESCRIPTION:Contrato menor para el acondicionamiento\, pintado y vinilado d
- e los elementos informativos MUPI's del Polígono Industrial Allendeduero\
- nExpediente: MEN/SERV/2026000119\nPublicada: 2026-10-30\nAdjudicada el 202
- 6-10-29 a ROTULOS ARANDA SL\nFin previsto del contrato: 2026-11-30\nhttps:
- //contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=X
- nPd53WuJuQzjChw4z%2FXvw%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=XnPd53WuJuQzjChw4z%2FXvw%3D%3D
 END:VEVENT
 BEGIN:VEVENT
 UID:m-20820608-fin@contratacion-estado
@@ -2550,27 +2508,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:AVISO FIN: Servicio de jornadas de soporte para los programas d
  e T-Systems del Ayuntamiento de Aranda de Duero.
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:m-20391133-fin@contratacion-estado
-DTSTAMP:20260910T071411Z
-LAST-MODIFIED:20260910T071411Z
-SEQUENCE:1789024451
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:AVISO FIN: Contratación de la obra de teatro La desconquista
-DESCRIPTION:Contratación de la obra de teatro La desconquista\nExpediente:
-  MEN/SERV/2026000074\nPublicada: 2026-09-10\nAdjudicada el 2026-09-09 a RO
- N LALA TEATRO SL\nFin previsto del contrato: 2026-10-29\nhttps://contratac
- iondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=b9ob3IGWD%2F
- DzAq95uGTrDQ%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=b9ob3IGWD%2FDzAq95uGTrDQ%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AVISO FIN: Contratación de la obra de teatro La desconquista
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
