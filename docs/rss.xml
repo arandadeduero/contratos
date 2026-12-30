@@ -5,9 +5,21 @@
     <link>https://contratos.arandadeduero.es/</link>
     <description>Nuevas licitaciones, adjudicaciones y contratos menores adjudicados del Ayuntamiento de Aranda de Duero, según la Plataforma de Contratación del Sector Público.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
     <generator>contratacion-estado (lib/feed.js)</generator>
     <atom:link href="https://contratos.arandadeduero.es/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Adjudicación: Servicio de vigilancia de seguridad para las Concejalías de Festejos, Juventud y Administración General — HOMELAND SECURITY SPAIN VIGILANCIA PROTECCION Y ESCOLTAS S.L.</title>
+      <link>https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D</link>
+      <guid isPermaLink="false">tag:contratos.arandadeduero.es,2026:l-20896827-adjudicacion</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>adjudicacion</category>
+      <description>Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
+Presupuesto base de licitación sin IVA: 146.934,64 €.
+Adjudicatario: HOMELAND SECURITY SPAIN VIGILANCIA PROTECCION Y ESCOLTAS S.L..
+Importe de adjudicación sin IVA: 123.309,90 €.
+Expediente: ABR/SERV/2026000050.</description>
+    </item>
     <item>
       <title>Nueva licitación: Suministro de luminarias y columnas para la mejora del alumbrado público de la Plaza de la Ribera y la Plaza de la Constitución de Aranda de Duero.</title>
       <link>https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=lVsig39ovtrmnwcj%2BxbdTg%3D%3D</link>
@@ -710,41 +722,6 @@ Expediente: MEN/SERV/2026000083.</description>
 Presupuesto base de licitación sin IVA: 621.666,51 €.
 Plazo de presentación de ofertas: hasta el 21/10/2026 a las 23:59.
 Expediente: ABR/OBR/2026000043.</description>
-    </item>
-    <item>
-      <title>Adjudicación: Contrato de mantenimiento y certificación de los medidores de cloro en continuo del Ayuntamiento de Aranda de Duero. — HANNA instruments,S.L.</title>
-      <link>https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=iPNNbTdg5vFJ8Trn0ZPzLw%3D%3D</link>
-      <guid isPermaLink="false">tag:contratos.arandadeduero.es,2026:l-20317636-adjudicacion</guid>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-      <category>adjudicacion</category>
-      <description>Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 23.400,00 €.
-Adjudicatario: HANNA instruments,S.L..
-Importe de adjudicación sin IVA: 23.400,00 €.
-Expediente: ABR_SMPL/SERV/2026000030.</description>
-    </item>
-    <item>
-      <title>Nueva licitación: Suministro de furgón de atestados para la Policía Local de Aranda de Duero</title>
-      <link>https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=1YIBJEct%2BG4IYE3ZiZ%2BxmQ%3D%3D</link>
-      <guid isPermaLink="false">tag:contratos.arandadeduero.es,2026:l-20593604-licitacion</guid>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-      <category>licitacion</category>
-      <description>Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 53.719,00 €.
-Plazo de presentación de ofertas: hasta el 15/10/2026 a las 23:59.
-Expediente: ABR_SMPL/SUMIN/2026000041.</description>
-    </item>
-    <item>
-      <title>Contrato menor adjudicado: Contrato para el control de la población de palomas del municipio de Aranda de Duero — DIAZ*SANCHEZ,EDUARDO</title>
-      <link>https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=OpJlmTUb2HeIzo3LHNPGcQ%3D%3D</link>
-      <guid isPermaLink="false">tag:contratos.arandadeduero.es,2026:m-20617062-menor</guid>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-      <category>menor</category>
-      <description>Órgano de contratación: Alcaldía del Ayuntamiento de Aranda de Duero.
-Presupuesto base de licitación sin IVA: 10.743,80 €.
-Adjudicatario: DIAZ*SANCHEZ,EDUARDO.
-Importe de adjudicación sin IVA: 8.890,00 €.
-Expediente: MEN/SERV/2026000109.</description>
     </item>
   </channel>
 </rss>

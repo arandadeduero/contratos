@@ -6,6 +6,90 @@ METHOD:PUBLISH
 X-WR-CALNAME:Contratación Aranda de Duero · Plazos de licitaciones
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
+UID:l-21087651-pub@contratacion-estado
+DTSTAMP:20261230T123128Z
+LAST-MODIFIED:20261230T123128Z
+SEQUENCE:1798633888
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:PUB: Contrato de suministro de material de apoyo logístico para ac
+ tividades y eventos de la Concejalía de Festejos
+DESCRIPTION:Contrato de suministro de material de apoyo logístico para act
+ ividades y eventos de la Concejalía de Festejos\nExpediente: ABR_SMPL/SUM
+ IN/2026000058\nPublicada: 2026-12-10\nFin del plazo de ofertas: 2026-12-28
+  23:59\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_lici
+ tacion&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:l-21087651-ult@contratacion-estado
+DTSTAMP:20261230T123128Z
+LAST-MODIFIED:20261230T123128Z
+SEQUENCE:1798633888
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:ULT. DÍA: Contrato de suministro de material de apoyo logístico p
+ ara actividades y eventos de la Concejalía de Festejos
+DESCRIPTION:Contrato de suministro de material de apoyo logístico para act
+ ividades y eventos de la Concejalía de Festejos\nExpediente: ABR_SMPL/SUM
+ IN/2026000058\nPublicada: 2026-12-10\nFin del plazo de ofertas: 2026-12-28
+  23:59\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_lici
+ tacion&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ULT. DÍA: Contrato de suministro de material de apoyo logísti
+ co para actividades y eventos de la Concejalía de Festejos
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:l-20896827-pub@contratacion-estado
+DTSTAMP:20261230T114852Z
+LAST-MODIFIED:20261230T114852Z
+SEQUENCE:1798631332
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:PUB: Servicio de vigilancia de seguridad para las Concejalías de F
+ estejos\, Juventud y Administración General
+DESCRIPTION:Servicio de vigilancia de seguridad para las Concejalías de Fe
+ stejos\, Juventud y Administración General\nExpediente: ABR/SERV/20260000
+ 50\nPublicada: 2026-11-12\nFin del plazo de ofertas: 2026-11-27 23:59\nAdj
+ udicada el 2026-12-30 a HOMELAND SECURITY SPAIN VIGILANCIA PROTECCION Y ES
+ COLTAS S.L.\nFin previsto del contrato: 2028-12-30 (estimado: adjudicació
+ n + duración)\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:deta
+ lle_licitacion&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:l-20896827-ult@contratacion-estado
+DTSTAMP:20261230T114852Z
+LAST-MODIFIED:20261230T114852Z
+SEQUENCE:1798631332
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:ULT. DÍA: Servicio de vigilancia de seguridad para las Concejalía
+ s de Festejos\, Juventud y Administración General
+DESCRIPTION:Servicio de vigilancia de seguridad para las Concejalías de Fe
+ stejos\, Juventud y Administración General\nExpediente: ABR/SERV/20260000
+ 50\nPublicada: 2026-11-12\nFin del plazo de ofertas: 2026-11-27 23:59\nAdj
+ udicada el 2026-12-30 a HOMELAND SECURITY SPAIN VIGILANCIA PROTECCION Y ES
+ COLTAS S.L.\nFin previsto del contrato: 2028-12-30 (estimado: adjudicació
+ n + duración)\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:deta
+ lle_licitacion&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ULT. DÍA: Servicio de vigilancia de seguridad para las Conceja
+ lías de Festejos\, Juventud y Administración General
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:l-21087632-pub@contratacion-estado
 DTSTAMP:20261229T131907Z
 LAST-MODIFIED:20261229T131907Z
@@ -42,46 +126,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:ULT. DÍA: Suministro de un camión carrozado con grúa para la
   Brigada de Obras y Servicios del Ayuntamiento de Aranda de Duero
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:l-21087651-pub@contratacion-estado
-DTSTAMP:20261229T071926Z
-LAST-MODIFIED:20261229T071926Z
-SEQUENCE:1798528766
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:PUB: Contrato de suministro de material de apoyo logístico para ac
- tividades y eventos de la Concejalía de Festejos
-DESCRIPTION:Contrato de suministro de material de apoyo logístico para act
- ividades y eventos de la Concejalía de Festejos\nExpediente: ABR_SMPL/SUM
- IN/2026000058\nPublicada: 2026-12-10\nFin del plazo de ofertas: 2026-12-28
-  23:59\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_lici
- tacion&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
-END:VEVENT
-BEGIN:VEVENT
-UID:l-21087651-ult@contratacion-estado
-DTSTAMP:20261229T071926Z
-LAST-MODIFIED:20261229T071926Z
-SEQUENCE:1798528766
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:ULT. DÍA: Contrato de suministro de material de apoyo logístico p
- ara actividades y eventos de la Concejalía de Festejos
-DESCRIPTION:Contrato de suministro de material de apoyo logístico para act
- ividades y eventos de la Concejalía de Festejos\nExpediente: ABR_SMPL/SUM
- IN/2026000058\nPublicada: 2026-12-10\nFin del plazo de ofertas: 2026-12-28
-  23:59\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_lici
- tacion&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=t8CIUexCHLv%2B3JAijKO%2Bkg%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Contrato de suministro de material de apoyo logísti
- co para actividades y eventos de la Concejalía de Festejos
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -380,46 +424,6 @@ ACTION:DISPLAY
 DESCRIPTION:ULT. DÍA: Contrato de suministro de adquisición de uniformida
  d y dotación de los efectivos del Servicio de Prevención\, Extinción de
   incendios y Salvamento del Ayuntamiento de Aranda de Duero (SPEIS)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:l-20896827-pub@contratacion-estado
-DTSTAMP:20261211T143207Z
-LAST-MODIFIED:20261211T143207Z
-SEQUENCE:1796999527
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:PUB: Servicio de vigilancia de seguridad para las Concejalías de F
- estejos\, Juventud y Administración General
-DESCRIPTION:Servicio de vigilancia de seguridad para las Concejalías de Fe
- stejos\, Juventud y Administración General\nExpediente: ABR/SERV/20260000
- 50\nPublicada: 2026-11-12\nFin del plazo de ofertas: 2026-11-27 23:59\nhtt
- ps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEv
- l=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
-END:VEVENT
-BEGIN:VEVENT
-UID:l-20896827-ult@contratacion-estado
-DTSTAMP:20261211T143207Z
-LAST-MODIFIED:20261211T143207Z
-SEQUENCE:1796999527
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:ULT. DÍA: Servicio de vigilancia de seguridad para las Concejalía
- s de Festejos\, Juventud y Administración General
-DESCRIPTION:Servicio de vigilancia de seguridad para las Concejalías de Fe
- stejos\, Juventud y Administración General\nExpediente: ABR/SERV/20260000
- 50\nPublicada: 2026-11-12\nFin del plazo de ofertas: 2026-11-27 23:59\nhtt
- ps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEv
- l=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:ULT. DÍA: Servicio de vigilancia de seguridad para las Conceja
- lías de Festejos\, Juventud y Administración General
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT

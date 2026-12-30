@@ -6,6 +6,31 @@ METHOD:PUBLISH
 X-WR-CALNAME:Contratación Aranda de Duero · Vencimientos de contratos
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
+UID:l-20896827-fin@contratacion-estado
+DTSTAMP:20261230T114852Z
+LAST-MODIFIED:20261230T114852Z
+SEQUENCE:1798631332
+DTSTART;VALUE=DATE:20281230
+DTEND;VALUE=DATE:20281231
+SUMMARY:AVISO FIN: Servicio de vigilancia de seguridad para las Concejalía
+ s de Festejos\, Juventud y Administración General
+DESCRIPTION:Servicio de vigilancia de seguridad para las Concejalías de Fe
+ stejos\, Juventud y Administración General\nExpediente: ABR/SERV/20260000
+ 50\nPublicada: 2026-11-12\nFin del plazo de ofertas: 2026-11-27 23:59\nAdj
+ udicada el 2026-12-30 a HOMELAND SECURITY SPAIN VIGILANCIA PROTECCION Y ES
+ COLTAS S.L.\nFin previsto del contrato: 2028-12-30 (estimado: adjudicació
+ n + duración)\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:deta
+ lle_licitacion&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AVISO FIN: Servicio de vigilancia de seguridad para las Conceja
+ lías de Festejos\, Juventud y Administración General
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:l-20827723-fin@contratacion-estado
 DTSTAMP:20261224T123303Z
 LAST-MODIFIED:20261224T123303Z
