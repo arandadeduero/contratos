@@ -1300,27 +1300,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:m-20391175-fin@contratacion-estado
-DTSTAMP:20260910T070519Z
-LAST-MODIFIED:20260910T070519Z
-SEQUENCE:1789023919
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:AVISO FIN: Contratación de la obra de teatro Camuñas
-DESCRIPTION:Contratación de la obra de teatro Camuñas\nExpediente: MEN/SE
- RV/2026000087\nPublicada: 2026-09-10\nAdjudicada el 2026-09-09 a BORREGO*M
- ALMIERCA\,PILAR\nFin previsto del contrato: 2026-10-30\nhttps://contrataci
- ondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WbEuKUL90fpVq
- 4S9zvaQpQ%3D%3D
-URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
- n&idEvl=WbEuKUL90fpVq4S9zvaQpQ%3D%3D
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:AVISO FIN: Contratación de la obra de teatro Camuñas
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:l-19806745-fin@contratacion-estado
 DTSTAMP:20261104T100614Z
 LAST-MODIFIED:20261104T100614Z
