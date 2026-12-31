@@ -25,6 +25,42 @@ URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
  n&idEvl=oXW%2FkHHJB9ecTfjQf3USOg%3D%3D
 END:VEVENT
 BEGIN:VEVENT
+UID:m-21237429-adj@contratacion-estado
+DTSTAMP:20261230T130558Z
+LAST-MODIFIED:20261230T130558Z
+SEQUENCE:1798635958
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:ADJ. MENOR: Diseño\, fabricación\, montaje y desmontaje de un sta
+ nd para Fitur 2027
+DESCRIPTION:Diseño\, fabricación\, montaje y desmontaje de un stand para 
+ Fitur 2027\nExpediente: MEN/SERV/2026000149\nPublicada: 2026-12-30\nAdjudi
+ cada el 2026-12-30 a BENSON SEÑORA EVENTOS SL\nFin previsto del contrato:
+  2027-01-25\nhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle
+ _licitacion&idEvl=wguiKMWI4MT9pbnDwlaUlg%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=wguiKMWI4MT9pbnDwlaUlg%3D%3D
+END:VEVENT
+BEGIN:VEVENT
+UID:m-21238276-adj@contratacion-estado
+DTSTAMP:20261230T102401Z
+LAST-MODIFIED:20261230T102401Z
+SEQUENCE:1798626241
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:ADJ. MENOR: Instalación de cámaras de vigilancia y seguridad y mo
+ ntaje de circuito cerrado de televisión en Centro de Visitantes de Aranda
+  de Duero.
+DESCRIPTION:Instalación de cámaras de vigilancia y seguridad y montaje de
+  circuito cerrado de televisión en Centro de Visitantes de Aranda de Duer
+ o.\nExpediente: MEN/SUMIN/2026000148\nPublicada: 2026-12-30\nAdjudicada el
+  2026-12-29 a L&N EXTINCION SL\nFin previsto del contrato: 2027-12-29\nhtt
+ ps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEv
+ l=UTZllv5U9i5t5r0ngvMetA%3D%3D
+URL:https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacio
+ n&idEvl=UTZllv5U9i5t5r0ngvMetA%3D%3D
+END:VEVENT
+BEGIN:VEVENT
 UID:l-20827723-adj@contratacion-estado
 DTSTAMP:20261224T123303Z
 LAST-MODIFIED:20261224T123303Z
